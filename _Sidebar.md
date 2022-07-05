@@ -1,4 +1,4 @@
-- [Home](home)
+- [RPG Thingy](rpg-thingy)
 - [Characters](characters)
     - [Approaches](approaches)
     - [Skills](skills)
@@ -10,3 +10,5 @@
     - [Gear](gear)
 - [Conflict](conflict)
 - [Settlements](settlements)
+- [Character Templates](character-templates)
+- [Adversaries](adversaries)
