@@ -19,6 +19,27 @@ You may only use a Trait once per roll, to either help or hinder you, not both.
 > When she tries to balance across a raging river she adds **1** to the obstacle, which results in her falling into the water and gaining Insight instead of succeeding.
 
 
+## Traits as Knowledge & Experience		
+
+You may also spend **1** Insight on a Trait representing your experience or learnedness to recall information about a relevant topic. The better your rating, the more detailed, obscure information you have access to. You may also, instead of asking the GM for knowledge, propose such a fact and bribe the GM with **1** Insight to make it real in the narrative.
+
+- **Rating 1:** Superficial or incomplete knowledge; rough outlines of facts; solid knowledge of cornerstones and big events
+- **Rating 2:** In-depth knowledge of the most common subject areas; rough outlines of obscure facts
+- **Rating 3+:** Expert at the topic; solid knowledge of even obscure facts and occurences
+
+Alternatively, you may spend **1** Insight on a Trait to gain a Preparation with rating **1** representing something you would always carry with you considering the experience that Trait represents.
+
+
+## Legacies
+
+Legacies are special and powerful Traits that are almost always positive.
+
+The only way to gain Legacies is through surviving Last Stands during Conflicts.
+Legacies are always associated with an Approach.
+
+When you invoke a Legacy and add its dice to your roll, you also add the associated Approach's dice modifier to that roll.
+
+
 ## Conditions
 
 Conditions work just like Traits, only that they are almost always negative.
@@ -37,34 +58,13 @@ Additionaly, whenever you gain a Condition with rating equal to or less than the
 You may only gain beneficial Conditions if you currently have no other detrimental Conditions.
 
 
-## Legacies
-
-Legacies are special Traits that are almost always positive.
-
-The only way to gain Legacies is through surviving Last Stands during Conflicts.
-Legacies are always associated with an Approach.
-
-When you invoke a Legacy and add its dice to your roll, you also add the associated Approach's dice modifier to that roll.
-
-
-## Traits as Knowledge & Experience		
-
-You may also spend **1** Insight on a Trait representing your experience or learnedness to recall information about a relevant topic. The better your rating, the more detailed, obscure information you have access to. You may also, instead of asking the GM for knowledge, propose such a fact and bribe the GM with **1** Insight to make it real in the narrative.
-
-- **Rating 1:** Superficial or incomplete knowledge; rough outlines of facts; solid knowledge of cornerstones and big events
-- **Rating 2:** In-depth knowledge of the most common subject areas; rough outlines of obscure facts
-- **Rating 3+:** Expert at the topic; solid knowledge of even obscure facts and occurences
-
-Alternatively, you may spend **1** Insight on a Trait to gain a Preparation with rating **1** representing something you would always carry with you considering the experience that Trait represents.
-
-
 ## Opponents' Traits & Conditions
 
-Additionally to your own, you may also invoke one of your opponent's detrimental Traits and/or Conditions against to your advantage. To do so, you must first know of your opponent having said Trait. You always know of any Condition you have inflicted yourself.
+Additionally to your own, you may also invoke your opponents' detrimental Traits and/or Conditions to your advantage. To do so, you must first know of your opponent having said Trait. You always know of any Condition you have inflicted yourself.
 
 To do so, give them 1 Insight and add the Trait's rating as dice to your roll.
 
-Your Opponent may also have beneficial Traits. You cannot directly interact with them as they are treated as Preparations.
+Your Opponent may also have beneficial Traits, though you cannot directly interact with them as as they are treated as Preparations (see more under [Adversaries](adversaries).
 
 
 ## Boons & Banes
