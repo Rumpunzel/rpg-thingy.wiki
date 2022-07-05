@@ -4,14 +4,14 @@ Establish a Goal for each side.
 
 Form teams behind each Goal.
 
-Determine the relevant Skill for the Conflict. (Fight for skirmishes; Influence for debates; Maneuver for chases; etc.)
+Determine the relevant [Skill](skills) for the Conflict. (Fight for skirmishes; Influence for debates; Maneuver for chases; etc.)
 
 Name a captain for each side. Most of the time the person who initiated the conflict and their target.
 
 
 ## Positioning
 
-Each captain chooses an Approach. Their chosen Approach's rating is each team's base Morale.
+Each captain chooses an [Approach](approaches). Their chosen Approach's rating is each team's base Morale.
 
 Each participant now tests a Skill that is not the relevant Skill with an Approach of their choice.
 
@@ -74,9 +74,9 @@ Should all teams lose the Conflict, it spells catastrophic disaster. Depending o
 
 During their turn, a participant may choose to surrender, removing themself from the Conflict. They can no longer influence the outcome but they are out of harm's way. When they do, they test the relevant Skill and reduce their own team's Morale by the number of successes they achieved.
 
-When a participant suffers Stress, they must gain a Condition to absorb it. (E.g. if they were to suffer **2** Stress, they could either take a Condition with rating **2** or **3** to absorb it)
+When a participant suffers Stress, they must gain a [Condition](traits#conditions) to absorb it. (E.g. if they were to suffer **2** Stress, they could either take a Condition with rating **2** or **3** to absorb it)
 
-If a participant cannot fully absorb the Stress they suffer with a single Condition, they must immediately take a new or replace an old Trait with a rating equal to the remaining Stress to absorb it. The Trait gains a name in accordance with the defeat they have suffered.
+If a participant cannot fully absorb the Stress they suffer with a single Condition, they must immediately take a new or replace an old [Trait](traits) with a rating equal to the remaining Stress to absorb it. The Trait gains a name in accordance with the defeat they have suffered.
 
 Then, the participant must choose between the following two options:
 
