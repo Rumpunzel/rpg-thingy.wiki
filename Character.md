@@ -1,3 +1,1 @@
-# Character
-
 Stuff about Character
