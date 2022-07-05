@@ -1,4 +1,4 @@
-- [RPG Thingy](rpg-thingy)
+- [Home](home)
 - [Characters](characters)
     - [Approaches](approaches)
     - [Skills](skills)
