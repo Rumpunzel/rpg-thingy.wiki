@@ -1,5 +1,3 @@
-## Traits
-
 A Trait is a factual description about what makes your character extraordinary with mechanical weight. He may be beardy but if he has the Beardy Trait, he is so beardy, you want and may use it to your benefit and even your detriment.
 
 A Trait has a rating, usually ranging from **1** to **3.**
