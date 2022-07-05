@@ -1,4 +1,16 @@
-## When to roll?
+Skills represent an area of expertise, something a character may or may not be trained or even an expert in.
+
+There are **6** Skills in total (see [Skill List](#Skill-List)).
+
+A skill has a corresponding number denoting the character's training. The default is **6.** This number denotes what is the lowest number on a dice that counts as a success when that character rolls that skill.
+
+A **6** in a Skill means a character is untrained.
+
+A **5+** means a character is trained in the Skill.
+
+A **4+** means a character is an expert.
+
+A **3+** means a character is a master at their craft.
 
 
 ## Using Skills
