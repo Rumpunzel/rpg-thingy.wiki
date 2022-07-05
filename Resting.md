@@ -1,4 +1,4 @@
-To rest, either test [Resources](Skills#Skill-List##Resources) if you aim to rest in a settlement, or test [Wilderness](Skills#Skill-List#Wilderness) if you aim to rest beyond the borders of civilization.
+To rest, either test [Resources](Skills#Resources) if you aim to rest in a settlement, or test [Wilderness](Skills#Wilderness) if you aim to rest beyond the borders of civilization.
 
 Anyone resting with you may also test the appropriate [Skill](skills). If more than one participant tests the same [Approach](Approaches), the test is considered a group test, so for each participant beyond the first, the difficulty increases by 1 (1 success is lost; this makes it possible to gain [Insight](Insight) and [Conditions](Traits#Conditions).
 
