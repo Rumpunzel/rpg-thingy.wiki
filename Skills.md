@@ -6,7 +6,7 @@
 - Choose a goal to achieve.
 - Describe what action you would like to undertake in the fiction.
 - Choose a skill according to your goal and described action.
-- Pick an [Approach](approaches). If you have already described an action, try and go with the approach most fitting. Otherwise, let your choice of approach guide your roleplay.
+- Pick an [Approach](Approaches). If you have already described an action, try and go with the approach most fitting. Otherwise, let your choice of approach guide your roleplay.
 - The GM may give you an additional die for great roleplay/clever thinking.
 - The GM decided if it will be a Static Obstacle or a Contest.
 - Roll all the dice for all sides.
@@ -15,7 +15,7 @@
 - Determine if you rolled more successes than the obstacle:
     - **YES:** you get what you want.
     - **TIE:** for tests against Static Obstacles, ties count as successful roles (see **YES**); for Contests, ties mean no one wins (see **NO**).
-    - **NO:** you do not get what you want. You gain **1** [Insight](insight) for each success you've rolled.
+    - **NO:** you do not get what you want. You gain **1** [Insight](Insight) for each success you've rolled.
 
 **Let It Ride:** If you fail a test, you may not repeat this combination of Skill and Approach again until something fundamentally changes about the situation.
 
@@ -51,7 +51,7 @@ There are some Static Obstacles which work a little differently. When improving 
 When two or more characters either want the same thing or want to keep each other from their goals, instead of rolling against a Static Obstacle, they roll against each other.
 
 Almost always this means they use the same Skill, though they may choose whatever Approach they like.
-A [Conflict](conflict) is a series of Contests.
+A [Conflict](Conflict) is a series of Contests.
 
 
 ### Group Tests
@@ -111,7 +111,7 @@ Whenever you aim to overcome an obstacle in your path, be it distance, hurdles, 
 
 Whenever you aim to navigate the wilds, aim to survive natural forces, or set up camp in the wild, roll Wilderness.
 
-**Special Uses:** Resting in the wilderness (see [Resting](resting)), Navigating between points of interest
+**Special Uses:** Resting in the wilderness (see [Resting](Resting)), Navigating between points of interest
 
 **Vigor:** Shelter building, Firebuiling, ditch digging
 
@@ -124,7 +124,7 @@ Whenever you aim to navigate the wilds, aim to survive natural forces, or set up
 
 Whenever you aim to create new, or improve or destroy existing items and structures, or generally work with your hands roll Craft.
 
-**Special Uses:** Creating Preparations (see [Resting](resting)), Improving Preparations (see [Resting](resting))
+**Special Uses:** Creating Preparations (see [Resting](Resting)), Improving Preparations (see [Resting](Resting))
 
 **Vigor:** Smithing, Labouring, Masonry, Lumberjacking, Carpentry
 
@@ -137,7 +137,7 @@ Whenever you aim to create new, or improve or destroy existing items and structu
 
 Whenever you aim to call on existing connections, funds or knowledge, or aim to create new ones, roll Resources.
 
-**Special Uses:** Resting in settlements (see [Resting](resting)), Buying and selling Preparations (see [Resting](resting))
+**Special Uses:** Resting in settlements (see [Resting](Resting)), Buying and selling Preparations (see [Resting](Resting))
 
 **Vigor:** Fame, Wealth, Titles
 
