@@ -1,13 +1,14 @@
-To rest, either test Resources if you aim to rest in a settlement, or test Wilderness if you aim to rest beyond the borders of civilization.
-Anyone resting with you may also test the appropriate Skill. If more than one participant tests the same Approach, the test is considered a group test, so for each participant beyond the first, the difficulty increases by 1 (1 success is lost; this makes it possible to gain Insight and Conditions).
+To rest, either test [Resources](Skills#Resources) if you aim to rest in a settlement, or test [Wilderness](Skills#Wilderness) if you aim to rest beyond the borders of civilization.
 
-You may use Preparations as usual, especially rations.
+Anyone resting with you may also test the appropriate [Skill](skills). If more than one participant tests the same [Approach](Approaches), the test is considered a group test, so for each participant beyond the first, the difficulty increases by 1 (1 success is lost; this makes it possible to gain [Insight](Insight) and [Conditions](Traits#Conditions).
+
+You may use [Preparations](Preparations) as usual, especially rations.
 
 Count the number of successes; these are the number of actions you have available for this rest before you run out. Each participant may share their successes with anyone else as they please.
 
-If you attempt a skill test during a rest, you must spend actions equal to the difficulty of the test to attempt it. If you do not have enough actions, you may not attempt it.
+If you attempt a Skill test during a rest, you must spend actions equal to the difficulty of the test to attempt it. If you do not have enough actions, you may not attempt it.
 
-During any rest, you have access to some special skill test:
+During any rest, you have access to some special Skill test:
 
 - **Crafting Preparations:** You may create new Preparations and improve Preparations you already own by testing Craft.
 To create a Preparation with quality rating of **1,** you must roll **1** success.
@@ -19,13 +20,13 @@ Mending one of your own Conditions improves the difficulty by **1.**
 
 During a rest in the wilderness, you have access to some additional, special skill test:
 
-- **Foraging Preparations:** You may forage for Preparations in the wild by testing Wilderness. Choose a quality rating for the Preparation you would like to find. If you've rolled more successes than the chosen quality rating, you gain the Preparation with the chosen quality rating. If you've rolled fewer successes but still rolled at least **1** success, you gain a Preparation with rating equal to half your successes (rounded down with a mimimum of **1**). Otherwise, unfortunately, you gain nothing.
+- **Foraging Preparations:** You may forage for Preparations in the wild by testing Wilderness. Choose a quality rating for the Preparation you would like to find. If you've rolled more successes than the chosen quality rating, you gain the Preparation with the chosen quality rating. If you've rolled fewer successes but still rolled at least **1** success, you gain a Preparation with rating equal to half your successes (rounded down with a minimum of **1**). Otherwise, unfortunately, you gain nothing.
 
 During a rest in a settlement, you have access to some additional, special skill test:
 
-- **Buying Preparations:** You may buy Preparations in settlements by testing Resources. Choose a quality rating for the Preparation you would like to buy (Not all quality rating may be available everywhere). If you've rolled more successes than the chosen quality rating, you gain the Preparation with the chosen quality rating. If you've rolled fewer successes but still rolled at least **1** success, you gain a Preparation with rating equal to half your successes (rounded down with a mimimum of **1**). Otherwise, unfortunately, you gain nothing.
+- **Buying Preparations:** You may buy Preparations in settlements by testing Resources. Choose a quality rating for the Preparation you would like to buy (Not all quality rating may be available everywhere). If you've rolled more successes than the chosen quality rating, you gain the Preparation with the chosen quality rating. If you've rolled fewer successes but still rolled at least **1** success, you gain a Preparation with rating equal to half your successes (rounded down with a minimum of **1**). Otherwise, unfortunately, you gain nothing.
 - **Selling Preparations:** You may sell Preparations you own by testing Resources. Choose a Preparation to sell and discard any success exceeding the Preparation's quality rating. The remaining result is the offer you get in your current rest location. You may accept that offer or decline it. Either way the actions to attempt selling this Preparation are spent. If you accept, you gain a Currency Preparation for Resources of the local currency with rating equal to the successes you've rolled.
-- **Working:** You may spend your time working in the settlement. Choose a skill, and a difficulty for your work and spend actions accordingly (Not all work may be available everywhere). Test the chosen skill against the difficulty. If you succeed, you gain a Currency Preparation for Resources of the local currency with rating equal to the chosen difficulty. If you fail to succeed but still rolled at least **1** success, you gain a Currency Preparation with rating equal to half your successes (rounded down with a mimimum of **1**). otherwise, unfortunatly, you gain nothing.
+- **Working:** You may spend your time working in the settlement. Choose a skill, and a difficulty for your work and spend actions accordingly (Not all work may be available everywhere). Test the chosen skill against the difficulty. If you succeed, you gain a Currency Preparation for Resources of the local currency with rating equal to the chosen difficulty. If you fail to succeed but still rolled at least **1** success, you gain a Currency Preparation with rating equal to half your successes (rounded down with a minimum of **1**). otherwise, unfortunately, you gain nothing.
 
 If you have no Conditions, you may spend 3 actions to gain a beneficial Condition with rating **1** representing you are well rested.
 
