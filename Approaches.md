@@ -1,6 +1,6 @@
-Each character has the three following different Approaches. Each Aspect represents a different approach in the narrative when it comes to confronting a problem. Each character has a numerical rating associated with each Approach. This rating determines how many dice that character will roll when they face a problem with that Approach.
+Each character has the three following different Approaches. Each Approach represents a different way forward in the narrative when it comes to confronting a problem. Each character has a numerical rating associated with each Approach. This rating determines how many dice that character will roll when they face a problem with that Approach.
 
-Each Aspect also has a unique Dice Modifier that changes a few things about dice are rolled and a Disposition which gives you and edge when engaging someone else in a contest.	
+Each Aspect also has a unique Dice Modifier that changes a few things about dice are rolled and a [Disposition](#disposition) which gives you and edge when engaging someone else in a contest.	
 
 https://anydice.com/program/294e7
 
@@ -9,7 +9,7 @@ https://anydice.com/program/294e7
 
 Vigor encompasses strength, both of body and mind; endurance; tenacity; ferocity; panache; and power of will.
 
-It is the most direct approach. It's a matter of facing problems head-on, courageous, and with convivtion always at your side. A matter of going all out to win it and to win big. As such, it is the appraoch most closely linked to the control and harnessing of fiery emotions.
+It is the most direct approach. It's a matter of facing problems head-on, courageous, and with conviction always at your side. A matter of going all out to win it and to win big. As such, it is the Approach most closely linked to the control and harnessing of fiery emotions.
 
 You approach a challenge with Vigor whenever you swing your mighty axe in a blinded rage, whenever you embolden your compatriots with a fiery speech, whenever you weave a heart-breaking tune on your lyre, or whenever remain calm even in the face of a terrifying acid-spewing monstrosity.
 
@@ -20,9 +20,9 @@ You approach a challenge with Vigor whenever you swing your mighty axe in a blin
 
 Intuition encompasses flexibility, both of body and mind; nimbleness; guile; reflexes; wit; cleverness; and empathy.
 
-It is the most reactive approach. It's a matter of facing problems in the moment and with the element of suprise always on your side. A matter of tipping the scales in your favour by anticipating the future and going with the flow.
+It is the most reactive approach. It's a matter of facing problems in the moment and with the element of surprise always on your side. A matter of tipping the scales in your favour by anticipating the future and going with the flow.
 
-You approach a challenge with Intuition whenever you swirl your blade like a derwish, whenever you outfox your enemies with your silver tongue, whenever you know exactly the right thing to say in the face of defeat, whenever you escape disaster by a hair's breadth witohut breaking a sweat.
+You approach a challenge with Intuition whenever you swirl your blade like a derwish, whenever you outfox your enemies with your silver tongue, whenever you know exactly the right thing to say in the face of defeat, whenever you escape disaster by a hair's breadth without breaking a sweat.
 
 **Dice Modifier:** For every die whose face comes up as a 1, you roll it again. If that die comes up a 1 again, repeat this process. Continue this until there are no 1's left in your pool.	
 
