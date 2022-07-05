@@ -5,6 +5,8 @@ Stuff about Adversaries
 
 As mentioned briefly in the [Traits](Traits) chapter, adversaries treat beneficial Traits differently that player characters do. Adversary Traits are never added as dice to their roll and never increase their test obstacles. Instead player characters can invoke the detrimental Traits and Conditions of adversaries to add dice to their dice pools instead. An adversary's beneficial Traits are treated like Preparations (that do not degrade) where they are applicable.
 
+Adversaries' Conditions, Banes, and Boons also are never added to their rolls. They may be invoked against them or are treated as Preparations (Banes and Boons still vanish after being used).
+
 Most of the time keeping of track adversaries is enough without having to keep track of their Preparations as well. For that reason, it simplified things a lot to only give adversaries Preparations where it matters and replace Preparations with Traits instead.
 
 The amount of dice an adversary rolls never changes, making them more predictable than player characters, though as their Traits work differently, high rated Traits also make them incredibly dangerous to face ill-prepared.
