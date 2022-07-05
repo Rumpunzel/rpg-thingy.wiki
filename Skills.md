@@ -1,5 +1,6 @@
 ## When to roll?
 
+
 ## Using Skills
 
 - Choose a goal to achieve.
@@ -17,91 +18,129 @@
     - **NO:** you do not get what you want. You gain **1** Insight for each success you've rolled.
 
 **Let It Ride:** If you fail a test, you may not repeat this combination of Skill and Approach again until something fundamentally changes about the situation.
+
 **Power Through:** In some cases the GM might give you the opportunity to succeed at a cost. To do so gain a Condition with a rating equal to the number of successes your were short of a successful roll representing your exhaustion as you powered through to your goal and turn the roll into a success (You still get Insight).
 
 > Cyrene wants to enter the sultan's city but the gates are closed and will not open before sunrise. She decides to try her luck anyway. As she approaches the gate, she winks at the younger of the two guards.
+>
 > The Skill is obivous in this scenario, she wants to Influence the gaurds to let her pass. Cyrene is trained at Influence, so for her every face of a **5** or higher is a success.
+>
 > For her Approach, she settles on Intuition. She is going with the flow, trying to draw something out of the guards to turn to her advantage. As her rating for Intuition is **5,** she will roll **5** dice.
+
 
 ### Static Obstacles
 
 The base obstacle for any test is **1.** Whenever it is unclear what the obstacle for a test will be, assume it to be **1,** so you succeed by rolling at least **1** success.
+
 Of course, things can get more complicated. Circumstances such as Traits on the scene will increase the obstacle.
 In general, a Static Obstacle will always be between **1** and **3.** Should a Static Obstacle ever exceed **3,** considering resolving the problem in a Conflict instead.
+
 There are some Static Obstacles which work a little differently. When improving Preparations, for example, the obstacle depends on the Preparations rating and may even exceed **3.** These kinds of tests do not require Conflicts to be resolved, they are simply very rare occurences for a master to display their skill.
 
 > The GM decides convincing the guards to let Cyrene pass will not require more than a Static Obstacle.
+>
 > The base obstacle for the test is **1** but the sultan's city has the Trait `Under Martial Law` with a rating of **1** and the curfew will make it harder for Cyrene to get into the city. The GM increased the obstacle by the Trait's rating and it is now **2.**
+>
 > Cyrene throws her **5** dice. Two dice come up **1** and, as she chose Intuition as her Approach, she can roll those dice again. Her result now is **2, 3, 4, 4, 6.** All dice which come up **5+** are successes for her, so she did get **1** success. Had there not been a curfew, she would have gotten into the city.
+>
 > She gains **1** Insight, as she was **1** success short of achieving her goal and must now try another way to get into the city. She could try to frighten the guards into letting her pass, but with her Vigor rating of **3,** she fears this might go poorly for her and decides against it.
+
 
 ### Contests
 
 When two or more characters either want the same thing or want to keep each other from their goals, instead of rolling against a Static Obstacle, they roll against each other.
+
 Almost always this means they use the same Skill, though they may choose whatever Approach they like.
 A Conflict is a series of Contests.
 
-## Group Tests
+
+### Group Tests
+
 Sometimes characters act in tandem with each other, using the same Skill and the same approach to achieve the same goal. When they do, everyone tests and adds their successes together to determine if you failed or passed as a group.
+
 Though, the difficulty for the test is increased by **1** for each participant beyond the first.
+
 When a group is opposed in a Contest, the opposing side adds **1** die for each participant beyond the first.
+
 Additionaly, should the group test not succeed, then each character in the group resolves eventual repercussions (including Insight) independantly, comparing their successes to the original difficulty.
+
 When you Power Through as a group, divide Conditions evenly (rounding up) among all group members.
 
 > Outside the city, Cyrene meets up with her accomplice Maro, who comes to her with grave news. They must defininitely need to enter the sultan's city tonight. Maro remembers scaffolding at a piece of collapsing wall. When they arrive they are in luck. Not guards in sight. But scaling the city wall will not be an easy task.
+>
 > The GM sets the obstacle to climb the wall at **2.** Cyrene and Maro attempt to climb the wall together, which increased the obstacle to **3.** They both test their Maneuver and choose the Approach Reason as they try to infiltrate into the city. Maro only rolled **1** success but thankfully Cyrene rolled **2** for a total of **3**. Alone, Maro would not have managed to scale the wall but together they prevailed and are finally inside.
+
+
 
 ## Skill List
 
 ### Influence
+
 Whenever you aim to change someone else's mind or impose your will on others or defend against such efforts, roll Influence.
 
 **Vigor:** Oratory, Intimidation, Taunting, Performing, Drinking
+
 **Intuition:** Deceit, Persuasion, Fast-Talking, Haggling, Manipulation
+
 **Reason:** Negotiation, Rhetoric, Instruction, Mediation
 
 
 ### Fight
+
 Whenever you aim to harm someone else or defend against being harmed in a physical altercation, roll Fight.
 
 **Vigor:** Axe, Halberd, Brawling, Armour, biting through the pain
+
 **Intuition:** Knives, Sword, Dodging, Parrying
+
 **Reason:** Bow, Spear, Shield, Footwork
 
 
 ### Maneuver
+
 Whenever you aim to overcome an obstacle in your path, be it distance, hurdles, or difficult terrain, roll Maneuver.
 
 **Vigor:** Sprinting, moving heavy obstacles, endurance running, swimming against the current
+
 **Intuition:** Acrobatics, Riding, hiding in crowds
+
 **Reason:** Infiltration
 
 
 ### Wilderness
+
 Whenever you aim to navigate the wilds, aim to survive natural forces, or set up camp in the wild, roll Wilderness.
 
 **Special Uses:** Resting in the wilderness, Navigating between points of interest
 
 **Vigor:** Shelter building, Firebuiling, ditch digging
+
 **Intuition:** Hunting, Foraging, Riding, Weather-watching
+
 **Reason:** Scouting, Pathfinding, Trapping, Astrology, Tracking
 
 
 ### Craft
+
 Whenever you aim to create new, or improve or destroy existing items and structures, or generally work with your hands roll Craft.
 
 **Special Uses:** Creating Preparations, Improving Preparations
 
 **Vigor:** Smithing, Labouring, Masonry, Lumberjacking, Carpentry
+
 **Intuition:** Cooking, Sabotage, Animal Husbandry, Painting, Farming
+
 **Reason:** Engineering, Cartography, Field Dressing, Surgery
 
 
 ### Resources
+
 Whenever you aim to call on existing connections, funds or knowledge, or aim to create new ones, roll Resources.
 
 **Special Uses:** Resting in settlements, Buying and selling Preparations, Creating Currency Preparations
 
 **Vigor:** Fame, Wealth, Titles
+
 **Intuition:** Connections, Rumours, Favours
+
 **Reason:** Research, Investment, Administration, Bureaucrazy
