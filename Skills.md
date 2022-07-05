@@ -51,7 +51,7 @@ There are some Static Obstacles which work a little differently. When improving 
 When two or more characters either want the same thing or want to keep each other from their goals, instead of rolling against a Static Obstacle, they roll against each other.
 
 Almost always this means they use the same Skill, though they may choose whatever Approach they like.
-A [Conflict](conflicts) is a series of Contests.
+A [Conflict](conflict) is a series of Contests.
 
 
 ### Group Tests
