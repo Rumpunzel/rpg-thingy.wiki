@@ -64,7 +64,7 @@ Additionally to your own, you may also invoke your opponents' detrimental Traits
 
 To do so, give them 1 Insight and add the Trait's rating as dice to your roll.
 
-Your Opponent may also have beneficial Traits, though you cannot directly interact with them as as they are treated as Preparations (see more under [Adversaries](adversaries)).
+Your Opponent may also have beneficial Traits, though you cannot directly interact with them as as they are treated as Preparations (see more under [Adversaries](Adversaries)).
 
 
 ## Boons & Banes
