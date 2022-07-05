@@ -30,28 +30,16 @@ Your disposition represents a certain knack you have against the other approache
 
 ## Disposition I
 
-### Your Vigor is too fierce for Reason
-Reason must defend perfectly against you when you engage with Vigor.
-You are a force too overwhelming, your attacks are too mighty, your speeches are too gripping, they cannot be faced with a cool demeanour for you leave no demeanour cool.
+**Reason must defend perfectly against your Vigor:** You are a force too overwhelming, your attacks are too mighty, your speeches are too gripping, they cannot be faced with a cool demeanour for you leave no demeanour cool.
 
-### Your Intuition is too quick for Vigor
-Vigor must defend perfectly against you when you engage with Intuition.
-You change course too deftly, your attacks are a stunning barrage, your lies are too tricky a web to navigate, they cannot be faced head-on with brute force for you bend like grass in the wind.
+**Vigor must defend perfectly against your Intuition:** You change course too deftly, your attacks are a stunning barrage, your lies are too tricky a web to navigate, they cannot be faced head-on with brute force for you bend like grass in the wind.
 
-### Your Reason is too sharp for Intuition
-Intuition must defend perfectly against you when you engage with Reason.
-Your plans are too well thought out, your attacks are too precise, your rhetorical traps are too sophisticated, they cannot be weaseled out of for you have thought of everything.
+**Intuition must defend perfectly against your Reason:** Your plans are too well thought out, your attacks are too precise, your rhetorical traps are too sophisticated, they cannot be weaseled out of for you have thought of everything.
 
 ## Disposition II
 
-### Your Vigor is too fierce for Intuition
-Intuition must defend perfectly against you when you engage with Vigor.
-You are a force too overwhelming, your attacks are too mighty, your speeches are too gripping, they cannot be faced with the cowardice of a weasel for you leave no place left to hide.
+**Intuition must defend perfectly against your Vigor:** You are a force too overwhelming, your attacks are too mighty, your speeches are too gripping, they cannot be faced with the cowardice of a weasel for you leave no place left to hide.
 
-### Your Intuition is too quick for Reason
-Reason must defend perfectly against you when you engage with Intuition.
-You change course too deftly, your attacks are a stunning barrage, your lies are too tricky a web to navigate, they cannot be faced with a cool demeanour for they still think about your last move while your are crossing the finish line.
+**Reason must defend perfectly against your Intuition:** You change course too deftly, your attacks are a stunning barrage, your lies are too tricky a web to navigate, they cannot be faced with a cool demeanour for they still think about your last move while your are crossing the finish line.
 
-### Your Reason is too sharp for Vigor
-Vigor must defend perfectly against you when you engage with Reason.
-Your plans are too well thought out, your attacks are too precise, your rhetorical traps are too sophisticated, they cannot be faced head-on with brute force for every careless step spells disaster.
+**Vigor must defend perfectly against your Reason:** Your plans are too well thought out, your attacks are too precise, your rhetorical traps are too sophisticated, they cannot be faced head-on with brute force for every careless step spells disaster.
