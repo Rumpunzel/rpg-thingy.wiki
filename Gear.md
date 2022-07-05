@@ -1,0 +1,54 @@
+Gear Preparations may have additional properties and/or Traits (which work as other Traits do).	
+
+These properties are only for Fight Conflicts, only when the Preparation is invoked, and only as long as the Preparation has a rating of at least **1.**
+
+The Traits may be invoked in whatever context seems appropriate.
+
+Weapon Preparations may be used to attack with a different Approach than they were intended for, but will only be treated as half its quality (rounded down) for that purpose.
+
+Armor Preparations may be used to defend with a different Approach than they were intended for, but will only be treated as half its quality (rounded down) for that purpose.
+
+Weapon Preparations may be used to defend with Fight, but will only be treated as half its quality (rounded down) for that purpose.
+
+Armor Preparations may be used to attack with Fight, but will only be treated as half its quality (rounded down) for that purpose.
+
+
+## Weapons
+
+- **Sword:** Attack with any Approach, **Defensive,** **Refined,** **Versatile**
+- **Axe:** Attack with Vigor, **Deadly**
+- **Polearm:** Attack with Vigor, **Deadly,** **Reach,** **Refined**
+- **Knives:** Attack with Intuition, **Wicked**
+- **Spear:** Attack with Reason, **Reach**
+- **Arrows:** Attack with Reason, **Missile,** **Ranged**
+
+### Weapon Properties
+
+- **Deadly:** For each rolled **6,** treat this weapon's rating is if it were **1** greater
+- **Defensive:** Full weapon rating for defending with Intuition
+- **Missile:** Only usable with a bow
+- **Ranged:** No Morale damage for your team when attacking and if weapon rating is not enough to succeed
+- **Reach:** Full weapon rating for Maneuver Positioning during Conflicts
+- **Refined:** Requires **1** additional success when creating and repairing
+- **Versatile:** Full weapon rating when attacking with any Approach
+- **Wicked:** May add weapon rating to dice gained from Boon at the cost of degrading this weapon by **1**
+
+
+## Special Gear
+
+- **Bow:** Maneuver with Reason
+
+
+## Armour
+
+- **Brigandine:** Defend with Vigor, **Fortified,** `Cumbersome`
+- **Gambeson:** Defend with Vigor, **Reliable**
+- **Shield:** Defend with Reason, **Bulwark,** `Cumbersome`
+
+### Armour Properties
+
+- **Bulwark:** May add armor rating as dice to a defense test at the cost of degrading this armor by **1**
+- **Fortified:** Does not degrade if armour rating is greater then the amount of successed required to succeed instead of double
+- **Refined:** Requires **1** additional success when creating and repairing
+- **Reliable:** Degrades below armour rating **1** only if you rolled at least one **1**
+- `Cumbersome`
