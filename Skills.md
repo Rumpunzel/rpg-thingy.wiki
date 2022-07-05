@@ -51,7 +51,9 @@ When you Power Through as a group, divide Conditions evenly (rounding up) among 
 > Outside the city, Cyrene meets up with her accomplice Maro, who comes to her with grave news. They must defininitely need to enter the sultan's city tonight. Maro remembers scaffolding at a piece of collapsing wall. When they arrive they are in luck. Not guards in sight. But scaling the city wall will not be an easy task.
 > The GM sets the obstacle to climb the wall at **2.** Cyrene and Maro attempt to climb the wall together, which increased the obstacle to **3.** They both test their Maneuver and choose the Approach Reason as they try to infiltrate into the city. Maro only rolled **1** success but thankfully Cyrene rolled **2** for a total of **3**. Alone, Maro would not have managed to scale the wall but together they prevailed and are finally inside.
 
-## Influence
+## Skill List
+
+### Influence
 Whenever you aim to change someone else's mind or impose your will on others or defend against such efforts, roll Influence.
 
 **Vigor:** Oratory, Intimidation, Taunting, Performing, Drinking
@@ -59,7 +61,7 @@ Whenever you aim to change someone else's mind or impose your will on others or 
 **Reason:** Negotiation, Rhetoric, Instruction, Mediation
 
 
-## Fight
+### Fight
 Whenever you aim to harm someone else or defend against being harmed in a physical altercation, roll Fight.
 
 **Vigor:** Axe, Halberd, Brawling, Armour, biting through the pain
@@ -67,7 +69,7 @@ Whenever you aim to harm someone else or defend against being harmed in a physic
 **Reason:** Bow, Spear, Shield, Footwork
 
 
-## Maneuver
+### Maneuver
 Whenever you aim to overcome an obstacle in your path, be it distance, hurdles, or difficult terrain, roll Maneuver.
 
 **Vigor:** Sprinting, moving heavy obstacles, endurance running, swimming against the current
@@ -75,7 +77,7 @@ Whenever you aim to overcome an obstacle in your path, be it distance, hurdles, 
 **Reason:** Infiltration
 
 
-## Wilderness
+### Wilderness
 Whenever you aim to navigate the wilds, aim to survive natural forces, or set up camp in the wild, roll Wilderness.
 
 **Special Uses:** Resting in the wilderness, Navigating between points of interest
@@ -85,7 +87,7 @@ Whenever you aim to navigate the wilds, aim to survive natural forces, or set up
 **Reason:** Scouting, Pathfinding, Trapping, Astrology, Tracking
 
 
-## Craft
+### Craft
 Whenever you aim to create new, or improve or destroy existing items and structures, or generally work with your hands roll Craft.
 
 **Special Uses:** Creating Preparations, Improving Preparations
@@ -95,7 +97,7 @@ Whenever you aim to create new, or improve or destroy existing items and structu
 **Reason:** Engineering, Cartography, Field Dressing, Surgery
 
 
-## Resources
+### Resources
 Whenever you aim to call on existing connections, funds or knowledge, or aim to create new ones, roll Resources.
 
 **Special Uses:** Resting in settlements, Buying and selling Preparations, Creating Currency Preparations
