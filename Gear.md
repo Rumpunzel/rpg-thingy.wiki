@@ -1,10 +1,10 @@
-Gear Preparations may have additional properties and/or Traits (which work as other Traits do).	
+Gear [Preparations](Preparations) may have additional properties and/or [Traits](Traits) (which work as other Traits do).	
 
-These properties are only for Fight Conflicts, only when the Preparation is invoked, and only as long as the Preparation has a rating of at least **1.**
+These properties are only for [Fight](Skills#fight) [Conflicts](Conflict), only when the Preparation is used, and only as long as the Preparation has a rating of at least **1.**
 
 The Traits may be invoked in whatever context seems appropriate.
 
-Weapon Preparations may be used to attack with a different Approach than they were intended for, but will only be treated as half its quality (rounded down) for that purpose.
+Weapon Preparations may be used to attack with a different [Approach](Approaches) than they were intended for, but will only be treated as half its quality (rounded down) for that purpose.
 
 Armor Preparations may be used to defend with a different Approach than they were intended for, but will only be treated as half its quality (rounded down) for that purpose.
 
@@ -25,13 +25,13 @@ Armor Preparations may be used to attack with Fight, but will only be treated as
 ### Weapon Properties
 
 - **Deadly:** For each rolled **6,** treat this weapon's rating is if it were **1** greater
-- **Defensive:** Full weapon rating for defending with Intuition
+- **Defensive:** Full weapon rating for defending with
 - **Missile:** Only usable with a bow
 - **Ranged:** No Morale damage for your team when attacking and if weapon rating is not enough to succeed
-- **Reach:** Full weapon rating for Maneuver Positioning during Conflicts
+- **Reach:** Full weapon rating for [Maneuver](Skills#maneuver) [Positioning](Conflict#positioning) during Conflicts
 - **Refined:** Requires **1** additional success when creating and repairing
 - **Versatile:** Full weapon rating when attacking with any Approach
-- **Wicked:** May add weapon rating to dice gained from Boon at the cost of degrading this weapon by **1**
+- **Wicked:** May add weapon rating to dice gained from [Boon](Traits#boons) at the cost of degrading this weapon by **1**
 
 
 ## Special Gear
