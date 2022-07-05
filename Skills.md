@@ -19,8 +19,6 @@
 
 **Let It Ride:** If you fail a test, you may not repeat this combination of Skill and Approach again until something fundamentally changes about the situation.
 
-**Power Through:** In some cases the GM might give you the opportunity to succeed at a cost. To do so gain a Condition with a rating equal to the number of successes your were short of a successful roll representing your exhaustion as you powered through to your goal and turn the roll into a success (You still get Insight).
-
 > Cyrene wants to enter the sultan's city but the gates are closed and will not open before sunrise. She decides to try her luck anyway. As she approaches the gate, she winks at the younger of the two guards.
 >
 > The Skill is obvious in this scenario, she wants to Influence the guards to let her pass. Cyrene is trained at Influence, so for her every face of a **5** or higher is a success.
@@ -37,11 +35,13 @@ In general, a Static Obstacle will always be between **1** and **3.** Should a S
 
 There are some Static Obstacles which work a little differently. When improving Preparations, for example, the obstacle depends on the Preparations rating and may even exceed **3.** These kinds of tests do not require Conflicts to be resolved, they are simply very rare occurences for a master to display their skill.
 
+**Power Through:** In some cases, you might want to succeed at a cost. You may increase the number of successes you have rolled up to obstacle number (though by no more than **3**), then you gain a Condition with a rating equal to the number of successes you added this way representing your exhaustion as you powered through to your goal and turn the roll into a success.
+
 > The GM decides convincing the guards to let Cyrene pass will not require more than a Static Obstacle.
 >
 > The base obstacle for the test is **1** but the sultan's city has the Trait `Under Martial Law` with a rating of **1** and the curfew will make it harder for Cyrene to get into the city. The GM increased the obstacle by the Trait's rating and it is now **2.**
 >
-> Cyrene throws her **5** dice. Two dice come up **1** and, as she chose Intuition as her Approach, she can roll those dice again. Her result now is **2, 3, 4, 4, 6.** All dice which come up **5+** are successes for her, so she did get **1** success. Had there not been a curfew, she would have gotten into the city.
+> Cyrene throws her **5** dice. Two dice come up **1** and, as she chose Intuition as her Approach, she can roll those dice again. Her result now is **2, 3, 4, 4, 6.** All dice which come up **5+** are successes for her, so she did get **1** success. Had there not been a curfew, she would have gotten into the city. She decides not to Power Through, she came to the city to rest not exhaust herself even more.
 >
 > She gains **1** Insight, as she was **1** success short of achieving her goal and must now try another way to get into the city. She could try to frighten the guards into letting her pass, but with her Vigor rating of **3,** she fears this might go poorly for her and decides against it.
 
@@ -56,19 +56,17 @@ A [Conflict](Conflict) is a series of Contests.
 
 ### Group Tests
 
-Sometimes characters act in tandem with each other, using the same Skill and the same approach to achieve the same goal. When they do, everyone tests and adds their successes together to determine if you failed or passed as a group.
+Sometimes characters act in tandem with each other, using the same Skill and the same approach to achieve the same goal. When they do, everyone tests and adds their successes together to determine if they manage to succeed as a group.
 
-Though, the difficulty for the test is increased by **1** for each participant beyond the first.
+For each participant beyond the first, the difficulty for the test is increased by **1.**
 
 When a group is opposed in a Contest, the opposing side adds **1** die for each participant beyond the first.
 
-Additionally, should the group test not succeed, then each character in the group resolves eventual repercussions (including Insight) independantly, comparing their successes to the original difficulty.
+When a group test fails, each character in the group resolves eventual repercussions (including Insight) independently, comparing their successes to the test's obstacle.
 
-When you Power Through as a group, divide Conditions evenly (rounding up) among all group members.
-
-> Outside the city, Cyrene meets up with her accomplice Maro, who comes to her with grave news. They must defininitely need to enter the sultan's city tonight. Maro remembers scaffolding at a piece of collapsing wall. When they arrive they are in luck. Not guards in sight. But scaling the city wall will not be an easy task.
+> Outside the city, Cyrene meets up with her travel companion Maro, who comes to her with grave news. They must defininitely need to enter the sultan's city tonight. Maro remembers scaffolding at a piece of collapsing wall. When they arrive they are in luck. Not guards in sight. But scaling the city wall will not be an easy task.
 >
-> The GM sets the obstacle to climb the wall at **2.** Cyrene and Maro attempt to climb the wall together, which increased the obstacle to **3.** They both test their Maneuver and choose the Approach Reason as they try to infiltrate into the city. Maro only rolled **1** success but thankfully Cyrene rolled **2** for a total of **3**. Alone, Maro would not have managed to scale the wall but together they prevailed and are finally inside.
+> The GM sets the obstacle to climb the wall at **2.** Cyrene and Maro attempt to climb the wall together, which increased the obstacle to **3.** They both test their Maneuver and choose the Approach Reason as they try to infiltrate into the city. Maro only rolls **1** success but, thankfully, Cyrene rolls **2** successes for a total of **3**. Alone, Maro would not have managed to scale the wall but together they prevailed and are finally inside.
 
 
 
