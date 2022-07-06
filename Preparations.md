@@ -8,11 +8,11 @@ If a Preparation's quality rating drops to 0, it can no longer be used.
 
 When you use a Preparation to increase your successes, you do not gain more [Insight](Insight). You only get Insight for successes you have actually rolled.
 
-**Off-label Usage:** When using a Preparation for with Skill other than its intended purpose, its rating is considered to be halved (rounded down) for that test. When using a Preparation with an [Approach](Approaches) other than its intended purpose, its rating is considered to be halved (rounded down) for that test. After rounding down, a Preparation's rating is always at least **1.**
+**Off-label Usage:** When using a Preparation for with Skill other than its intended purpose, its rating is considered to be halved (rounded down) for that test. When using a Preparation with an [Approach](Approaches) other than its intended purpose, its rating is considered to be halved (rounded down) for that test. After rounding down, a Preparation's rating is always at least **1.** If a Preparation is not intended for a use case but it just makes perfect sense in the narrative in that moment, the GM may allow you to use a Preparation without halving its rating.
 
 **Masterwork:** A Preparation does not degrade if its rating is more than double the amount of successes required to succeed on the test it is used.
 
-Preparations may have additional properties such as weapons being able to used as Preparations for other Skills than Fight or granting other boons or have Traits of their own (see [Gear](#gear)).
+Preparations may have additional properties such as weapons being able to used as Preparations for other Skills than Fight or granting other boons or have Traits of their own (see [Gear](Gear)).
 
 You may buy new Preparations and create new Preparations or improve Preparations you already own (see [Resting](Resting)).
 
