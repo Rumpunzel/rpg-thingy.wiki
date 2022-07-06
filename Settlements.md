@@ -1,3 +1,11 @@
+Something about Settlements
+
+
+## Supply Rating
+
+
+### Constructing a Settlement from the Ground up
+
 According to the Masterwork rule, Preparations with rating **3** or higher to not degrade for simple tests with only obstacle **1.** As Preparations need not only be items or favours but also structures, this has helpful implications for building a coherent and interconnected world and something called its support rating.
 
 The support rating of a structure Preparations is the highest obstacle of test it can be used on without degrading.
