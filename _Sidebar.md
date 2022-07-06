@@ -3,6 +3,8 @@
     - [Approaches](Approaches)
     - [Skills](Skills)
     - [Traits](Traits)
+    - [Conditions](Conditions)
+    - [Boons & Banes](Boons-&-Banes)
     - [Insight](Insight)
     - [Talents](Talents)
 - [Preparations](Preparations)
