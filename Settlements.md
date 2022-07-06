@@ -19,7 +19,7 @@ The support rating of a structure Preparations is the highest obstacle of test i
 >
 > (Note that the bridge will still degrade by obstacles higher than its support rating, for example a ox and cart crossing the river, which would be a obstacle **2** test)
 
-### Justifying Supply Rating
+### Calculating Supply Rating
 
 When multiple structures with a support rating of at least **1** accumulate, and people live there, that is called a settlement.
 
