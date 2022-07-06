@@ -1,6 +1,6 @@
 To rest, either test [Resources](Skills#resources) if you aim to rest in a settlement, or test [Wilderness](Skills#wilderness) if you aim to rest beyond the borders of civilization.
 
-Anyone resting with you may also test the appropriate [Skill](skills). If more than one participant tests the same [Approach](Approaches), the test is considered a group test, so for each participant beyond the first, the difficulty increases by 1 (1 success is lost; this makes it possible to gain [Insight](Insight) and [Conditions](Traits#conditions).
+Anyone resting with you may also test the appropriate [Skill](skills). If you are resting in a town, you will most likely get bonus dice for your rest roll (see [Settlements](Settlements). If more than one participant tests the same [Approach](Approaches), the test is considered a group test, so for each participant beyond the first, the difficulty increases by 1 (1 success is lost; this makes it possible to gain [Insight](Insight) and [Conditions](Traits#conditions).
 
 You may use [Preparations](Preparations) as usual, especially rations.
 
@@ -30,4 +30,4 @@ During a rest in a settlement, you have access to some additional, special skill
 
 If you have no Conditions, you may spend 3 actions to gain a beneficial Condition with rating **1** representing you are well rested.
 
-Any unspent actions you have at the end of a rest, are lost.
+Any unspent actions you have at the end of a rest are lost.
