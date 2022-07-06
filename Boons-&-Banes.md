@@ -33,7 +33,10 @@ A Bane is not itself a Condition, so if you are afflicted by both a Condition an
 
 ## Enduring Boons & Banes
 
-Sometimes extremely powerful effects like magic might create Boons or Banes that endure for longer but a moment and degrade by **1** rating when used instead of vanishing.
+Sometimes either extremely powerful effects like magic or the GM for narrative reasons might create Boons or Banes that endure for longer but a moment and degrade by **1** rating when used instead of vanishing. When an enduring Bane/Boon reaches a rating of **0,** it vanishes.
 
-They are still lost at the end of the Conflict/scene.
+Enduring Banes/Boons may exist beyond a single Conflict/scene, if it makes narrative sense.
 
+> Cyrene and Maro have snuck into a sleeping dragon's hoard to recover a long lost artifact. The GM makes it quite clear that any test they fail while searching for the artifact will draw the attention of the dragon, though, thankfully, the dragon is asleep and has an enduring Bane on it called `Slumbering` with a rating of **3.**
+>
+> Maro starts climbing the hoard of gold with a Maneuver test but the dice forsake him and he rolls no successes. He invokes the `Slumbering` Bane for free and adds **3** extra dice to his roll, turning it into a success, though the `Slumbering` Bane degrades to a rating of **2** as a result. The dragon turns in his sleep, one eye almost opens but Maro remains unnoticed. The two of them have some breathing room before the dragon wakes. For now.
