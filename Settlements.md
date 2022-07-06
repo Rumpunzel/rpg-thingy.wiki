@@ -1,10 +1,13 @@
 Something about Settlements
 
-
 ## Supply Rating
 
 
-### Constructing a Settlement from the Ground up
+
+## Constructing Settlements
+
+
+### Support Ratings
 
 According to the Masterwork rule, Preparations with rating **3** or higher to not degrade for simple tests with only obstacle **1.** As Preparations need not only be items or favours but also structures, this has helpful implications for building a coherent and interconnected world and something called its support rating.
 
@@ -16,11 +19,13 @@ The support rating of a structure Preparations is the highest obstacle of test i
 >
 > (Note that the bridge will still degrade by obstacles higher than its support rating, for example a ox and cart crossing the river, which would be a obstacle **2** test)
 
+### Justifying Supply Rating
+
 When multiple structures with a support rating of at least **1** accumulate, and people live there, that is called a settlement.
 
 > Next to the bridge with a support rating of **1,** a little town has formed around a magnificent mill Preparation with quality rating **5,** so its support rating is **2.**
 
-A settlement was a supply rating based on the surrounding Preparations and their support ratings. The supply rating is half of the sum of all relevant support ratings (rounded down).
+A settlement has a supply rating based on the surrounding Preparations and their support ratings. The supply rating is half of the sum of all relevant support ratings (rounded down).
 
 > The bridge and mill around the town have a combined support rating of **3,** so the supply rating of the town is **1.** Should the existing Preparations be improved and/or new supporting structures be built around the town, its supply rating would improve.
 
