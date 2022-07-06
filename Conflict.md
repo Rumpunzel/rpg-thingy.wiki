@@ -4,7 +4,7 @@ Establish a Goal for each side.
 
 Form teams behind each Goal.
 
-Determine the relevant [Skill](skills) for the Conflict. (Fight for skirmishes; Influence for debates; Maneuver for chases; etc.)
+Determine the relevant [Skill](skills) for the Conflict. ([Fight](Skills#fight) for skirmishes; [Influence](Skills#influence) for debates; [Maneuver](Skills#maneuver) for chases; etc.)
 
 Name a captain for each side. Most of the time the person who initiated the conflict and their target.
 
@@ -20,12 +20,12 @@ Each participant now tests a Skill that is not the relevant Skill with an Approa
 
 The corresponding total is their team's Morale for this Conflict.
 
+Turn order for the Conflict is determined by the captains' successes. The captain with the most successes and their team go first etc. When two or more captains are tied, the team goes first where it makes more sense in the narrative; or, the team with the highest total Morale.
+
 - Then, each member of the initiating team chooses a benefit depending on their number of successes and the Skill they've tested.
-- Then, each member of the defending teams does so as well, unless they chose an Approach, which would force them to defend perfectly against the initiating captain's Disposition, then only the team members who achieved at least as many successes as the initiating teams's captain gain this benefit.
+- Then, each member of the defending teams does so as well, unless they chose an Approach, which would force them to defend perfectly against the initiating captain's Disposition, then only the team members who achieved at least as many successes as the initiating team's captain gain this benefit.
 
 These benefits only last for this Conflict.
-
-Turn order for the Conflict is determined by the captains' successes. The captain with the most successes and their team go first etc. When two or more captains are tied, the team goes first where it makes more sense in the narrative; or, the team with the highest total Morale.
 
 
 ## The Conflict
@@ -74,9 +74,9 @@ Should all teams lose the Conflict, it spells catastrophic disaster. Depending o
 
 During their turn, a participant may choose to surrender, removing themself from the Conflict. They can no longer influence the outcome but they are out of harm's way. When they do, they test the relevant Skill and reduce their own team's Morale by the number of successes they achieved.
 
-When a participant suffers Stress, they must gain a [Condition](traits#conditions) to absorb it. (E.g. if they were to suffer **2** Stress, they could either take a Condition with rating **2** or **3** to absorb it)
+When a participant suffers Stress, they must gain a [Condition](Conditions) to absorb it. (E.g. if they were to suffer **2** Stress, they could either take a Condition with rating **2** or **3** to absorb it)
 
-If a participant cannot fully absorb the Stress they suffer with a single Condition, they must immediately take a new or replace an old [Trait](traits) with a rating equal to the remaining Stress to absorb it. The Trait gains a name in accordance with the defeat they have suffered.
+If a participant cannot fully absorb the Stress they suffer with a single Condition, they must immediately take a new or replace an old [Trait](Traits) with a rating equal to the remaining Stress to absorb it. The Trait gains a name in accordance with the defeat they have suffered.
 
 Then, the participant must choose between the following two options:
 
@@ -88,7 +88,7 @@ Then, the participant must choose between the following two options:
 
 A participant's Last Stand represents one last chance to still achieve their team's Goal.
 
-They still stand strong even against the most desperate of odds."
+They still stand strong even against the most desperate of odds.
 
 The participant can still act normally in the Conflict, despite their grievous setbacks until they leave their Last Stand.
 
@@ -96,6 +96,6 @@ The participant's Approach they used to either attack or defend, which resulted 
 
 Resolve their actions as you normally would with the following exceptions:
 
-- During their Last Stand, if any of their actions causes the Morale of an opposing team to fall to **0,** the participant gains to a new Legacy with rating **1** or adds **1** to an existing, fitting Legacy for the Approach they've used for that winning action.
+- During their Last Stand, if any of their actions causes the Morale of an opposing team to fall to **0,** the participant gains to a new [Legacy](Traits#legacies) with rating **1** or adds **1** to an existing, fitting Legacy for the Approach they've used for that winning action.
 - When all opposing teams have lost the Conflict, they leave their Last Stand, their Approaches are no longer doomed, and they live to see another day.
 - If at the any point during a participant's Last Stand, they suffer any Stress, they perish. (Depending on the type of Conflict, they either die in battle, are exiled forever, completely lose their mind, etc.)
