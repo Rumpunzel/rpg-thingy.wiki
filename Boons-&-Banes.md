@@ -1,19 +1,39 @@
-Sometimes during a scene or Conflict you want to help yourself or an ally, or hinder an opponent. In that case, you may create a Boon to aid or a Bane to hinder.
+Sometimes during a scene or [Conflict](Conflict) you want to help yourself or an ally, or hinder an opponent. In that case, you may create a Boon to aid or a Bane to hinder.
 
-To do so, test a skill. In Conflicts you may to so during Positioning and hence, also during the Conflict like any other Positioning. The number of successes determines the Boon's/Bane's rating.
+To do so, test a skill. In Conflicts you may to so during [Positioning](Conflict#positioning) and hence, also during the Conflict like any other Positioning. The number of successes determines the Boon's/Bane's rating.
 
-Boons & Banes only last for the context they were created in, so for the duration of the Conflict or for the duration of the scene.
+By spending **1** Insight, you may also turn excess successes after you have succeeded on a test into a Boon on yourself or, if you succeeded in a Contest, into a Bane on your opponent.
+
+Boons & Banes may be used with any [Skill](Skills) and [Approach](Approaches) so long as it makes sense in the narrative but they only last for the context they were created in, so for the duration of the Conflict or for the duration of the scene.
+
 
 ## Boons
 
-Boons work like a mix between Traits and Preparations. You may either invoke them (without spending Insight) to add their rating as dice to your roll like a Trait or use them to treat your roll as had you rolled that many successes like a Preparation. Though Boons are one-use only. After they are used or invoked, they vanish.
+A Boon may be used like a [Trait](Traits), though you may invoke it for free (without having to spend Insight) to add its rating as dice to your roll. Boons are one-use only. After they are used or invoked, they vanish.
 
-Boons & Banes may be used with any Skill and Approach so long as it makes sense in the narrative.
+Boons are not themself Traits. You may invoke both a Trait and a Boon on the same roll.
 
-> Cyrene wants to hide and sneak behind enemy lines. She tests Maneuver with the Approach of Intuition to create a Boon named `Hidden from Sight` with rating equal to her successes (**2** in this case) on herself. She may now invoke that Boon to gain extra dice when she attacks, though after she does, the Boon is used and vanishes.
+> Cyrene wants to hide and sneak behind enemy lines. The camp is well guarded; someone is expecting her. The GM sets the obstacle to sneak into the camp at **2.** Cyrene tests Maneuver with the Approach of Intuition as she steps from shadow to shadow and rolls a phenomenal **5** successes. Easily enough to succeed. She spends **1** Insight and turns the **3** excess successes into a Boon named `Hidden from Sight` with rating **3** on herself.
+>
+> In the enemy camp, she finds her target of her assassination mission: the loathsome merchant king Samson. Cyrene and the GM agree that they are more interested in the fallout of this event than the assassination itself, so murdering the merchant discretely and making it out unseen will be a resolved with a  single test with obstacle **3.**
+>
+> Cyrene's initial roll shows only **2** successes but she may now invoke her Boon `Hidden from Sight` to gain **3** extra dice for her assassination attempt. The **3** extra dice turn her attempt into a success. The Boon has been used and vanishes and so does Cyrene into the night.
+
 
 ## Banes
 
-Banes work similarly to Conditions, though Banes are one-use only. After a Bane's rating was added to an obstacle or a roll, it vanishes.
+Banes are temporary [Conditions](Conditions), though Banes, like Boons, are one-use only. After a Bane's rating was added to an obstacle or a roll, it vanishes.
 
-> Maro wants to intimidate a foe in a physical altercation. He test Influence with the Approach of Vigor to create a Bane named `Cowed` with rating equal to his successes (**3** in this case) on his opponent. His opponent must now add **3** to obstacle of his next roll. If they do not, Maro will invoke the Bane for free on his next attack and add **3** dice which will no doubt spell disaster for his opponent. Either way, the Bane vanishes after it was used.
+A Bane is not itself a Condition, so if you are afflicted by both a Condition and a Bane, both will increase your obstacle.
+
+> In a back-alley duel, Maro wants to intimidate his foe. He test Influence with the Approach of Vigor and rolls **2** successes to create a Bane named `Cowed` with rating **2** on his opponent.
+>
+> His opponent must now add **2** to obstacle of his next attack roll. If they do not, Maro will invoke the Bane for free on his next attack and add **2** dice which will no doubt spell disaster for his opponent. Either way, the Bane vanishes after it was used.
+
+
+## Enduring Boons & Banes
+
+Sometimes extremely powerful effects like magic might create Boons or Banes that endure for longer but a moment and degrade by **1** rating when used instead of vanishing.
+
+They are still lost at the end of the Conflict/scene.
+
