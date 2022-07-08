@@ -18,21 +18,34 @@ You may only use a Trait once per roll, to either help or hinder you, not both.
 >
 > When she tries to balance across a raging river she adds **1** to the obstacle, which results in her falling into the water and gaining Insight instead of succeeding.
 
+By taking a Trait, a player signals to the group that they are interested in that particular part of the story or their character. The higher the rating of your Trait, the more they want the Trait to come up in the game. Consider this when choosing your own Traits. Think about what you want to experience during the game and try to model your character's Traits after the goal.
+
+> Maro has the Trait `Exiled sellsword of Gantha` with a rating of **2.** By taking this Trait, he let the group know quite a bit about what he wanted to experience with his character. His characters is a sellsword, so he will mostly likely want to invoke the Trait during fights. His character is also from a place called Gantha from which he has been exiled. By putting both of these aspects of his character into one Trait, he also signals that those two stories are somehow interconnected.
+>
+> He could have also split the Trait in two such as `Exile of Gantha` and `Famed sellsword` and given them different ratings, had one aspect been more important to him than the other or if they had nothing or little to do with each other in the story.
+
 
 ## Traits as Knowledge & Experience		
 
 If you have a Trait, all superficial or incomplete knowledge, rough outlines of facts, and solid knowledge of cornerstones and big events is always available to you. You may ask the GM for this at any time and you are invited to enrich the world with your descriptions of your character's experience any time you see fit.
 
-You may also spend **1** Insight on a Trait representing your experience or familiarity to create a mechanical advantage for you (mostly in the form of Traits). The better your rating, the more detailed, obscure information you may create or discover.
+You may also spend Insight on a Trait representing your experience or familiarity to create a mechanical advantage for you (mostly in the form of revealing new Traits). The better your rating, the more detailed, obscure information you may create or discover.
+
+> During their last adventure, Mare and Cyrene have crossed path with the robber king of Gantha and Maro got swept up in his character's path and now this robber king spells quite a bit of trouble. Though, as an `Exiled sellsword of Gantha`, there is for sure something Maro knows about this robber king that might aid them in their struggle.
 
 ### Discovering Traits
 
+You may also spend **1** Insight on a Trait representing your experience or familiarity to create a mechanical advantage for you (mostly in the form of revealing new Traits). The better your rating, the more detailed, obscure information you may create or discover.
 
 - **Rating 1:** Superficial or incomplete knowledge; rough outlines of facts; solid knowledge of cornerstones and big events
 - **Rating 2:** In-depth knowledge of the most common subject areas; rough outlines of obscure facts
 - **Rating 3+:** Expert at the topic; solid knowledge of even obscure facts and occurrences
 
 Alternatively, you may spend **1** Insight on a Trait to gain a Preparation with rating **1** representing something you would always carry with you considering the experience that Trait represents.
+
+### Creating Traits
+
+
 
 
 ## Legacies
