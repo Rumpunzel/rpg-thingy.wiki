@@ -1,10 +1,10 @@
-A Trait is a factual description about what makes your character extraordinary with mechanical weight. He may be beardy but if he has the Beardy Trait, he is so beardy, you want and may use it to your benefit and even your detriment.
+A Trait is a factual description about what makes your character extraordinary with mechanical weight. He may be beardy but if he has the `Beardy` Trait, he is so beardy, you want and may use it to your benefit and even your detriment.
 
 A Trait has a rating, usually ranging from **1** to **3.**
 
-When you test a skill, you may spend **1** Insight to invoke one of your Traits (add its rating as dice to your roll).
+When you test a skill, you may spend **1** [Insight](Insight) to invoke one of your Traits (add its rating as dice to your roll).
 
-Alternatively, when you test with a skill, you may add one of your Trait's ratings to the Static Obstacle (or give its rating as dice to your opponent in a Contest). This might increase the amount of Insight you will receive should you fail the test.
+Alternatively, when you test with a skill, you may add one of your Trait's ratings to the static obstacle (or give its rating as dice to your opponent in a contest). This might increase the amount of Insight you will receive should you fail the test.
 
 To use either of those benefits, the Trait must be somehow relevant to the fiction.
 
@@ -21,7 +21,12 @@ You may only use a Trait once per roll, to either help or hinder you, not both.
 
 ## Traits as Knowledge & Experience		
 
-You may also spend **1** Insight on a Trait representing your experience or learnedness to recall information about a relevant topic. The better your rating, the more detailed, obscure information you have access to. You may also, instead of asking the GM for knowledge, propose such a fact and bribe the GM with **1** Insight to make it real in the narrative.
+If you have a Trait, all superficial or incomplete knowledge, rough outlines of facts, and solid knowledge of cornerstones and big events is always available to you. You may ask the GM for this at any time and you are invited to enrich the world with your descriptions of your character's experience any time you see fit.
+
+You may also spend **1** Insight on a Trait representing your experience or familiarity to create a mechanical advantage for you (mostly in the form of Traits). The better your rating, the more detailed, obscure information you may create or discover.
+
+### Discovering Traits
+
 
 - **Rating 1:** Superficial or incomplete knowledge; rough outlines of facts; solid knowledge of cornerstones and big events
 - **Rating 2:** In-depth knowledge of the most common subject areas; rough outlines of obscure facts
@@ -34,7 +39,7 @@ Alternatively, you may spend **1** Insight on a Trait to gain a Preparation with
 
 Legacies are special and powerful Traits that are almost always positive.
 
-The only way to gain Legacies is through surviving Last Stands during Conflicts.
-Legacies are always associated with an Approach.
+The only way to gain Legacies is through surviving a [Last Stand](Conflict#last-stand) during a [Conflict](Conflict).
+Legacies are always associated with an [Approach](Approaches).
 
 When you invoke a Legacy and add its dice to your roll, you also add the associated Approach's dice modifier to that roll.
