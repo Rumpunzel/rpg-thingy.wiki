@@ -39,7 +39,9 @@ Sometimes either extremely powerful effects like magic or the GM for narrative r
 
 An enduring Boon degrades by **1** rating when it is used to add more than half (rounded down) of its rating as dice to a roll (instead of vanishing like normal Boon would).
 
-An enduring Bane degrades by **1** rating after its rating was added to an obstacle. When an enduring Bane/Boon reaches a rating of **0,** it vanishes.
+An enduring Bane degrades by **1** rating after its rating was added to an obstacle.
+
+When an enduring Bane/Boon reaches a rating of **0,** it vanishes.
 
 Enduring Banes/Boons may exist beyond a single Conflict/scene, if it makes narrative sense.
 
