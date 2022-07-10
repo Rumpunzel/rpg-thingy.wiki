@@ -35,7 +35,11 @@ A Bane is not itself a Condition, so if you are afflicted by both a Condition an
 
 ## Enduring Boons & Banes
 
-Sometimes either extremely powerful effects like magic or the GM for narrative reasons might create Boons or Banes that endure for longer but a moment. And enduring Boon degrades by **1** rating when it is used to add more than half (rounded down) of its rating as dice to a roll (instead of vanishing like normal Boon would). An enduring Bane degrades by **1** rating after its rating was added to an obstacle. When an enduring Bane/Boon reaches a rating of **0,** it vanishes.
+Sometimes either extremely powerful effects like magic or the GM for narrative reasons might create Boons or Banes that endure for longer but a moment.
+
+An enduring Boon degrades by **1** rating when it is used to add more than half (rounded down) of its rating as dice to a roll (instead of vanishing like normal Boon would).
+
+An enduring Bane degrades by **1** rating after its rating was added to an obstacle. When an enduring Bane/Boon reaches a rating of **0,** it vanishes.
 
 Enduring Banes/Boons may exist beyond a single Conflict/scene, if it makes narrative sense.
 
