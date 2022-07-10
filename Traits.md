@@ -2,7 +2,7 @@ A Trait is a factual description about what makes your character extraordinary w
 
 A Trait has a rating, usually ranging from **1** to **3.**
 
-When you test a skill, you may spend **1** [Insight](Insight) to invoke one of your Traits (add its rating as dice to your roll).
+When you test a skill, you may spend **1** [Insight](Insight) to invoke one of your Traits (add **1** die to your roll). Per test, you may do this a number of times up to the rating of our Trait (so for a Trait with rating **3,** you may spend up to **3** Insight to add up to **3** dice to your roll).
 
 Alternatively, when you test with a skill, you may add one of your Trait's ratings to the static obstacle (or give its rating as dice to your opponent in a contest). This might increase the amount of Insight you will receive should you fail the test.
 
@@ -55,4 +55,4 @@ Legacies are special and powerful Traits that are almost always positive.
 The only way to gain Legacies is through surviving a [Last Stand](Conflict#last-stand) during a [Conflict](Conflict).
 Legacies are always associated with an [Approach](Approaches).
 
-When you invoke a Legacy and add its dice to your roll, you also add the associated Approach's dice modifier to that roll.
+When you invoke a Legacy, you add its rating as dice to your roll (not only a single die), you also add the associated Approach's dice modifier to that roll.
