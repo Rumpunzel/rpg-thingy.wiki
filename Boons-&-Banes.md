@@ -9,7 +9,7 @@ Boons & Banes may be used with any [Skill](Skills) and [Approach](Approaches) so
 
 ## Boons
 
-A Boon may be used like a [Trait](Traits), though you may invoke it for free (without having to spend Insight) to add its rating as dice to your roll. Boons are one-use only. After they are used or invoked, they vanish.
+A Boon may be used similarly to a [Trait](Traits), though you may invoke it for free (without having to spend Insight) and you add its full rating as dice to your roll (instead of only a single die). Boons are one-use only. After they are used or invoked, they vanish.
 
 Boons are not themself Traits. You may invoke both a Trait and a Boon on the same roll.
 
