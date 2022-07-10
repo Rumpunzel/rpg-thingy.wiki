@@ -9,7 +9,9 @@ Boons & Banes may be used with any [Skill](Skills) and [Approach](Approaches) so
 
 ## Boons
 
-A Boon may be used similarly to a [Trait](Traits), though you may invoke it for free (without having to spend Insight) and you add its full rating as dice to your roll (instead of only a single die). Boons are one-use only. After they are used or invoked, they vanish.
+A Boon may be used similarly to a [Trait](Traits), though you may invoke it for free (without having to spend Insight) and you may add dice up to its full rating to your roll (instead of only a single die).
+
+Most Boons are one-use only. If you add more than half (rounded down) of a Boons rating to a roll, it vanishes.
 
 Boons are not themself Traits. You may invoke both a Trait and a Boon on the same roll.
 
@@ -22,7 +24,7 @@ Boons are not themself Traits. You may invoke both a Trait and a Boon on the sam
 
 ## Banes
 
-Banes are temporary [Conditions](Conditions), though Banes, like Boons, are one-use only. After a Bane's rating was added to an obstacle or a roll, it vanishes.
+Banes are temporary [Conditions](Conditions), though Banes, are one-use only. After a Bane's rating was added to an obstacle or a roll, it vanishes.
 
 A Bane is not itself a Condition, so if you are afflicted by both a Condition and a Bane, both will increase your obstacle.
 
@@ -33,7 +35,7 @@ A Bane is not itself a Condition, so if you are afflicted by both a Condition an
 
 ## Enduring Boons & Banes
 
-Sometimes either extremely powerful effects like magic or the GM for narrative reasons might create Boons or Banes that endure for longer but a moment and degrade by **1** rating when used instead of vanishing. When an enduring Bane/Boon reaches a rating of **0,** it vanishes.
+Sometimes either extremely powerful effects like magic or the GM for narrative reasons might create Boons or Banes that endure for longer but a moment. And enduring Boon degrades by **1** rating when it is used to add more than half (rounded down) of its rating as dice to a roll (instead of vanishing like normal Boon would). An enduring Bane degrades by **1** rating after its rating was added to an obstacle. When an enduring Bane/Boon reaches a rating of **0,** it vanishes.
 
 Enduring Banes/Boons may exist beyond a single Conflict/scene, if it makes narrative sense.
 
