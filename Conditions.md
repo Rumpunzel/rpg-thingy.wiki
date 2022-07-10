@@ -1,4 +1,4 @@
-Conditions work just like Traits, only that they are almost always negative.
+Conditions work similarly to Traits, only that they are almost always negative.
 
 It also always assumed that the GM compels your Condition with the highest rating, meaning you must spend 1 Insight to ignore it or add its rating to each obstacle you face.
 
