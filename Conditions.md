@@ -10,8 +10,8 @@ Whenever you inflict a Condition on someone else, you immediately gain **1** Ins
 
 In very rare circumstances, you might get a beneficial Condition. Though it works more like a temporary Trait which you can invoke to your advantage.
 
-You may invoke a beneficial Condition without spending Insight. If you do, the Condition is lost.
-Additionaly, whenever you gain a Condition with rating equal to or less than the rating of one of your beneficial Conditions, you may discard the beneficial Condition instead of gaining the new Condition.
+You may invoke a beneficial Condition without spending Insight. If you do, you add its full rating as dice to your roll (instead of only **1**), however, when you do so, the Condition is lost.
+Additionally, whenever you gain a Condition with rating equal to or less than the rating of one of your beneficial Conditions, you may discard the beneficial Condition instead of gaining the new Condition.
 
 You may only gain beneficial Conditions if you currently have no other detrimental Conditions.
 
@@ -20,6 +20,8 @@ You may only gain beneficial Conditions if you currently have no other detriment
 
 Additionally to your own, you may also invoke your opponents' detrimental Traits and/or Conditions to your advantage. To do so, you must first know of your opponent having said Trait. You always know of any Condition you have inflicted yourself.
 
-To do so, give them 1 Insight and add the Trait's rating as dice to your roll.
+**Invoking an opponent's Condition:** Give them 1 Insight and add the Condition's rating as dice to your roll.
+
+**Invoking an opponent's Trait:** Give them 1 Insight to add **1** die to your roll. You may do this a number of times up to the Trait's rating.
 
 Your Opponent may also have beneficial Traits, though you cannot directly interact with them as as they are treated as Preparations (see more under [Adversaries](Adversaries)).
