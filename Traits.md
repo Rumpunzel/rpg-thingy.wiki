@@ -55,4 +55,4 @@ Legacies are special and powerful Traits that are almost always positive.
 The only way to gain Legacies is through surviving a [Last Stand](Conflict#last-stand) during a [Conflict](Conflict).
 Legacies are always associated with an [Approach](Approaches).
 
-When you invoke a Legacy, you add its rating as dice to your roll (not only a single die), you also add the associated Approach's dice modifier to that roll.
+You may invoke a Legacy only once per test, but when you do, you add its rating as dice to your roll (not only a single die), you also add the associated Approach's dice modifier to that roll.
