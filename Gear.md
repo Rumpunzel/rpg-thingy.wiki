@@ -1,4 +1,4 @@
-Gear [Preparations](Preparations) may have additional properties and/or [Traits](Traits) (which work as other Traits do).	
+Gear [Preparations](Preparations) may have additional properties, abilities (properties which may activated at the cost of quality rating), and/or [Traits](Traits) (which work as other Traits do).	
 
 These properties are only for [Fight](Skills#fight) [Conflicts](Conflict), only when the Preparation is used, and only as long as the Preparation has a rating of at least **1.**
 
@@ -22,16 +22,19 @@ Armor Preparations may be used to attack with Fight, but will only be treated as
 - **Spear:** Attack with Reason, **Reach**
 - **Arrows:** Attack with Reason, **Missile,** **Ranged**
 
+### Weapon Abilities
+
+- **Wicked:** When adding dice from a [Boon](Traits#boons), may also add weapon rating as dice to the roll at the cost of degrading this weapon by **1**
+
 ### Weapon Properties
 
-- **Deadly:** For each rolled **6,** treat this weapon's rating is if it were **1** greater
+- **Deadly:** For each rolled **6,** you may treat this weapon's rating is if it were **1** greater
 - **Defensive:** Full weapon rating for defending with
 - **Missile:** Only usable with a bow
 - **Ranged:** No Morale damage for your team when attacking and if weapon rating is not enough to succeed
 - **Reach:** Full weapon rating for [Maneuver](Skills#maneuver) [Positioning](Conflict#positioning) during Conflicts
 - **Refined:** Requires **1** additional success when creating and repairing
 - **Versatile:** Full weapon rating when attacking with any Approach
-- **Wicked:** May add weapon rating to dice gained from [Boon](Traits#boons) at the cost of degrading this weapon by **1**
 
 
 ## Special Gear
@@ -45,10 +48,16 @@ Armor Preparations may be used to attack with Fight, but will only be treated as
 - **Gambeson:** Defend with Vigor, **Reliable**
 - **Shield:** Defend with Reason, **Bulwark,** `Cumbersome`
 
-### Armour Properties
+### Armour Abilities
 
 - **Bulwark:** May add armor rating as dice to a defense test at the cost of degrading this armor by **1**
+
+### Armour Properties
+
 - **Fortified:** Does not degrade if armour rating is greater then the amount of successed required to succeed instead of double
 - **Refined:** Requires **1** additional success when creating and repairing
 - **Reliable:** Degrades below armour rating **1** only if you rolled at least one **1**
+
+### Armour Traits
+
 - `Cumbersome`
