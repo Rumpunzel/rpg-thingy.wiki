@@ -19,4 +19,5 @@
     - [Adversaries](Adversaries)
 - [Resting](Resting)
     - [Settlements](Settlements)
+- [Advancement](Advancement)
 - [Character Templates](Character-Templates)
