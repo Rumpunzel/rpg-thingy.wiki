@@ -16,8 +16,8 @@ Armor Preparations may be used to attack with Fight, but will only be treated as
 ## Weapons
 
 - **Sword:** Attack with any Approach, **Defensive,** **Refined,** **Versatile**
-- **Axe:** Attack with Vigor, **Deadly**
-- **Polearm:** Attack with Vigor, **Deadly,** **Reach,** **Refined**
+- **Pollaxe:** Attack with Vigor, **Deadly,** **Reach,** **Refined**
+- **Warhammer:** Attack with Vigor, **Deadly**
 - **Knives:** Attack with Intuition, **Wicked**
 - **Spear:** Attack with Reason, **Reach**
 - **Arrows:** Attack with Reason, **Missile,** **Ranged**
@@ -28,8 +28,8 @@ Armor Preparations may be used to attack with Fight, but will only be treated as
 
 ### Weapon Properties
 
-- **Deadly:** For each rolled **6,** you may treat this weapon's rating is if it were **1** greater
-- **Defensive:** Full weapon rating for defending with
+- **Deadly:** If you rolled a **6,** you may treat this weapon's rating as if it were **1** greater
+- **Defensive:** Full weapon rating for defending with [Intuition](Approaches#intuition)
 - **Missile:** Only usable with a bow
 - **Ranged:** No Morale damage for your team when attacking and if weapon rating is not enough to succeed
 - **Reach:** Full weapon rating for [Maneuver](Skills#maneuver) [Positioning](Conflict#positioning) during Conflicts
