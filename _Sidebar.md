@@ -9,6 +9,7 @@
 - [Preparations](Preparations)
     - [Gear](Gear)
 - [Conflict](Conflict)
+    - [Static Conflicts](Static Conflicts)
     - [Boons & Banes](Boons-&-Banes)
     - [Influence Conflicts](Influence-Conflicts)
     - [Fight Conflicts](Fight-Conflicts)
