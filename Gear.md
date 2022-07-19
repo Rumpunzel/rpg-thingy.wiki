@@ -16,11 +16,18 @@ Armor Preparations may be used to attack with Fight, but will only be treated as
 ## Weapons
 
 - **Sword:** Attack with any Approach, **Defensive,** **Refined,** **Versatile**
+
 - **Pollaxe:** Attack with Vigor, **Deadly,** **Reach,** **Refined**
+
 - **Warhammer:** Attack with Vigor, **Deadly**
+
 - **Knives:** Attack with Intuition, **Wicked**
-- **Spear:** Attack with Reason, **Reach**
+
 - **Arrows:** Attack with Reason, **Missile,** **Ranged**
+
+- **Spear:** Attack with Reason, **Reach**
+
+- **Bow:** Maneuver with Reason, **Clumsy,** **Reach,** **Tactical**
 
 ### Weapon Abilities
 
@@ -28,24 +35,23 @@ Armor Preparations may be used to attack with Fight, but will only be treated as
 
 ### Weapon Properties
 
+- **Clumsy:** Weapon rating is halved (rounded down) when attacking with this weapon
 - **Deadly:** If you rolled a **6,** you may treat this weapon's rating as if it were **1** greater
 - **Defensive:** Full weapon rating for defending with [Intuition](Approaches#intuition)
 - **Missile:** Only usable with a bow
 - **Ranged:** No Morale damage for your team when attacking and if weapon rating is not enough to succeed
-- **Reach:** Full weapon rating for [Maneuver](Skills#maneuver) [Positioning](Conflict#positioning) during Conflicts
+- **Reach:** May add weapon rating as dice for [Maneuver](Skills#maneuver) [Positioning](Conflict#positioning) using [Reason](Approaches#reason)
 - **Refined:** Requires **1** additional success when creating and repairing
+- **Tactical:** Boons created by Maneuver during Positioning using this weapon's extra **Reach** dice, are [enduring](Boons-&-Banes#enduring-boons--banes)
 - **Versatile:** Full weapon rating when attacking with any Approach
-
-
-## Special Gear
-
-- **Bow:** Maneuver with Reason
 
 
 ## Armour
 
 - **Brigandine:** Defend with Vigor, **Fortified,** `Cumbersome`
+
 - **Gambeson:** Defend with Vigor, **Reliable**
+
 - **Shield:** Defend with Reason, **Bulwark,** `Cumbersome`
 
 ### Armour Abilities
