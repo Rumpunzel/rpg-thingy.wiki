@@ -5,6 +5,8 @@ Each Aspect also has a unique Dice Modifier that changes a few things about dice
 https://anydice.com/program/294e7
 
 
+
+
 ## Vigor
 
 Vigor encompasses strength, both of body and mind; endurance; tenacity; ferocity; panache; and power of will.
@@ -13,7 +15,9 @@ It is the most direct approach. It's a matter of facing problems head-on, courag
 
 You approach a challenge with Vigor whenever you swing your mighty axe in a blinded rage, whenever you embolden your compatriots with a fiery speech, whenever you weave a heart-breaking tune on your lyre, or whenever remain calm even in the face of a terrifying acid-spewing monstrosity.
 
-**Dice Modifier:** For every die whose face comes up as a 6, roll an additional die. If that additional die also comes up a 6, it explodes as well. Continue this process until you have rolled an additional die for each 6 you've rolled.	
+**Dice Modifier:** For every die whose face comes up as a 6, roll an additional die. If that additional die also comes up a 6, it explodes as well. Continue this process until you have rolled an additional die for each 6 you've rolled.
+
+
 
 
 ## Intuition
@@ -24,7 +28,9 @@ It is the most reactive approach. It's a matter of facing problems in the moment
 
 You approach a challenge with Intuition whenever you swirl your blade like a derwish, whenever you outfox your enemies with your silver tongue, whenever you know exactly the right thing to say in the face of defeat, whenever you escape disaster by a hair's breadth without breaking a sweat.
 
-**Dice Modifier:** For every die whose face comes up as a 1, you roll it again. If that die comes up a 1 again, repeat this process. Continue this until there are no 1's left in your pool.	
+**Dice Modifier:** For every die whose face comes up as a 1, you roll it again. If that die comes up a 1 again, repeat this process. Continue this until there are no 1's left in your pool.
+
+
 
 
 ## Reason
@@ -35,7 +41,9 @@ It is the most thoughtful approach. It's a matter of facing problems on your own
 
 You approach a challenge with Reason whenever you fell the rider approaching from the horizon with a single arrow, whenever you facilitate genuine understanding between warring parties, whenever doom misses you by a mile as you were expecting it, whenever you find yourself in a race with fate one step ahead.	
 
-**Dice Modifier:** After the dice have been cast, you may ignore the result and roll all dice again.	
+**Dice Modifier:** After the dice have been cast, you may ignore the result and roll all dice again.
+
+
 
 
 ## Disposition
@@ -46,7 +54,7 @@ Your Disposition may force your target to perfectly defend against you. Which me
 
 Your disposition represents a certain knack you have against the other approaches, a weakness you might exploit. But beware, for your enemies also have dispositions!
 
-### Disposition I
+#### Disposition I
 
 **Reason must defend perfectly against your Vigor:** You are a force too overwhelming, your attacks are too mighty, your speeches are too gripping, they cannot be faced with a cool demeanour for you leave no demeanour cool.
 
@@ -54,7 +62,7 @@ Your disposition represents a certain knack you have against the other approache
 
 **Intuition must defend perfectly against your Reason:** Your plans are too well thought out, your attacks are too precise, your rhetorical traps are too sophisticated, they cannot be weaseled out of for you have thought of everything.
 
-### Disposition II
+#### Disosition II
 
 **Intuition must defend perfectly against your Vigor:** You are a force too overwhelming, your attacks are too mighty, your speeches are too gripping, they cannot be faced with the cowardice of a weasel for you leave no place left to hide.
 

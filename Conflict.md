@@ -9,6 +9,8 @@ Determine the relevant [Skill](skills) for the Conflict. ([Fight](Skills#fight) 
 Name a captain for each side. Most of the time the person who initiated the conflict and their target.
 
 
+
+
 ## Positioning
 
 Each captain chooses an [Approach](approaches). Their chosen Approach's rating is each team's base Morale.
@@ -26,6 +28,36 @@ Turn order for the Conflict is determined by the captains' successes. The captai
 - Then, each member of the defending teams does so as well, unless they chose an Approach, which would force them to defend perfectly against the initiating captain's Disposition, then only the team members who achieved at least as many successes as the initiating team's captain gain this benefit.
 
 These benefits only last for this Conflict.
+
+
+
+### Benefits
+
+- Create a Trait on the scene with rating equal to your successes
+- Create a Boon on yourself, the scene, or an ally with rating equal to your successes
+- Create a Bane on a known opponent with rating equal to your successes
+
+#### Vigor
+
+- Add your successes to your team's Morale again
+
+#### Intuition
+
+- Add your successes to your captain's successes when determining turn order
+
+#### Reason
+
+- Learn of 
+
+
+
+### Immediate Conflicts
+
+Sometimes the story demands some form of arbitration from the rules for a Conflict that started in the narrative without the rolling of dice and which does not want to be delayed any further. In that case, skip the Positioning phase of the Conflict.
+
+Practically all immediate Conflicts are assumed to be held between two participants. Turn order should emerge naturally from the narrative. Furthermore, immediate Conflicts are assumed to fight until one side surrenders. There are no Morale or Benefits in immediate Conflicts. 
+
+
 
 
 ## The Conflict
@@ -70,6 +102,8 @@ When only one team with at least **1** Morale remains, they win the Conflict and
 Should all teams lose the Conflict, it spells catastrophic disaster. Depending on the narrative, all teams might achieve their Goals or none at all. A battle might leave the countryside in ruins with neither party having achieved their objective; the plotting of two rival underground factions might drive them both to ruin as they assure their mutual destruction; a heated debate between the king and his advisor about succession rights might end in them finding understanding for each other, leaving their disputes behind, and deciding on a third solution. When in doubt, settle for a compromise without any winners.
 
 
+
+
 ## Stress
 
 During their turn, a participant may choose to surrender, removing themself from the Conflict. They can no longer influence the outcome but they are out of harm's way. When they do, they test the relevant Skill and reduce their own team's Morale by the number of successes they achieved.
@@ -82,6 +116,7 @@ Then, the participant must choose between the following two options:
 
 - They immediately surrender from the Conflict.
 - They enter their Last Stand.
+
 
 
 ## Last Stand

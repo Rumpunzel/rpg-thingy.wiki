@@ -13,29 +13,42 @@ A **4+** means a character is an expert.
 A **3+** means a character is a master at their craft.
 
 
+
 ## Using Skills
 
-- Choose a goal to achieve.
-- Describe what action you would like to undertake in the fiction.
-- Choose a skill according to your goal and described action.
-- Pick an [Approach](Approaches). If you have already described an action, try and go with the approach most fitting. Otherwise, let your choice of approach guide your roleplay.
-- The GM may give you an additional die for great roleplay/clever thinking.
-- The GM decided if it will be a Static Obstacle or a Contest.
-- Roll all the dice for all sides.
-- Resolve your chosen Approach's dice modifier.
-- The target number for your dice is determined by the skill you've chosen. Every face of a die that comes up as at least that number, is a success, all others are failures.
-- Determine if you rolled more successes than the obstacle:
-    - **YES:** you get what you want.
-    - **TIE:** for tests against Static Obstacles, ties count as successful roles (see **YES**); for Contests, ties mean no one wins (see **NO**).
-    - **NO:** you do not get what you want. You gain **1** [Insight](Insight) for each success you've rolled.
+Choose a goal to achieve.
+
+Describe what action you would like to undertake in the fiction.
+
+Choose a skill according to your goal and described action.
+
+Pick an [Approach](Approaches). If you have already described an action, try and go with the approach most fitting. Otherwise, let your choice of approach guide your roleplay.
+
+The GM may give you an additional die for great roleplay/clever thinking.
+
+The GM decided if it will be a Static Obstacle or a Contest.
+
+Roll all the dice for all sides.
+
+Resolve your chosen Approach's dice modifier.
+
+The target number for your dice is determined by the skill you've chosen. Every face of a die that comes up as at least that number, is a success, all others are failures.
+
+Determine if you rolled more successes than the obstacle:
+- **YES:** you get what you want.
+- **TIE:** for tests against Static Obstacles, ties count as successful roles (see **YES**); for Contests, ties mean no one wins (see **NO**).
+- **NO:** you do not get what you want. You gain **1** [Insight](Insight) for each success you've rolled.
 
 **Let It Ride:** If you fail a test, you may not repeat this combination of Skill and Approach again until something fundamentally changes about the situation.
+
+
 
 > Cyrene wants to enter the sultan's city but the gates are closed and will not open before sunrise. She decides to try her luck anyway. As she approaches the gate, she winks at the younger of the two guards.
 >
 > The Skill is obvious in this scenario, she wants to Influence the guards to let her pass. Cyrene is trained at Influence, so for her every face of a **5** or higher is a success.
 >
 > For her Approach, she settles on Intuition. She is going with the flow, trying to draw something out of the guards to turn to her advantage. As her rating for Intuition is **5,** she will roll **5** dice.
+
 
 
 ### Static Obstacles
@@ -49,6 +62,8 @@ There are some Static Obstacles which work a little differently. When improving 
 
 **Power Through:** In some cases, you might want to succeed at a cost. You may increase the number of successes you have rolled up to obstacle number (though by no more than **3**), then you gain a Condition with a rating equal to the number of successes you added this way representing your exhaustion as you powered through to your goal and turn the roll into a success.
 
+
+
 > The GM decides convincing the guards to let Cyrene pass will not require more than a Static Obstacle.
 >
 > The base obstacle for the test is **1** but the sultan's city has the Trait `Under Martial Law` with a rating of **1** and the curfew will make it harder for Cyrene to get into the city. The GM increased the obstacle by the Trait's rating and it is now **2.**
@@ -58,12 +73,14 @@ There are some Static Obstacles which work a little differently. When improving 
 > She gains **1** Insight, as she was **1** success short of achieving her goal and must now try another way to get into the city. She could try to frighten the guards into letting her pass, but with her Vigor rating of **3,** she fears this might go poorly for her and decides against it.
 
 
+
 ### Contests
 
 When two or more characters either want the same thing or want to keep each other from their goals, instead of rolling against a Static Obstacle, they roll against each other.
 
 Almost always this means they use the same Skill, though they may choose whatever Approach they like.
 A [Conflict](Conflict) is a series of Contests.
+
 
 
 ### Group Tests
@@ -75,6 +92,8 @@ For each participant beyond the first, the difficulty for the test is increased 
 When a group is opposed in a Contest, the opposing side adds **1** die for each participant beyond the first.
 
 When a group test fails, each character in the group resolves eventual repercussions (including Insight) independently, comparing their successes to the test's obstacle.
+
+
 
 > Outside the city, Cyrene meets up with her travel companion Maro, who comes to her with grave news. They must defininitely need to enter the sultan's city tonight. Maro remembers scaffolding at a piece of collapsing wall. When they arrive they are in luck. Not guards in sight. But scaling the city wall will not be an easy task.
 >
@@ -95,6 +114,7 @@ Whenever you aim to change someone else's mind or impose your will on others or 
 **Reason:** Negotiation, Rhetoric, Instruction, Mediation
 
 
+
 ### Fight
 
 Whenever you aim to harm someone else or defend against being harmed in a physical altercation, roll Fight.
@@ -106,6 +126,7 @@ Whenever you aim to harm someone else or defend against being harmed in a physic
 **Reason:** Bow, Spear, Shield, Footwork
 
 
+
 ### Maneuver
 
 Whenever you aim to overcome an obstacle in your path, be it distance, hurdles, or difficult terrain, roll Maneuver.
@@ -115,6 +136,7 @@ Whenever you aim to overcome an obstacle in your path, be it distance, hurdles, 
 **Intuition:** Acrobatics, Riding, hiding in crowds
 
 **Reason:** Infiltration
+
 
 
 ### Wilderness
@@ -130,6 +152,7 @@ Whenever you aim to navigate the wilds, aim to survive natural forces, or set up
 **Reason:** Scouting, Pathfinding, Trapping, Astrology, Tracking
 
 
+
 ### Craft
 
 Whenever you aim to create new, or improve or destroy existing items and structures, or generally work with your hands roll Craft.
@@ -141,6 +164,7 @@ Whenever you aim to create new, or improve or destroy existing items and structu
 **Intuition:** Cooking, Sabotage, Animal Husbandry, Painting, Farming
 
 **Reason:** Engineering, Cartography, Field Dressing, Surgery
+
 
 
 ### Resources
