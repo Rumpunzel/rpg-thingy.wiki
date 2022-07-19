@@ -2,7 +2,7 @@
 
 ### General
 
-**Armour Training:** When defending in a Fight Conflict, you may use armour Preparations with any Approach without halfing their quality rating.
+**Armour Training:** When defending in a Fight Conflict, you may use any armour Preparation and its full quality rating with any Approach.
 
 **Brace the Horde:** When defending against a group in a Fight Conflict, get an additional die for each opponent in the group.
 
