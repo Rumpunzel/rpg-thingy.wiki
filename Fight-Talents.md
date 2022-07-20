@@ -25,7 +25,7 @@
 
 **Battle Tactics:** When Positioning for a Fight Conflict with Maneuver, you may roll for Positioning twice and gain two benefits.
 
-**Shield Training:** May add your shield Preparation's rating as dice to defence rolls without degrading the shield Preparation.
+**Shield Training:** When adding your shield Preparation's rating as dice to defence rolls, the shield's armour rating only degrades when you fail to defend.
 
 **Armour Training:** You may use any armour Preparation with its full quality rating for any Approach when defending in Fight Conflicts.
 
