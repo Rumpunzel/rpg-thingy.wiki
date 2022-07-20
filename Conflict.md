@@ -76,7 +76,7 @@ They also inflict that difference to their opponent's Morale, unless their Dispo
 
 When all members of a team have acted, continue with the next team in turn order.
 
-### Group Tests during a Conflict
+### Group Tests during Conflicts
 
 Two or more participants may work and attack together during their turn. If they choose to do so, they must both test against the same target as a group (the defender gains an additional die for each attacker beyond the first). For each attacker, if the defending participant achieved more successes, they inflict the difference to their attackers' Morale. Then the attackers add together all their successes and, if they achieved more successes than the defender, resolve the effects for the defender (stress and Morale damage) as if it had been one, single attack.
 
