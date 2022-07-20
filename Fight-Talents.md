@@ -3,7 +3,7 @@
 
 ## Vigor
 
-**Steadfast:** When defending in a Fight Conflict, roll an additional die for each opponent attacking you.
+**Tidebreaker:** When defending in a Fight Conflict, roll an additional die for each opponent attacking you.
 
 **Juggernaut:** When defending with Vigor in a Fight Conflict, each **6** counts as two successes.
 
@@ -36,9 +36,9 @@
 
 ## Vigor
 
-**Berserker:** At the beginning of a Fight Conflict, if you suffer from the **Angry** Condition, gain an enduring Boon with rating equal to the Condition's rating. You may also invoke your **Angry** Condition like a Trait.
+**Berserker:** At the beginning of a Fight Conflict, if you suffer from the `Angry` Condition, gain an enduring Boon with rating equal to the Condition's rating. The `Angry` Condition does not hinder your attacks (not only during Fight Conflicts) and you may also invoke your `Angry` Condition like a Trait.
 
-**Impervious:** Reduce all stress you take during Fight Conflicts by **1** (This does not reduce the damage to your team's Morale).
+**Impervious:** Reduce all stress you take during Fight Conflicts by **1** (this does not reduce the damage to your team's Morale).
 
 **Slayer:** When attacking with Vigor in a Fight Conflict, inflict **1** additional stress for each **6** you rolled, even if your opponent defended successfully (this does not increase the damage to the opponent's Morale).
 
@@ -47,9 +47,9 @@
 
 **Battle Master:** You may create Boons from excess successes from attacking and defending during Fight Conflicts without spending Insight.
 
-**Dervish:** You may attack twice during Fight Conflicts.
+**Duelist:** You may attack twice during Fight Conflicts.
 
-**Tidebreaker:** When attacking in a Fight Conflict, roll an additional die for each opponent defending against you (even if you would normally not gain any additional dice).
+**Dervish:** When attacking in a Fight Conflict, roll an additional die for each opponent defending against you (even if you would normally not gain any additional dice).
 
 
 
