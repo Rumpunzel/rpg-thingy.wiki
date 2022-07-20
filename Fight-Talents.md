@@ -45,7 +45,7 @@
 
 ## Intuition
 
-**Battle Master:** You may create Boons from excess successes from attacking and defending during Fight Conflicts without spending Insight.
+**Battle Master:** You may create Boons and Banes from excess successes from attacking and defending during Fight Conflicts without spending Insight.
 
 **Duelist:** You may attack twice during Fight Conflicts.
 
