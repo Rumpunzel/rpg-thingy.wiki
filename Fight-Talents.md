@@ -3,7 +3,7 @@
 
 ## Vigor
 
-**Tidebreaker:** When defending in a Fight Conflict, roll an additional die for each opponent attacking you.
+**Steadfast:** When defending in a Fight Conflict, roll an additional die for each opponent attacking you.
 
 **Juggernaut:** When defending with Vigor in a Fight Conflict, each **6** counts as two successes.
 
@@ -13,17 +13,17 @@
 
 ## Intuition
 
-**Pack Tactics:** When attacking as a group with Intuition, your allies do not increase the difficulty or add extra dice for your opponent.
+**Pack Tactics:** When attacking as a group with Intuition in a Fight Conflict, your allies do not increase the difficulty or add extra dice for your opponent.
 
 **Riposte:** When successfully defending in a Fight Conflict, may also inflict Stress equal to the number of excess successes in addition to damaging Morale.
 
-**Uncanny Dodge:** Once per Conflict, you may suffer a Condition with rating **1** instead of resolving a defense test.
+**Uncanny Dodge:** Once per Fight Conflict, you may suffer a Condition with rating **1** instead of resolving a defense test.
 
 
 
 ## Reason
 
-**Battle Tactics:** When Positioning for a Fight Conflict with Maneuver, you may roll for Positioning twice and gain two benefits.
+**Battle Tactician:** When Positioning for a Fight Conflict with Maneuver, you may roll for Positioning twice and gain two benefits.
 
 **Shield Training:** When adding your shield Preparation's rating as dice to defence rolls, the shield's armour rating only degrades when you fail to defend.
 
@@ -47,9 +47,9 @@
 
 **Battle Master:** You may create Boons and Banes from excess successes from attacking and defending during Fight Conflicts without spending Insight.
 
-**Duelist:** You may attack twice during Fight Conflicts.
+**Duelist:** You may act twice during your turn in Fight Conflicts.
 
-**Dervish:** When attacking in a Fight Conflict, roll an additional die for each opponent defending against you (even if you would normally not gain any additional dice).
+**Dervish:** When attacking (not only in a Fight Conflict), roll an additional die for each opponent defending against you (even if you would normally not gain any additional dice).
 
 
 
@@ -57,6 +57,6 @@
 
 **Guardian:** When an ally is attacked (not only during Fight Conflicts), you may force the attacker you attack you both and defend with your ally as a group.
 
-**Marksman:** When attacking with Reason, may choose which dice to re-roll instead of re-rolling all at once.
+**Marksman:** When attacking with Reason in a Fight Conflict, may choose which dice to re-roll instead of re-rolling all at once.
 
 **Martial Artist:** [***Prerequisite:** A Trait representing your martial training*] During Fight Conflicts, you may treat the required Trait as a Preparation with quality rating equal to the Trait's rating for both attacking and defending with any Approach. It does not degrade when used and using it does not cost Insight.
