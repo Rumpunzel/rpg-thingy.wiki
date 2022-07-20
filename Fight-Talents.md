@@ -7,7 +7,7 @@
 
 **Juggernaut:** When defending with Vigor in a Fight Conflict, each **6** counts as two successes.
 
-**Reckless:** When creating a Boon from a successful Vigor attack, you may make it enduring by gaining a Bane with rating **1.**
+**Reckless:** When creating a Boon with Vigor during a Fight Conflict, you may make it enduring by gaining a `Reckless` Bane with rating equal to the created Boon's rating. The `Reckless` Bane does only hinder you from defending, not from defending.
 
 
 
