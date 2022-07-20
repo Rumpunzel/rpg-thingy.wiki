@@ -74,15 +74,21 @@ If the attacking participant achieved more successes, they inflict the differenc
 
 They also inflict that difference to their opponent's Morale, unless their Disposition would have forced the defending participant to defend perfectly, then they inflict all their successes to their opponent's Morale.
 
+When all members of a team have acted, continue with the next team in turn order.
+
+### Group Tests
+
 Two or more participants may work and attack together during their turn. If they choose to do so, they must both test against the same target as a group (the defender gains an additional die for each attacker beyond the first). For each attacker, if the defending participant achieved more successes, they inflict the difference to their attackers' Morale. Then the attackers add together all their successes and, if they achieved more successes than the defender, resolve the effects for the defender (stress and Morale damage) as if it had been one, single attack.
 
 A participant may choose to test against multiple opponents at once. In that case, the opponents defend as a group (though without giving the attacker additional dice). For each defender, if the attacking participant achieved fewer successes, the defender inflicts the difference to the attacker's Morale. Then the defenders add together all their successes and, if the attacker achieved more successes then the defenders, the attacker resolves the effects for the defenders (stress and Morale damage) as if it had been one, single attack (this option is obviously extremely dangerous).
+
+### Positioning during Conflicts
 
 Instead of testing the relevant Skill, a participant may test any Skill against a target of their choice (provided they can do so). If they do, they may only inflict Stress OR reduce their opponent's Morale, not both.
 
 Instead of testing the relevant Skill to inflict Stress on an opponent, a participant may test a Skill, as if Positioning, against a target of their choice (provided they can do so). If they do, instead of inflicting Stress and reducing their opponent's Morale, they achieve they effect they would during Positioning, though instead of counting all successes, count only those they have more than their opponent (unless they would have needed to defend perfectly and did not). Their opponent still damages their Morale as normal, if they defend successfully.
 
-When all members of a team have acted, continue with the next team in turn order.
+### Ending a Conflict
 
 When a team member surrenders or otherwise laves the Conflict, their team loses **1** Morale.
 
