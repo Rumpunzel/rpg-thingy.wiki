@@ -1,7 +1,7 @@
-##  Feats
+#  Feats
 
 
-### Vigor
+## Vigor
 
 **Steadfast:** When defending in a Fight Conflict, roll an additional die for each opponent attacking you.
 
@@ -11,7 +11,7 @@
 
 
 
-### Intuition
+## Intuition
 
 **Pack Tactics:** When attacking as a group with Intuition, your allies do not increase the difficulty or add extra dice for your opponent.
 
@@ -21,7 +21,7 @@
 
 
 
-### Reason
+## Reason
 
 **Battle Tactics:** When Positioning for a Fight Conflict with Maneuver, you may roll for Positioning twice and gain two benefits.
 
@@ -31,10 +31,10 @@
 
 
 
-## Specialities
+# Specialities
 
 
-### Vigor
+## Vigor
 
 **Berserker:** At the beginning of a Fight Conflict, if you suffer from the **Angry** Condition, gain an enduring Boon with rating equal to the Condition's rating. You may also invoke your **Angry** Condition like a Trait.
 
@@ -43,7 +43,7 @@
 **Slayer:** When attacking with Vigor in a Fight Conflict, inflict **1** additional stress for each **6** you rolled, even if your opponent defended successfully (this does not increase the damage to the opponent's Morale).
 
 
-### Intuition
+## Intuition
 
 **Battle Master:** You may create Boons from excess successes from attacking and defending during Fight Conflicts without spending Insight.
 
@@ -53,7 +53,7 @@
 
 
 
-### Reason
+## Reason
 
 **Guardian:** When an ally is attacked (not only during Fight Conflicts), you may force the attacker you attack you both and defend with your ally as a group.
 
