@@ -59,4 +59,4 @@
 
 **Marksman:** When attacking with Reason in a Fight Conflict, may choose which dice to re-roll instead of re-rolling all at once.
 
-**Martial Artist:** [***Prerequisite:** A Trait representing your martial training*] During Fight Conflicts, you may treat the required Trait as a Preparation with quality rating equal to the Trait's rating for both attacking and defending with any Approach. It does not degrade when used and using it does not cost Insight.
+**Martial Artist:** [***Prerequisite:** A Trait representing your martial training*] Choose an Approach; during Fight Conflicts, you may treat the required Trait as a Preparation with quality rating equal to the Trait's rating for attacking with the chosen Approach (the Trait does not degrade when used and using it does not cost Insight).
