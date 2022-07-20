@@ -1,16 +1,9 @@
 ##  Feats
 
-### General
-
-**Armour Training:** When defending in a Fight Conflict, you may use any armour Preparation and its full quality rating with any Approach.
-
-**Brace the Horde:** When defending against a group in a Fight Conflict, get an additional die for each opponent in the group.
-
-
 
 ### Vigor
 
-**Brute:** When you inflict stress during a Fight Conflict, increase the amount of stress by **1** for each **6** you rolled (this does not increase the damage to the opponent's Morale).
+**Steadfast:** When defending in a Fight Conflict, roll an additional die for each opponent attacking you.
 
 **Juggernaut:** When defending with Vigor in a Fight Conflict, each **6** counts as two successes.
 
@@ -34,30 +27,36 @@
 
 **Shield Training:** May add your shield Preparation's rating as dice to defence rolls without degrading the shield Preparation.
 
+**Armour Training:** You may use any armour Preparation with its full quality rating for any Approach when defending in Fight Conflicts.
+
 
 
 ## Specialities
-
-### General
-
-**Martial Artist:** [***Prerequisite:** A Trait representing your martial training*] During Fight Conflicts, you may treat the required Trait as a Preparation with quality rating equal to the Trait's rating for both attacking and defending with any Approach. It does not degrade when used and using it does not cost Insight.
-
 
 
 ### Vigor
 
 **Berserker:** At the beginning of a Fight Conflict, if you suffer from the **Angry** Condition, gain an enduring Boon with rating equal to the Condition's rating. You may also invoke your **Angry** Condition like a Trait.
 
+**Impervious:** Reduce all stress you take during Fight Conflicts by **1** (This does not reduce the damage to your team's Morale).
+
+**Slayer:** When attacking with Vigor in a Fight Conflict, inflict **1** additional stress for each **6** you rolled, even if your opponent defended successfully (this does not increase the damage to the opponent's Morale).
 
 
 ### Intuition
 
-**Blade Dancer:** During your turn in Fight Conflicts, you may attack twice.
+**Battle Master:** You may create Boons from excess successes from attacking and defending during Fight Conflicts without spending Insight.
+
+**Dervish:** You may attack twice during Fight Conflicts.
+
+**Tidebreaker:** When attacking in a Fight Conflict, roll an additional die for each opponent defending against you (even if you would normally not gain any additional dice).
 
 
 
 ### Reason
 
-**Guardian:** When an ally is attacked (not only during Fight Conflicts), you may defend with them as a group (if you do not defend successfully, you both suffer Stress independently).
+**Guardian:** When an ally is attacked (not only during Fight Conflicts), you may force the attacker you attack you both and defend with your ally as a group.
 
 **Marksman:** When attacking with Reason, may choose which dice to re-roll instead of re-rolling all at once.
+
+**Martial Artist:** [***Prerequisite:** A Trait representing your martial training*] During Fight Conflicts, you may treat the required Trait as a Preparation with quality rating equal to the Trait's rating for both attacking and defending with any Approach. It does not degrade when used and using it does not cost Insight.
