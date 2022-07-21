@@ -6,7 +6,7 @@ A Preparation may be used after rolling with a fitting skill and if the number o
 
 If a Preparation's quality rating drops to 0, it can no longer be used.
 
-When you use a Preparation to increase your successes, you do not gain more [Insight](Insight). You only get Insight for successes you have actually rolled.
+When you use a Preparation to increase your successes, you do not gain more [Favour](Favour). You only get Favour for successes you have actually rolled.
 
 **Off-label Usage:** When using a Preparation for with Skill other than its intended purpose, its rating is considered to be halved (rounded down) for that test. When using a Preparation with an [Approach](Approaches) other than its intended purpose, its rating is considered to be halved (rounded down) for that test. After rounding down, a Preparation's rating is always at least **1.** If a Preparation is not intended for a use case but it just makes perfect sense in the narrative in that moment, the GM may allow you to use a Preparation without halving its rating.
 

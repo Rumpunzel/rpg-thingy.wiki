@@ -4,7 +4,7 @@ Establish a Goal for each side.
 
 Form teams behind each Goal.
 
-Determine the relevant [Skill](skills) for the Conflict. ([Fight](Skills#fight) for skirmishes; [Influence](Skills#influence) for debates; [Maneuver](Skills#maneuver) for chases; etc.)
+Determine the relevant [Skill](Skills) for the Conflict. ([Fight](Skills#fight) for skirmishes; [Influence](Skills#influence) for debates; [Maneuver](Skills#maneuver) for chases; etc.)
 
 Name a captain for each side. Most of the time the person who initiated the conflict and their target.
 
@@ -13,7 +13,7 @@ Name a captain for each side. Most of the time the person who initiated the conf
 
 ## Positioning
 
-Each captain chooses an [Approach](approaches). Their chosen Approach's rating is each team's base Morale.
+Each captain chooses an [Approach](Approaches). Their chosen Approach's rating is each team's base Morale.
 
 Each participant now tests a Skill that is not the relevant Skill with an Approach of their choice.
 
@@ -80,7 +80,7 @@ When all members of a team have acted, continue with the next team in turn order
 
 Two or more participants may work and attack together during their turn. If they choose to do so, they must both test against the same target as a group (the defender gains an additional die for each attacker beyond the first). For each attacker, if the defending participant achieved more successes, they inflict the difference to their attackers' Morale. Then the attackers add together all their successes and, if they achieved more successes than the defender, resolve the effects for the defender (stress and Morale damage) as if it had been one, single attack.
 
-A participant may choose to test against multiple opponents at once. In that case, the opponents defend as a group (though without giving the attacker additional dice). For each defender, if the attacking participant achieved fewer successes, the defender inflicts the difference to the attacker's Morale. Then the defenders add together all their successes and, if the attacker achieved more successes then the defenders, the attacker resolves the effects for the defenders (stress and Morale damage) as if it had been one, single attack (this option is obviously extremely dangerous).
+A participant may choose to test against multiple opponents at once. In that case, the opponents defend as a group (though without giving the attacker additional dice). For each defender, if the attacking participant achieved fewer successes, the defender inflicts the difference to the attacker's Morale. Then the defenders add together all their successes and, if the attacker achieved more successes than the defenders, the attacker resolves the effects for the defenders (stress and Morale damage) as if it had been one, single attack (this option is obviously extremely dangerous).
 
 ### Positioning during Conflicts
 
@@ -133,7 +133,7 @@ They still stand strong even against the most desperate of odds.
 
 The participant can still act normally in the Conflict, despite their grievous setbacks until they leave their Last Stand.
 
-The participant's Approach they used to either attack or defend, which resulted in them suffering more Stress than they could handle or their team's Morale being reduced to **0,** becomes doomed. A doomed Approach cannot be used during a participant's Last Stand but the participant immediately gains Insight equal to the rating of their doomed Approaches to aid them in their Last Stand.
+The participant's Approach they used to either attack or defend, which resulted in them suffering more Stress than they could handle or their team's Morale being reduced to **0,** becomes doomed. A doomed Approach cannot be used during a participant's Last Stand but the participant immediately gains Favour equal to the rating of their doomed Approaches to aid them in their Last Stand.
 
 Resolve their actions as you normally would with the following exceptions:
 

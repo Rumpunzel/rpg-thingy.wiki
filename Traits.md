@@ -8,7 +8,7 @@ You may only use a Trait once per roll, to either help or hinder you, not both.
 
 ### Using Traits to your Benefit
 
-When you test a skill, you may spend **1** [Insight](Insight) to invoke one of your Traits (add **1** die to your roll). Per test, you may do this a number of times up to the rating of our Trait.
+When you test a skill, you may spend **1** [Favour](Favour) to invoke one of your Traits (add **1** die to your roll). Per test, you may do this a number of times up to the rating of our Trait.
 
 | **Trait Rating** | **Free Dice** |
 | :--------------: | :-----------: |
@@ -23,7 +23,7 @@ When you test a skill, you may spend **1** [Insight](Insight) to invoke one of y
 |        9         |       4       |
 |        10        |       4       |
 
-So for a Trait with rating **3,** you may add **1** die for free and may spend up to **2** Insight to add up to **2** additional dice to your roll.
+So for a Trait with rating **3,** you may add **1** die for free and may spend up to **2** Favour to add up to **2** additional dice to your roll.
 
 
 
@@ -31,17 +31,17 @@ So for a Trait with rating **3,** you may add **1** die for free and may spend u
 >
 > During a drinking competition, she invokes it to add **1** die to her roll, which, in the end, gives her just the edge she needs to emerge victorious.
 >
-> When she tries to balance across a raging river she adds **1** to the obstacle, which results in her falling into the water and gaining Insight instead of succeeding.
+> When she tries to balance across a raging river she adds **1** to the obstacle, which results in her falling into the water and gaining Favour instead of succeeding.
 
 
 
 ### Using Traits to your Detriment
 
-Alternatively, when you test with a skill, you may add one of your Trait's ratings to the static obstacle (or give its rating as dice to your opponent in a contest). This might increase the amount of Insight you will receive should you fail the test.
+Alternatively, when you test with a skill, you may add one of your Trait's ratings to the static obstacle (or give its rating as dice to your opponent in a contest). This might increase the amount of Favour you will receive should you fail the test.
 
 To use either of those benefits, the Trait must be somehow relevant to the fiction.
 
-The GM may compel you to use one of your Traits to your detriment when it would be appropriate and dramatic in for current situation. You may accept and add the Traits rating to your obstacle or spend 1 Insight to refuse the GM's offer.
+The GM may compel you to use one of your Traits to your detriment when it would be appropriate and dramatic in for current situation. You may accept and add the Traits rating to your obstacle or spend 1 Favour to refuse the GM's offer.
 
 
 
@@ -61,7 +61,7 @@ By taking a Trait, a player signals to the group that they are interested in tha
 
 If you have a Trait, all superficial or incomplete knowledge, rough outlines of facts, and solid knowledge of cornerstones and big events is always available to you. You may ask the GM for this at any time and you are invited to enrich the world with your descriptions of your character's experience any time you see fit.
 
-You may also spend Insight on a Trait representing your experience or familiarity to create a mechanical advantage for you (mostly in the form of revealing new Traits). The better your rating, the more detailed, obscure information you may create or discover.
+You may also spend Favour on a Trait representing your experience or familiarity to create a mechanical advantage for you (mostly in the form of revealing new Traits). The better your rating, the more detailed, obscure information you may create or discover.
 
 
 
@@ -71,13 +71,13 @@ You may also spend Insight on a Trait representing your experience or familiarit
 
 ### Discovering Traits
 
-You may also spend **1** Insight on a Trait representing your experience or familiarity to create a mechanical advantage for you (mostly in the form of revealing new Traits). The better your rating, the more detailed, obscure information you may create or discover.
+You may also spend **1** Favour on a Trait representing your experience or familiarity to create a mechanical advantage for you (mostly in the form of revealing new Traits). The better your rating, the more detailed, obscure information you may create or discover.
 
 - **Rating 1:** Superficial or incomplete knowledge; rough outlines of facts; solid knowledge of cornerstones and big events
 - **Rating 2:** In-depth knowledge of the most common subject areas; rough outlines of obscure facts
 - **Rating 3+:** Expert at the topic; solid knowledge of even obscure facts and occurrences
 
-Alternatively, you may spend **1** Insight on a Trait to gain a Preparation with rating **1** representing something you would always carry with you considering the experience that Trait represents.
+Alternatively, you may spend **1** Favour on a Trait to gain a Preparation with rating **1** representing something you would always carry with you considering the experience that Trait represents.
 
 
 

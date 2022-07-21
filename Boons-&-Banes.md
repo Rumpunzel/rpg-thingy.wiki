@@ -2,7 +2,7 @@ Sometimes during a scene or [Conflict](Conflict) you want to help yourself or an
 
 To do so, test a skill. In Conflicts you may to so during [Positioning](Conflict#positioning) and hence, also during the Conflict like any other Positioning. The number of successes determines the Boon's/Bane's rating.
 
-By spending **1** Insight, you may also turn excess successes after you have succeeded on a test into a Boon on yourself or, if you succeeded in a Contest, into a Bane on your opponent.
+By spending **1** Favour, you may also turn excess successes after you have succeeded on a test into a Boon on yourself or, if you succeeded in a Contest, into a Bane on your opponent.
 
 Boons & Banes may be used with any [Skill](Skills) and [Approach](Approaches) so long as it makes sense in the narrative but they only last for the context they were created in, so for the duration of the Conflict or for the duration of the scene.
 
@@ -11,7 +11,7 @@ Boons & Banes may be used with any [Skill](Skills) and [Approach](Approaches) so
 
 ## Boons
 
-A Boon may be used similarly to a [Trait](Traits), though you may invoke it for free (without having to spend Insight) and you may add dice up to its full rating to your roll (instead of only a single die).
+A Boon may be used similarly to a [Trait](Traits), though you may invoke it for free (without having to spend Favour) and you may add dice up to its full rating to your roll (instead of only a single die).
 
 Most Boons are one-use only. If you add more than half (rounded up) of a Boons rating to a roll, it vanishes.
 
@@ -19,7 +19,7 @@ Boons are not themself Traits. You may invoke both a Trait and a Boon on the sam
 
 
 
-> Cyrene wants to hide and sneak behind enemy lines. The camp is well guarded; someone is expecting her. The GM sets the obstacle to sneak into the camp at **2.** Cyrene tests Maneuver with the Approach of Intuition as she steps from shadow to shadow and rolls a phenomenal **5** successes. Easily enough to succeed. She spends **1** Insight and turns the **3** excess successes into a Boon named `Hidden from Sight` with rating **3** on herself.
+> Cyrene wants to hide and sneak behind enemy lines. The camp is well guarded; someone is expecting her. The GM sets the obstacle to sneak into the camp at **2.** Cyrene tests Maneuver with the Approach of Intuition as she steps from shadow to shadow and rolls a phenomenal **5** successes. Easily enough to succeed. She spends **1** Favour and turns the **3** excess successes into a Boon named `Hidden from Sight` with rating **3** on herself.
 >
 > In the enemy camp, she finds her target of her assassination mission: the loathsome merchant king Samson. Cyrene and the GM agree that they are more interested in the fallout of this event than the assassination itself, so murdering the merchant discretely and making it out unseen will be a resolved with a  single test with obstacle **3.**
 >

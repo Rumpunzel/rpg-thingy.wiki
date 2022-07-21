@@ -4,7 +4,7 @@
     - [Skills](Skills)
     - [Traits](Traits)
     - [Conditions](Conditions)
-    - [Insight](Insight)
+    - [Favour](Favour)
 - [Preparations](Preparations)
 - [Conflict](Conflict)
     - [Static Conflicts](Static-Conflicts)

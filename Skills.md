@@ -37,7 +37,7 @@ The target number for your dice is determined by the skill you've chosen. Every 
 Determine if you rolled more successes than the obstacle:
 - **YES:** you get what you want.
 - **TIE:** for tests against Static Obstacles, ties count as successful roles (see **YES**); for Contests, ties mean no one wins (see **NO**).
-- **NO:** you do not get what you want. You gain **1** [Insight](Insight) for each success you've rolled.
+- **NO:** you do not get what you want. You gain **1** [Favour](Favour) for each success you've rolled.
 
 **Let It Ride:** If you fail a test, you may not repeat this combination of Skill and Approach again until something fundamentally changes about the situation.
 
@@ -70,7 +70,7 @@ There are some Static Obstacles which work a little differently. When improving 
 >
 > Cyrene throws her **5** dice. Two dice come up **1** and, as she chose Intuition as her Approach, she can roll those dice again. Her result now is **2, 3, 4, 4, 6.** All dice which come up **5+** are successes for her, so she did get **1** success. Had there not been a curfew, she would have gotten into the city. She decides not to Power Through, she came to the city to rest not exhaust herself even more.
 >
-> She gains **1** Insight, as she was **1** success short of achieving her goal and must now try another way to get into the city. She could try to frighten the guards into letting her pass, but with her Vigor rating of **3,** she fears this might go poorly for her and decides against it.
+> She gains **1** Favour, as she was **1** success short of achieving her goal and must now try another way to get into the city. She could try to frighten the guards into letting her pass, but with her Vigor rating of **3,** she fears this might go poorly for her and decides against it.
 
 
 
@@ -91,7 +91,7 @@ For each participant beyond the first, the difficulty for the test is increased 
 
 When a group is opposed in a Contest, the opposing side adds **1** die for each participant beyond the first.
 
-When a group test fails, each character in the group resolves eventual repercussions (including Insight) independently, comparing their successes to the test's obstacle.
+When a group test fails, each character in the group resolves eventual repercussions (including Favour) independently, comparing their successes to the test's obstacle.
 
 
 
