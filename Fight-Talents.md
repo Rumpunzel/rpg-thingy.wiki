@@ -3,9 +3,9 @@
 
 ## Vigor
 
-**Steadfast:** When defending in a Fight Conflict, roll an additional die for each opponent attacking you.
+**Steadfast:** When defending with Fight against one or more opponents, roll an additional die for each opponent attacking you.
 
-**Juggernaut:** When defending with Vigor in a Fight Conflict, each **6** counts as two successes.
+**Juggernaut:** When defending with Fight and Vigor, each **6** counts as two successes.
 
 **Reckless:** When creating a Boon with Vigor during a Fight Conflict, you may make it enduring by gaining a `Reckless` Bane with rating equal to the created Boon's rating. The `Reckless` Bane does only hinder you from defending, not from attacking.
 
@@ -13,9 +13,9 @@
 
 ## Intuition
 
-**Pack Tactics:** When attacking as a group with Intuition in a Fight Conflict, your allies do not increase the difficulty or add extra dice for your opponent.
+**Opportunist:** When you create Boons and Banes from excess successes from attacking or defending (not only during Fight Conflicts), increase its rating by **1.**
 
-**Riposte:** When successfully defending in a Fight Conflict, may also inflict Stress equal to the number of excess successes in addition to damaging Morale.
+**Pack Tactics:** When attacking as a group with Fight and Intuition, your allies do not increase the difficulty and not add extra dice for your opponent.
 
 **Uncanny Dodge:** Once per Fight Conflict, you may suffer a Condition with rating **1** instead of resolving a defense test.
 
@@ -23,11 +23,11 @@
 
 ## Reason
 
-**Battle Tactician:** When Positioning for a Fight Conflict with Maneuver, you may roll for Positioning twice and gain two benefits.
+**Battle Tactician:** When Positioning for a Fight Conflict, you may roll for Positioning twice and gain two different benefits.
 
 **Shield Training:** When adding your shield Preparation's rating as dice to defence rolls, the shield's armour rating only degrades when you fail to defend.
 
-**Armour Training:** You may use any armour Preparation with its full quality rating for any Approach when defending in Fight Conflicts.
+**Armour Training:** You may use any armour Preparation with its full quality rating for any Approach when defending with Fight.
 
 
 
@@ -36,27 +36,27 @@
 
 ## Vigor
 
-**Berserker:** At the beginning of a Fight Conflict, if you suffer from the `Angry` Condition, gain an enduring Boon with rating equal to the Condition's rating. The `Angry` Condition does not hinder your attacks (not only during Fight Conflicts) and you may also invoke your `Angry` Condition like a Trait.
+**Berserker:** The `Angry` Condition does not hinder your attacks (not only during Fight Conflicts). At the beginning of a Fight Conflict, if you suffer from the `Angry` Condition, you may gain an enduring `Battle Rage` Boon with rating equal to the Condition's rating.
 
-**Impervious:** Reduce all stress you take during Fight Conflicts by **1** (this does not reduce the damage to your team's Morale).
+**Impervious:** Reduce all stress you take (not only during Fight Conflicts) by **1** (this does not reduce the damage to your team's Morale).
 
 **Slayer:** When attacking with Vigor in a Fight Conflict, inflict **1** additional stress for each **6** you rolled, even if your opponent defended successfully (this does not increase the damage to the opponent's Morale).
 
 
 ## Intuition
 
-**Battle Master:** You may create Boons and Banes from excess successes from attacking and defending during Fight Conflicts without spending Insight.
+**Battle Master:** You may act twice during your turn in Fight Conflicts.
 
-**Duelist:** You may act twice during your turn in Fight Conflicts.
+**Dervish:** When attacking (not only during Fight Conflicts), roll an additional die for each opponent defending against you (even if you would normally not gain any additional dice).
 
-**Dervish:** When attacking (not only in a Fight Conflict), roll an additional die for each opponent defending against you (even if you would normally not gain any additional dice).
+**Duelist:** When successfully defending in a Fight Conflict, may also inflict Stress equal to the number of excess successes in addition to damaging Morale.
 
 
 
 ## Reason
 
-**Guardian:** When an ally is attacked (not only during Fight Conflicts), you may force the attacker you attack you both and defend with your ally as a group.
+**Guardian:** When an ally defends against an attack (not only during Fight Conflicts), you may force the attacker you attack you both and defend with your ally as a group (the attacker does not gain additional dice).
 
-**Marksman:** When attacking with Reason in a Fight Conflict, may choose which dice to re-roll instead of re-rolling all at once.
+**Marksman:** When attacking with Fight and Reason, you may choose which dice to re-roll instead of re-rolling all at once.
 
-**Martial Artist:** [***Prerequisite:** A Trait representing your martial training*] Choose an Approach; during Fight Conflicts, you may treat the required Trait as a Preparation with quality rating equal to the Trait's rating for attacking with the chosen Approach (the Trait does not degrade when used and using it does not cost Insight).
+**Martial Artist:** Choose one of your Traits representing your martial training (if you do not have such a Trait, you cannot choose this Talent) and an Approach; you may treat the chosen Trait as a Preparation with quality rating equal to its rating for attacking with Fight and the chosen Approach (the Trait does not degrade when used and using it does not cost Favour).
