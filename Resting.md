@@ -8,7 +8,11 @@ Count the number of successes; these are the number of actions you have availabl
 
 If you attempt a Skill test during a rest, you must spend actions equal to the difficulty of the test to attempt it. If you do not have enough actions, you may not attempt it.
 
-If you have no Conditions, you may spend 3 actions to gain a beneficial Condition with rating **1** representing you are well rested.
+If you have no Conditions, you may spend actions to gain a `Well Rested` enduring Boon (see below how many actions are required for a Boon of each rating).
+
+| **`Well Rested` Boon Rating** |  1  |  2  |  3  |  4  |  5  |  6  |  7  |  8  |  9  | 10  |
+|:-----------------------------:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|     **Actions Required**      |  1  |  3  |  6  | 10  | 15  | 21  | 28  | 35  | 43  | 53  |
 
 Any unspent actions you have at the end of a rest are lost.
 
