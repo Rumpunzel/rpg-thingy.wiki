@@ -36,7 +36,7 @@ The target number for your dice is determined by the skill you've chosen. Every 
 
 Determine if you rolled more successes than the obstacle:
 - **YES:** you get what you want.
-- **TIE:** for tests against Static Obstacles, ties count as successful roles (see **YES**); for Contests, ties mean no one wins (see **NO**).
+- **TIE:** for tests against Static Obstacles, ties count as successful roles; for Contests, ties mean either the defender or no one wins (depending on what would make most sense in the contest).
 - **NO:** you do not get what you want. You gain **1** [Favour](Favour) for each success you've rolled.
 
 **Let It Ride:** If you fail a test, you may not repeat this combination of Skill and Approach again until something fundamentally changes about the situation.
