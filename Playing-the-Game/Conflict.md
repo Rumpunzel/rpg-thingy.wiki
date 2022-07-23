@@ -140,3 +140,8 @@ Resolve their actions as you normally would with the following exceptions:
 - During their Last Stand, if any of their actions causes the Morale of an opposing team to fall to **0,** the participant gains to a new [Legacy](Traits#legacies) with rating **1** or adds **1** to an existing, fitting Legacy for the Approach they've used for that winning action.
 - When all opposing teams have lost the Conflict, they leave their Last Stand, their Approaches are no longer doomed, and they live to see another day.
 - If at the any point during a participant's Last Stand, they suffer any Stress, they perish. (Depending on the type of Conflict, they either die in battle, are exiled forever, completely lose their mind, etc.)
+
+
+
+## Static Conflict
+
