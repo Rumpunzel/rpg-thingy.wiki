@@ -56,7 +56,7 @@ While Resting, you can mend worldly Conditions with Resource tests, though not a
 - Rating **3** worldly Conditions can be mended by Vigor and Reason but not by Intuition.
 - Rating **5** worldly Conditions can only be mended by Vigor.
 
-
+---
 
 | Condition / Skill | Influence | Fight | Maneuver | Wilderness | Craft | Resources |
 | :---------------- | :-------: | :---: | :------: | :--------: | :---: | :-------: |
@@ -64,7 +64,7 @@ While Resting, you can mend worldly Conditions with Resource tests, though not a
 | **Mental**        |     ❌     |   ❌   |    ❌     |     ❔      |   ❔   |     ❔     |
 | **Worldly**       |     ❌     |   ❔   |    -     |     ❔      |   ❌   |     ❌     |
 
-
+---
 
 | Condition / Approach |       Vigor       |     Intuition     |      Reason       |
 | -------------------- | :---------------: | :---------------: | :---------------: |
@@ -91,8 +91,6 @@ Should you receive a Condition but do not have any slot to note a Condition of t
 
 You have the following three types of slots for Conditions.
 
-
-
 ### Minor Conditions (Rating **1**)
 
 You have **3** slots available for minor Conditions.
@@ -101,7 +99,7 @@ These are minor inconveniences. Superficial cuts, bruised egos, a revolting appe
 
 As a static obstacle's rating is almost always at least **1,** these kinds of Conditions are more of a nuisance than a hindrance (unless they begin to pile up and fill your Condition slots).
 
----
+
 
 ### Moderate Conditions (Rating **3**)
 
@@ -109,7 +107,7 @@ You have **2** slots available for moderate Conditions.
 
 These are moderate setbacks. Flesh wounds, enduring exhaustion, nightmare-inducing disturbances, being accused of a crime, and similar troubles are rating **3** Conditions.
 
----
+
 
 ### Major Conditions (Rating **5**)
 
