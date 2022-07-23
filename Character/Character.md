@@ -1,4 +1,4 @@
-Stuff about Characters
+Stuff about Character
 
 ## Heart
 
