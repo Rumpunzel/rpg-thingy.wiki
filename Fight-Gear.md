@@ -58,7 +58,7 @@ Preparation for Fight Conflicts come in two variations: weapons to attack and ar
 
 ### Armour Properties
 
-- **Fortified:** Does not degrade if armour rating is greater then the amount of successes required to succeed instead of double
+- **Fortified:** Does not degrade if armour rating is greater than the amount of successes required to succeed instead of double or more
 - **Refined:** Requires **1** additional success when creating and repairing
 - **Reliable:** Degrades below armour rating **1** only if you rolled at least one **1**
 

@@ -20,7 +20,7 @@
 
 ### Vigor
 
-**Farmhand:** When resting (even in settlements), may use Craft instead of Wilderness of Resources to forage. Boons you create while foraging are enduring.
+**Farmhand:** When resting (even in settlements), may use Craft instead of Wilderness of Resources to forage. Boons you create while foraging gain the Fortified property (it does not degrade if its rating is greater than the amount of successes required to succeed instead of double or more).
 
 
 
