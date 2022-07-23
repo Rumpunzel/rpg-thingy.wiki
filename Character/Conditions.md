@@ -107,7 +107,7 @@ As a static obstacle's rating is almost always at least **1,** these kinds of Co
 
 You have **2** slots available for moderate Conditions.
 
-These are moderate setbacks. Flesh wounds, enduring exhaustion, nightmare-inducing disturbances, being accused of a crime, and similar troubles are rating **3** Conditions.
+These are moderate setbacks. Flesh wounds, enduring exhaustion, nightmare-inducing disturbances, being accused of a crime, and similar troubles are moderate Conditions.
 
 
 
@@ -115,4 +115,4 @@ These are moderate setbacks. Flesh wounds, enduring exhaustion, nightmare-induci
 
 You have **1** slot available for a major Condition.
 
-These are grievous injuries which threaten to fester and prematurely end your journey should they not get immediate attention. Stab wounds to the gut, feverish sickness, debilitating delusions, complete ostracization, and similar threats to your character's life are rating **5** Conditions.
+These are grievous injuries which threaten to fester and prematurely end your journey should they not get immediate attention. Stab wounds to the gut, feverish sickness, debilitating delusions, complete ostracization, and similar threats to your character's life are major Conditions.
