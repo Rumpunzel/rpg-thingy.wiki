@@ -93,26 +93,26 @@ You have the following three types of slots for Conditions.
 
 
 
-#### Rating **1** Conditions
+#### Minor Conditions (Rating **1**)
 
-You have **3** slots available for rating **1** Conditions.
+You have **3** slots available for minor Conditions.
 
-These are minor inconveniences. Superficial cuts, bruised egos, a revolting appearance after days of adventuring, and similar troubles that arise with living an interesting life are rating **1** Conditions. Nothing that cannot heal or mend with even just a little resting.
+These are minor inconveniences. Superficial cuts, bruised egos, a revolting appearance after days of adventuring, and similar troubles that arise with living an interesting life are minor Conditions. Nothing that cannot heal or mend with even just a little resting.
 
 As a static obstacle's rating is almost always at least **1,** these kinds of Conditions are more of a nuisance than a hindrance (unless they begin to pile up and fill your Condition slots).
 
 
 
-#### Rating **3** Conditions
+#### Moderate Conditions (Rating **3**)
 
-You have **2** slots available for rating **3** Conditions.
+You have **2** slots available for moderate Conditions.
 
 These are moderate setbacks. Flesh wounds, enduring exhaustion, nightmare-inducing disturbances, being accused of a crime, and similar troubles are rating **3** Conditions.
 
 
 
-#### Rating **5** Conditions
+#### Major Conditions (Rating **5**)
 
-You have **1** slot available for a rating **5** Condition.
+You have **1** slot available for a major Condition.
 
 These are grievous injuries which threaten to fester and prematurely end your journey should they not get immediate attention. Stab wounds to the gut, feverish sickness, debilitating delusions, complete ostracization, and similar threats to your character's life are rating **5** Conditions.

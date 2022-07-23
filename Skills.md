@@ -159,9 +159,9 @@ Whenever you aim to create new, or improve or destroy existing items and structu
 
 **Special Uses:** Creating Preparations (see [Resting](Resting)), Improving Preparations (see [Resting](Resting))
 
-**Vigor:** Smithing, Labouring, Masonry, Lumberjacking, Carpentry
+**Vigor:** Blacksmithing, Farming, Labouring, Masonry, Lumberjacking, Carpentry
 
-**Intuition:** Cooking, Sabotage, Animal Husbandry, Painting, Farming, Field Dressing
+**Intuition:** Cooking, Sabotage, Animal Husbandry, Painting, Field Dressing, Goldsmithing
 
 **Reason:** Engineering, Cartography, Surgery
 
