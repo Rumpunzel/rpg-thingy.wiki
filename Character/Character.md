@@ -4,7 +4,7 @@ Stuff about Character
 
 Something
 
-### Belief
+### Anchor
 
 ### Lie
 

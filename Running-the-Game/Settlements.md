@@ -7,7 +7,7 @@ There are few things nicer than arriving in town after a long journey through th
 
 As a general rule of thumb, the richer a town and the better its infrastructure, nicer it is to stay there. This rule of thumb is abstracted into a number that is called the supply rating of a settlement. When a character rests in a town, they may add its supply rating as dice to their roll.
 
-**Eyeballing It:** If you simply need a quick number without much of the details: most towns in villages have a simple supply rating of **1.** Harbour towns and cities have a supply rating of **2,** and magnificently rich and capitols a supply rating of **3.**
+**Eyeballing It:** If you simply need a quick number without much of the details: most towns in villages have a simple supply rating of **1.** Harbor towns and cities have a supply rating of **2,** and magnificently rich and capitols a supply rating of **3.**
 
 Extremely lush forests or oases may also be given a supply rating when resting with [Wilderness](Skills#wilderness).
 
@@ -73,10 +73,10 @@ Per recovery roll, only **1** leisure structure may contribute additional dice.
 
 Some examples for leisure structures are:
 
-- A coliseum, which would be associated with Vigor and allow recovery rolls with Fight or Maneuver. Participating in the colisuem for a thrilling display of martial prowess, simply enjoying the show, or training on the sparring grounds will add dice equal to its the coliseum's support rating to all recovery tests made with Vigor.
+- A coliseum, which would be associated with Vigor and allow recovery rolls with Fight or Maneuver. Participating in the coliseum for a thrilling display of martial prowess, simply enjoying the show, or training on the sparring grounds will add dice equal to its the coliseum's support rating to all recovery tests made with Vigor.
 - A palace garden, which would be associated with Intuition and allow recovery rolls with Resources or Wilderness. Going for a serene stroll through the water gardens, washing the dirt off bruised flesh, or watching a reenactment will add dice equal to the palace garden's support rating to all recovery tests made with Intuition.
 - An academy, which would be associated with Reason and allow recovery rolls with Influence or Resources. Getting aid from a trained surgeon or banker, or spending some quiet time in the library will add dice equal to its the academy's support rating to all recovery tests made with Reason.
-- A hospital, which would be associated with physical Conditions with Influence or Resources by aquiring medical care.
+- A hospital, which would be associated with physical Conditions with Influence or Resources by acquiring medical care.
 - A theater, which would be associated with mental Conditions and allow recovery rolls with Maneuver or Craft by processing your troubles in drama.
 - A courthouse, which would be associated with worldly Conditions and allow recovery rolls with Influence or Fight by proving (or *proving)* your innocence. 
 
