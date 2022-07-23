@@ -65,13 +65,26 @@ A settlement's supply rating based on the surrounding Preparations and their sup
 
 ### Leisure Structures
 
-Calculating supply rating already is a very handy tool to give characters to the towns and cities characters will visit. In some cases, though, they demand even more detail.
+Calculating supply rating already is a very handy tool to give characters to the towns and cities characters will visit. In some cases, though, they demand even more detail. For these cases, you can deploy leisture structures, who are always strongly associated with either a specific [Approach](Approach) or Condition type. They contribute their support rating to the settlement as normal, but also add dice equal tot heir support rating to recovery rolls made either with the corresponding Approach or for the corresponding Condition type.
 
-A town may have a special structure such as a coliseum, a hot springs, or an extensive library. Structures whose purpose strongly align with the three [Approaches](Approaches). Those structures still contribute their normal support rating to resting rolls, but add their full support rating on top to resting rolls with a fitting Approach.
+Leisure structures might also allow for Skills to be used for the recovery roll than normal.
+
+Per recovery roll, only **1** leisure structure may contribute additional dice.
+
+Some examples for leisure structures are:
+
+- A coliseum, which would be associated with Vigor and allow recovery rolls with Fight or Maneuver. Participating in the colisuem for a thrilling display of martial prowess, simply enjoying the show, or training on the sparring grounds will add dice equal to its the coliseum's support rating to all recovery tests made with Vigor.
+- A palace garden, which would be associated with Intuition and allow recovery rolls with Resources or Wilderness. Going for a serene stroll through the water gardens, washing the dirt off bruised flesh, or watching a reenactment will add dice equal to the palace garden's support rating to all recovery tests made with Intuition.
+- An academy, which would be associated with Reason and allow recovery rolls with Influence or Resources. Getting aid from a trained surgeon or banker, or spending some quiet time in the library will add dice equal to its the academy's support rating to all recovery tests made with Reason.
+- A hospital, which would be associated with physical Conditions with Influence or Resources by aquiring medical care.
+- A theater, which would be associated with mental Conditions and allow recovery rolls with Maneuver or Craft by processing your troubles in drama.
+- A courthouse, which would be associated with worldly Conditions and allow recovery rolls with Influence or Fight by proving (or *proving)* your innocence. 
 
 
 
-> After a tumultuous journey, Maro arrives in the city of Artir, famed for its magnificent bathhouse. He could have made for a different town but he wanted to return to exactly here. After dealing with cutthroats and turncloaks at every corner, taking Conditions left and right, he is exhausted beyond words. When he finally steps into the steamy halls, bliss finally returns to him. In addition to the city's respectable supply rating of **4,** Maro adds the bathhouse's impressive support rating of **3** (its total quality rating is **7**) to is Intuition resting roll and emerges well rested. Should fate befall him again like this, he is sure to return. And should something threaten the splendid city of Artir, Maro will rush to aid without hesitation, to protect the city and her wonderful bathhouse.
+> After a tumultuous journey, Maro arrives in the city of Artir, famed for its magnificent bathhouse. He could have made for a different town but he wanted to return to exactly here. After dealing with cutthroats and turncloaks at every corner, taking Conditions left and right, he is exhausted beyond words. When he finally steps into the steamy halls, bliss finally returns to him.
+>
+> Because of the city's respectable supply rating of **4,** Maro achieved enough successes to possibly rid himself of all his Conditions, if he manages to success on all recovery tests. Thankfully, he can add the bathhouse's impressive support rating of **3** (its total quality rating is **7**) to his Intuition recovery rolls and emerges even with a `Well Rested` Boon. Should fate befall him again like this, he is sure to return. And should something threaten the splendid city of Artir, Maro will rush to aid without hesitation, to protect the city and her wonderful bathhouse.
 
 
 
