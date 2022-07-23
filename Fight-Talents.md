@@ -19,6 +19,8 @@
 
 **Uncanny Dodge:** Once per Fight Conflict, you may suffer a Condition with rating **1** instead of resolving a defense test.
 
+**Untouchable Grace:** When you would gain a physical Condition, you may rename it and gain it as a mental Condition instead.
+
 
 
 ## Reason
@@ -36,7 +38,7 @@
 
 ## Vigor
 
-**Berserker:** The `Angry` Condition does not hinder your attacks (not only during Fight Conflicts). At the beginning of a Fight Conflict, if you suffer from the `Angry` Condition, you may gain an enduring `Battle Rage` Boon with rating equal to the Condition's rating.
+**Berserker:** The `Angry` Condition and other mental Conditions no longer hinder your attacks (not only during Fight Conflicts). At the beginning of a Fight Conflict, if you suffer from the `Angry` Condition, you may gain an enduring `Battle Rage` Boon with rating equal to the Condition's rating.
 
 **Impervious:** Reduce all stress you take (not only during Fight Conflicts) by **1** (this does not reduce the damage to your team's Morale).
 
