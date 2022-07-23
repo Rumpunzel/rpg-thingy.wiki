@@ -1,9 +1,5 @@
 ##  Feats
 
-### General
-
-
-
 ### Vigor
 
 
@@ -18,7 +14,7 @@
 
 
 
-## Specialities
+## Specializations
 
 ### Vigor
 

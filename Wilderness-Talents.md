@@ -18,7 +18,7 @@
 
 
 
-## Specialities
+## Specializations
 
 ### Vigor
 

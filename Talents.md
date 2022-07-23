@@ -8,6 +8,5 @@ Stuff about Talents
 
 
 
-## Major Talents (Speciality)
-
+## Major Talents (Specializations)
 

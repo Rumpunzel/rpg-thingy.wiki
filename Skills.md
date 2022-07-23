@@ -161,9 +161,9 @@ Whenever you aim to create new, or improve or destroy existing items and structu
 
 **Vigor:** Smithing, Labouring, Masonry, Lumberjacking, Carpentry
 
-**Intuition:** Cooking, Sabotage, Animal Husbandry, Painting, Farming
+**Intuition:** Cooking, Sabotage, Animal Husbandry, Painting, Farming, Field Dressing
 
-**Reason:** Engineering, Cartography, Field Dressing, Surgery
+**Reason:** Engineering, Cartography, Surgery
 
 
 
