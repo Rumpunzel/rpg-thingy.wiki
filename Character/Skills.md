@@ -49,7 +49,7 @@ Determine if you rolled more successes than the obstacle:
 >
 > For her Approach, she settles on Intuition. She is going with the flow, trying to draw something out of the guards to turn to her advantage. As her rating for Intuition is **5,** she will roll **5** dice.
 
-
+---
 
 ### Static Obstacles
 
@@ -72,7 +72,7 @@ There are some Static Obstacles which work a little differently. When improving 
 >
 > She gains **1** Favor, as she was **1** success short of achieving her goal and must now try another way to get into the city. She could try to frighten the guards into letting her pass, but with her Vigor rating of **3,** she fears this might go poorly for her and decides against it.
 
-
+---
 
 ### Contests
 
@@ -81,7 +81,7 @@ When two or more characters either want the same thing or want to keep each othe
 Almost always this means they use the same Skill, though they may choose whatever Approach they like.
 A [Conflict](Conflict) is a series of Contests.
 
-
+---
 
 ### Group Tests
 
@@ -113,7 +113,7 @@ Whenever you aim to change someone else's mind or impose your will on others or 
 
 **Reason:** Negotiation, Rhetoric, Instruction, Mediation
 
-
+---
 
 ### Fight
 
@@ -125,7 +125,7 @@ Whenever you aim to harm someone else or defend against being harmed in a physic
 
 **Reason:** Bow, Spear, Shield, Footwork
 
-
+---
 
 ### Maneuver
 
@@ -137,7 +137,7 @@ Whenever you aim to overcome an obstacle in your path, be it distance, hurdles, 
 
 **Reason:** Infiltration
 
-
+---
 
 ### Wilderness
 
@@ -151,7 +151,7 @@ Whenever you aim to navigate the wilds, aim to survive natural forces, or set up
 
 **Reason:** Scouting, Path finding, Trapping, Astrology, Tracking
 
-
+---
 
 ### Craft
 
@@ -165,7 +165,7 @@ Whenever you aim to create new, or improve or destroy existing items and structu
 
 **Reason:** Engineering, Cartography, Surgery
 
-
+---
 
 ### Resources
 

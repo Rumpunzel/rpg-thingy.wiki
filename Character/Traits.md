@@ -4,7 +4,7 @@ A Trait has a rating, usually ranging from **1** to **3.**
 
 
 
-### Using Traits to your Benefit
+## Using Traits to your Benefit
 
 When you test a skill, you may spend **1** Favor to invoke one of your Traits to re-roll **1** of the dice of your roll. Per test, you may invoke a Trait a number of times up to the rating of the Trait. Per test, you may only invoke a single of your Traits per test. If you have multiple Traits which might fit, you have to choose only one of them.
 
@@ -24,7 +24,7 @@ So if you want to use a Trait with rating **3** to help you, you may re-roll **1
 
 
 
-### Using Traits to your Detriment
+## Using Traits to your Detriment
 
 There are many reasons to use one of your Traits to your detriment. It can lead to great roleplaying moments, it can let you communicate who your character and their flaws are, it can be simply for fun, and it can lead to you earning more Favor for later use.
 
@@ -32,7 +32,9 @@ You may use any of your Traits to your detriment, both against static obstacles 
 
 You may only use a Trait to either help or hinder you, not both.
 
-#### Against Static Obstacles
+---
+
+### Against Static Obstacles
 
 When you test with a skill against a static obstacle, you may add one of your Trait's rating to the obstacle, if it would make sense that said Trait would hinder you at what you are trying to achieve. This might increase the amount of Favor you will receive should you fail the test.
 
@@ -43,9 +45,9 @@ The GM may compel you to use one of your Traits to your detriment when it would 
 > When Cyrene tries to balance across a raging river, her `Drunkard` Trait hinders her, and she adds **1** to the
 > obstacle, which results in her falling into the water and gaining additional Favor instead of succeeding.
 
+---
 
-
-#### During Contests & Conflicts
+### During Contests & Conflicts
 
 Alternatively, when you test with a skill in a Contest or Conflict, you may also use a fitting Trait to your detriment. Though, in most cases, your opponent will be the one to do so first.
 
@@ -61,7 +63,7 @@ When one of your Traits is used against you in a Contest of Conflict, you may sp
 
 
 
-### Signaling
+## Signaling
 
 By taking a Trait, a player signals to the group that they are interested in that particular part of the story or their character. The higher the rating of your Trait, the more they want the Trait to come up in the game. Consider this when choosing your own Traits. Think about what you want to experience during the game and try to model your character's Traits after the goal.
 
@@ -85,7 +87,7 @@ Alternatively, you may spend **1** Favor on a Trait to gain a Preparation with r
 
 > During their last adventure, Mare and Cyrene have crossed path with the robber king of Gantha and Maro got swept up in his character's past and now this robber king spells quite a bit of trouble. Though, as an `Exiled Sellsword of Gantha`, there is for sure something Maro knows about this robber king that might aid them in their struggle.
 
-
+---
 
 ### Discovering Traits
 
@@ -101,7 +103,7 @@ Depending on the rating of your Trait, different kinds of information are availa
 >
 > Fortunately, he also learns of the robber king's secret Trait `Only goes out at Night` which has a rating of **1.** It is not much but if he harbors such a secret, perhaps there is more hiding beneath to surface. Time to do some research (see [Research](Resting#research)).
 
-
+---
 
 ### Creating Traits
 

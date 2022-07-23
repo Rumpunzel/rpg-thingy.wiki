@@ -2,7 +2,6 @@ There are few things nicer than arriving in town after a long journey through th
 
 
 
-
 ## Supply Rating
 
 As a general rule of thumb, the richer a town and the better its infrastructure, nicer it is to stay there. This rule of thumb is abstracted into a number that is called the supply rating of a settlement. When a character rests in a town, they may add its supply rating as dice to their roll.
@@ -11,11 +10,7 @@ As a general rule of thumb, the richer a town and the better its infrastructure,
 
 Extremely lush forests or oases may also be given a supply rating when resting with [Wilderness](Skills#wilderness).
 
-
-
-## Into the Weeds
-
-RPG Thingy has a system for building towns and their surroundings from the ground up to determine their supply rating using [Preparations](Preparations) to abstract structures.
+Thoughm RPG Thingy has a system for building towns and their surroundings from the ground up to determine their supply rating using [Preparations](Preparations) to abstract structures.
 
 
 
@@ -25,7 +20,7 @@ RPG Thingy has a system for building towns and their surroundings from the groun
 >
 > Home can be improved but Home can also be destroyed. Surely the mill being burned down by bandits will have some consequences for the town and its wealth. As GMs, we often flesh out these consequences with narrative weight. This system aims to also offer a tool to flesh them out even more with reasonable mechanical weight by making use of the Preparation system.
 
-
+---
 
 ### Support Ratings
 
@@ -41,7 +36,7 @@ The support rating of a structure Preparations is the highest obstacle of test i
 >
 > (Note that the bridge will still degrade by obstacles higher than its support rating, for example a ox and cart crossing the river, which would be a obstacle **2** test)
 
-
+---
 
 ### Calculating Supply Rating
 
@@ -61,7 +56,7 @@ A settlement's supply rating based on the surrounding Preparations and their sup
 >
 > Should the existing Preparations be improved and/or new supporting structures be built around the town, its supply rating would improve. Should the existing Preparations degrade or be destroyed, its supply rating would decrease.
 
-
+---
 
 ### Leisure Structures
 
@@ -86,6 +81,6 @@ Some examples for leisure structures are:
 >
 > Because of the city's respectable supply rating of **4,** Maro achieved enough successes to possibly rid himself of all his Conditions, if he manages to success on all recovery tests. Thankfully, he can add the bathhouse's impressive support rating of **3** (its total quality rating is **7**) to his Intuition recovery rolls and emerges even with a `Well Rested` Boon. Should fate befall him again like this, he is sure to return. And should something threaten the splendid city of Artir, Maro will rush to aid without hesitation, to protect the city and her wonderful bathhouse.
 
-
+---
 
 ### Fractals

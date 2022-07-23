@@ -16,7 +16,7 @@ There are three types of Conditions: physical, mental, and wordly.
 
 
 
-#### Physical Conditions
+### Physical Conditions
 
 This type of Condition encompasses all types of physical trauma, bodily injury and muscle weariness. A cut from a blade is a physical Condition, so is exhaustion from excessive travelling, and so are sickness and poisoning.
 
@@ -28,9 +28,9 @@ While Resting, you can mend physical Conditions with Craft tests, though not all
 - Rating **3** physical Conditions can be mended by Intuition and Reason but not by Vigor.
 - Rating **5** physical Conditions can only be mended by Reason.
 
+---
 
-
-#### Mental Conditions
+### Mental Conditions
 
 This type of Condition encompasses all types of mental trauma, spiritual injury and weariness of the mind. A biting insult to your character is a physical Condition, so is exhaustion from excessive research, and so are fear and confusion.
 
@@ -42,9 +42,9 @@ While Resting, you can mend mental Conditions with Influence tests, though not a
 - Rating **3** mental Conditions can be mended by Vigor and Intuition but not by Reason.
 - Rating **5** mental Conditions can only be mended by Intuition.
 
+---
 
-
-#### Worldly Conditions
+### Worldly Conditions
 
 This type of Condition encompasses all types of societal rejection, representational injury and emptiness of the purse. The result of a successful slander campaign is a worldly Condition, so is reclusion (willing or otherwise) from larger society, and so are debts and being covered in muck.
 
@@ -93,7 +93,7 @@ You have the following three types of slots for Conditions.
 
 
 
-#### Minor Conditions (Rating **1**)
+### Minor Conditions (Rating **1**)
 
 You have **3** slots available for minor Conditions.
 
@@ -101,17 +101,17 @@ These are minor inconveniences. Superficial cuts, bruised egos, a revolting appe
 
 As a static obstacle's rating is almost always at least **1,** these kinds of Conditions are more of a nuisance than a hindrance (unless they begin to pile up and fill your Condition slots).
 
+---
 
-
-#### Moderate Conditions (Rating **3**)
+### Moderate Conditions (Rating **3**)
 
 You have **2** slots available for moderate Conditions.
 
 These are moderate setbacks. Flesh wounds, enduring exhaustion, nightmare-inducing disturbances, being accused of a crime, and similar troubles are rating **3** Conditions.
 
+---
 
-
-#### Major Conditions (Rating **5**)
+### Major Conditions (Rating **5**)
 
 You have **1** slot available for a major Condition.
 

@@ -1,7 +1,7 @@
-#  Feats
+##  Feats
 
 
-## Vigor
+### Vigor
 
 **Juggernaut:** When defending with Fight and Vigor, each **6** counts as two successes.
 
@@ -9,9 +9,9 @@
 
 **Steadfast:** When defending with Fight against one or more opponents, roll an additional die for each opponent attacking you.
 
+---
 
-
-## Intuition
+### Intuition
 
 **Go with the Flow:** When you create Boons and Banes from excess successes from attacking or defending (not only during Fight Conflicts), increase its rating by **1.**
 
@@ -21,9 +21,9 @@
 
 **Untouchable Grace:** When you would gain a physical Condition, you may rename it and gain it as a mental Condition instead.
 
+---
 
-
-## Reason
+### Reason
 
 **Battle Tactician:** When Positioning for a Fight Conflict, you may roll for Positioning twice and gain two different benefits.
 
@@ -33,10 +33,10 @@
 
 
 
-# Specializations
+## Specializations
 
 
-## Vigor
+### Vigor
 
 **Berserker:** The `Angry` Condition and other mental Conditions no longer hinder your attacks (not only during Fight Conflicts). At the beginning of a Fight Conflict, if you suffer from the `Angry` Condition, you may gain an enduring `Battle Rage` Boon with rating equal to the Condition's rating.
 
@@ -44,8 +44,10 @@
 
 **Slayer:** When attacking with Vigor in a Fight Conflict, inflict **1** additional stress for each **6** you rolled, even if your opponent defended successfully (this does not increase the damage to the opponent's Morale).
 
+---
 
-## Intuition
+
+### Intuition
 
 **Battle Master:** You may act twice during your turn in Fight Conflicts.
 
@@ -53,9 +55,9 @@
 
 **Duelist:** When successfully defending in a Fight Conflict, may also inflict Stress equal to the number of excess successes in addition to damaging Morale.
 
+---
 
-
-## Reason
+### Reason
 
 **Guardian:** When an ally defends against an attack (not only during Fight Conflicts), you may force the attacker you attack you both and defend with your ally as a group (the attacker does not gain additional dice).
 

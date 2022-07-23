@@ -22,8 +22,6 @@ Any unspent actions you have at the end of a rest are lost.
 
 During any rest, you have access to some special Skill tests.
 
-
-
 #### Crafting
 
 You may create new Preparations and improve Preparations you already own by testing Craft.

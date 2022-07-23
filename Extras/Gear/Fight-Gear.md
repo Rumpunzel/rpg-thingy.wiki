@@ -1,4 +1,4 @@
-Preparation for Fight Conflicts come in two variations: weapons to attack and armour to defend. Though some weapons (such as the bow) have a different use they will aid you in Fight Conflicts nonetheless.
+Preparation for Fight Conflicts come in two variations: weapons to attack and armor to defend. Though some weapons (such as the bow) have a different use they will aid you in Fight Conflicts nonetheless.
 
 
 
@@ -18,13 +18,13 @@ Preparation for Fight Conflicts come in two variations: weapons to attack and ar
 
 **Bow:** Maneuver with Reason, **Clumsy,** **Reach,** **Tactical**
 
-
+---
 
 ### Weapon Abilities
 
 - **Wicked:** When adding dice from a [Boon](Traits#boons), may also add weapon rating as dice to the roll at the cost of degrading this weapon by **1**
 
-
+---
 
 ### Weapon Properties
 
@@ -40,7 +40,7 @@ Preparation for Fight Conflicts come in two variations: weapons to attack and ar
 
 
 
-## Armour
+## Armor
 
 **Mail:** Defend with Vigor, **Fortified,** `Cumbersome`
 
@@ -48,22 +48,22 @@ Preparation for Fight Conflicts come in two variations: weapons to attack and ar
 
 **Shield:** Defend with Reason, **Bulwark,** `Cumbersome`
 
+---
 
-
-### Armour Abilities
+### Armor Abilities
 
 - **Bulwark:** May add armor rating as dice to a defense test at the cost of degrading this armor by **1**
 
+---
 
+### Armor Properties
 
-### Armour Properties
-
-- **Fortified:** Does not degrade if armour rating is greater than the amount of successes required to succeed instead of double or more
+- **Fortified:** Does not degrade if armor rating is greater than the amount of successes required to succeed instead of double or more
 - **Refined:** Requires **1** additional success when creating and repairing
-- **Reliable:** Degrades below armour rating **1** only if you rolled at least one **1**
+- **Reliable:** Degrades below armor rating **1** only if you rolled at least one **1**
 
+---
 
-
-### Armour Traits
+### Armor Traits
 
 - `Cumbersome`

@@ -1,16 +1,16 @@
 ##  Feats
 
-### General
-
-
-
 ### Vigor
 
 
 
+---
+
 ### Intuition
 
 
+
+---
 
 ### Reason
 
@@ -24,9 +24,13 @@
 
 
 
+---
+
 ### Intuition
 
 
+
+---
 
 ### Reason
 
