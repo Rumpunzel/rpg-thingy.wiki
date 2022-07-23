@@ -26,9 +26,7 @@ So if you want to use a Trait with rating **3** to help you, you may re-roll **1
 
 ### Using Traits to your Detriment
 
-There are many reasons to use one of your Traits to your detriment. It can lead to great roleplaying moments, it can let
-you communicate who your character and their flaws are, it can be simply for fun, and it can lead to you earning more
-Favor for later use.
+There are many reasons to use one of your Traits to your detriment. It can lead to great roleplaying moments, it can let you communicate who your character and their flaws are, it can be simply for fun, and it can lead to you earning more Favor for later use.
 
 You may use any of your Traits to your detriment, both against static obstacles and in Contests and Conflicts, as long as it makes sense that the Trait would in some way hinder you.
 
@@ -36,9 +34,7 @@ You may only use a Trait to either help or hinder you, not both.
 
 #### Against Static Obstacles
 
-When you test with a skill against a static obstacle, you may add one of your Trait's rating to the obstacle, if it
-would make sense that said Trait would hinder you at what you are trying to achieve. This might increase the amount of
-Favor you will receive should you fail the test.
+When you test with a skill against a static obstacle, you may add one of your Trait's rating to the obstacle, if it would make sense that said Trait would hinder you at what you are trying to achieve. This might increase the amount of Favor you will receive should you fail the test.
 
 The GM may compel you to use one of your Traits to your detriment when it would be both appropriate and dramatic when testing against a static obstacle. You may decline the compel by spending Favor equal to the Trait's rating. If you accept, use the Trait to your detriment as you normally would.
 
@@ -51,8 +47,7 @@ The GM may compel you to use one of your Traits to your detriment when it would 
 
 #### During Contests & Conflicts
 
-Alternatively, when you test with a skill in a Contest or Conflict, you may also use a fitting Trait to your detriment.
-Though, in most cases, your opponent will be the one to do so first.
+Alternatively, when you test with a skill in a Contest or Conflict, you may also use a fitting Trait to your detriment. Though, in most cases, your opponent will be the one to do so first.
 
 In a Contest or Conflict, instead of increasing an obstacle, using a Trait to your detriment in this context, lets your opponent add your Trait's rating as dice to their roll.
 
@@ -68,52 +63,51 @@ When one of your Traits is used against you in a Contest of Conflict, you may sp
 
 ### Signaling
 
-By taking a Trait, a player signals to the group that they are interested in that particular part of the story or their
-character. The higher the rating of your Trait, the more they want the Trait to come up in the game. Consider this when
-choosing your own Traits. Think about what you want to experience during the game and try to model your character's
-Traits after the goal.
+By taking a Trait, a player signals to the group that they are interested in that particular part of the story or their character. The higher the rating of your Trait, the more they want the Trait to come up in the game. Consider this when choosing your own Traits. Think about what you want to experience during the game and try to model your character's Traits after the goal.
 
 
 
-> Maro has the Trait `Exiled sellsword of Gantha` with a rating of **2.** By taking this Trait, he let the group know quite a bit about what he wanted to experience with his character. His character is a sellsword, so he will mostly likely want to invoke the Trait during fights. His character is also from a place called Gantha from which he has been exiled. By putting both of these aspects of his character into one Trait, he also signals that those two stories are somehow interconnected.
+> Maro has the Trait `Exiled Sellsword of Gantha` with a rating of **2.** By taking this Trait, he let the group know quite a bit about what he wanted to experience with his character. His character is a sellsword, so he will mostly likely want to invoke the Trait during fights. His character is also from a place called Gantha from which he has been exiled. By putting both of these aspects of his character into one Trait, he also signals that those two stories are somehow interconnected.
 >
-> He could have also split the Trait in two such as `Exile of Gantha` and `Famed sellsword` and given them different ratings, had one aspect been more important to him than the other or if they had nothing or little to do with each other in the story.
+> He could have also split the Trait in two such as `Exile of Gantha` and `Famed Sellsword` and given them different ratings, had one aspect been more important to him than the other or if they had nothing or little to do with each other in the story.
 
 
 
 ## Traits as Knowledge & Experience
 
-If you have a Trait, all superficial or incomplete knowledge, rough outlines of facts, and solid knowledge of
-cornerstones and big events is always available to you. You may ask the GM for this at any time, and you are invited to
-enrich the world with your descriptions of your character's experience any time you see fit.
+If you have a Trait, all superficial or incomplete knowledge, rough outlines of facts, and solid knowledge of cornerstones and big events is always available to you, as well as all openly known Traits of places, creatures, or people connected to your area of expertise. You may ask the GM for this at any time, and you are invited to enrich the world with your descriptions of your character's experience any time you see fit.
 
-You may also spend Favor on a Trait representing your experience or familiarity to create a mechanical advantage for
-you (mostly in the form of revealing new Traits). The better your rating, the more detailed, obscure information you may
-create or discover.
+You may also spend Favor on a Trait representing your experience or familiarity to create a mechanical advantage for you (mostly in the form of revealing new Traits). The better your rating, the more detailed, obscure information you may create or discover.
+
+Alternatively, you may spend **1** Favor on a Trait to gain a Preparation with rating **1** representing something you would always carry with you considering the experience that Trait represents.
 
 
 
-> During their last adventure, Mare and Cyrene have crossed path with the robber king of Gantha and Maro got swept up in his character's path and now this robber king spells quite a bit of trouble. Though, as an `Exiled sellsword of Gantha`, there is for sure something Maro knows about this robber king that might aid them in their struggle.
+> During their last adventure, Mare and Cyrene have crossed path with the robber king of Gantha and Maro got swept up in his character's past and now this robber king spells quite a bit of trouble. Though, as an `Exiled Sellsword of Gantha`, there is for sure something Maro knows about this robber king that might aid them in their struggle.
 
 
 
 ### Discovering Traits
 
-You may also spend **1** Favor on a Trait representing your experience or familiarity to create a mechanical advantage
-for you (mostly in the form of revealing new Traits). The better your rating, the more detailed, obscure information you
-may create or discover.
+Depending on the rating of your Trait, different kinds of information are available to you:
 
-- **Rating 1:** Superficial or incomplete knowledge; rough outlines of facts; solid knowledge of cornerstones and big
-  events
-- **Rating 2:** In-depth knowledge of the most common subject areas; rough outlines of obscure facts
-- **Rating 3+:** Expert at the topic; solid knowledge of even obscure facts and occurrences
+- **Rating 1:** Superficial or incomplete knowledge; rough outlines of facts; solid knowledge of cornerstones and big events; all openly known Traits and the highest Approach (if applicable) and if it's higher or lower than your highest Approach of all places, creatures, or people connected to the Trait, as well as its best Skill (if applicable) and if its better or worse than yours
+- **Rating 2:** In-depth knowledge of the most common subject areas; rough outlines of obscure facts; all secret Traits with a rating of **1** and the two highest Approaches (if applicable) and if they're higher or lower than your two highest Approaches of all places, creatures, or people connected to the Trait, as well as its two best Skills (if applicable) and if they're better or worse than yours
+- **Rating 3+:** Expert at the topic; solid knowledge of even obscure facts and occurrences; all secret Traits with a rating less than your Trait's rating and all Approaches (if applicable) and if they're higher or lower than your Approaches of all places, creatures, or people connected to the Trait, as well as its three best Skills (if applicable) and if of all its Skills if they're better or worse than yours
 
-Alternatively, you may spend **1** Favor on a Trait to gain a Preparation with rating **1** representing something you
-would always carry with you considering the experience that Trait represents.
+
+
+> As Maro's Trait `Exiled Sellsword of Gantha` has a rating of **2,** he knows of the robber king's two highest Approaches are Reason and Intuition, as well as that both are higher than his.
+>
+> Fortunately, he also learns of the robber king's secret Trait `Only goes out at Night` which has a rating of **1.** It is not much but if he harbors such a secret, perhaps there is more hiding beneath to surface. Time to do some research (see [Research](Resting#research)).
+
+
 
 ### Creating Traits
 
+Alternatively, you may also suggest a new Trait for a place, a creature, or a person connected to one of your own Traits. If the table agrees with your suggestion, you may spend Favor up to the rating of your own Trait and create the new Trait on the place, creature, or person with rating equal to the amount of Insight you spent.
 
+It can also happen that the GM likes your suggestion so much that he adds the Trait (or a variation of it) on his volition, without you having to spend Favor and with the rating of their choosing.
 
 
 
@@ -122,7 +116,6 @@ would always carry with you considering the experience that Trait represents.
 
 Legacies are special and powerful Traits that are always positive.
 
-The only way to gain Legacies is through surviving a [Last Stand](Conflict#last-stand) during a Conflict.
-Legacies are always associated with an [Approach](Approaches).
+The only way to gain Legacies is through surviving a [Last Stand](Conflict#last-stand) during a Conflict. Legacies are always associated with an [Approach](Approaches).
 
 You may invoke a Legacy just like a Trait, though you may invoke both a Trait and a Legacy on the same roll. In addition, when you invoke a Legacy, you also add the associated Approach's dice modifier to that roll. This may allow you to use up to two different dice modifiers on the same roll.

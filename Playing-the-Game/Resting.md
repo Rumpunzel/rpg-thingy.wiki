@@ -40,7 +40,7 @@ You may mend Conditions afflicting you or someone resting with you. Conditions c
 
 Mending one of your own Conditions improves the difficulty of the  by **1.**
 
-
+---
 
 ### Wilderness
 
@@ -48,9 +48,13 @@ During a rest in the wilderness, you have access to some additional, special ski
 
 #### Foraging
 
-You may forage in the wild by testing Wilderness. Create a `Provisions` Boon with rating equal to the number of successes you have rolled. The `Provisions` Boon is enduring, though it vanishes at the end of the rest.
+You may forage in the wild by testing Wilderness. Choose a rating for the Boon you would like to create by foraging.
 
+If you've rolled more successes than the chosen rating or tied, you create an enduring `Provisions` Boon with the chosen rating. It vanishes at the end of the rest.
 
+If you've rolled fewer successes but still rolled at least **1** success, you gain an enduring `Provisions` Boon with rating equal to half your successes (rounded down with a minimum of **1**). Otherwise, unfortunately, you gain nothing.
+
+---
 
 ### Settlements
 
@@ -62,7 +66,7 @@ You may buy Preparations in settlements by testing Resources. Choose a quality r
 
 If you've rolled more successes than the chosen quality rating, you gain the Preparation with the chosen quality rating.
 
-If you've rolled fewer successes but still rolled at least **1** success, you gain a Preparation with rating equal to half your successes (rounded down with a minimum of **1**). Otherwise, unfortunately, you gain nothing.
+If you've rolled fewer successes or tied but still rolled at least **1** success, you gain a Preparation with rating equal to half your successes (rounded down with a minimum of **1**). Otherwise, unfortunately, you gain nothing.
 
 #### Selling
 
@@ -75,3 +79,13 @@ You may spend your time working in the settlement. Choose a skill, and a difficu
 Test the chosen skill against the difficulty. If you succeed, you gain a Currency Preparation for Resources of the local currency with rating equal to the chosen difficulty.
 
 If you fail to succeed but still rolled at least **1** success, you gain a Currency Preparation with rating equal to half your successes (rounded down with a minimum of **1**). otherwise, unfortunately, you gain nothing.
+
+#### Research
+
+You may spend your time among scrolls and tomes to learn more about a specific subject and its Traits. Name the place, creature, or person you would like to know more about and test Resources with Reason. If you already know of an detrimental Trait from the subject you are studying, you may invoke it for this test.
+
+For your chosen subject, treat the outcome of your roll as if it were a Trait with rating equal to the successes you rolled for the purposes of discovering Traits (see [Discovering Traits](Traits#discovering-traits)).
+
+If you rolled more successes than the subject's highest rated secret, you also learn that you know everything there is to know about your subject.
+
+A research roll may result in no new information if you do not roll enough successes.

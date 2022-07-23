@@ -37,7 +37,7 @@ The target number for your dice is determined by the skill you've chosen. Every 
 Determine if you rolled more successes than the obstacle:
 - **YES:** you get what you want.
 - **TIE:** for tests against Static Obstacles, ties count as successful roles; for Contests, ties mean either the defender or no one wins (depending on what would make most sense in the contest).
-- **NO:** you do not get what you want. You gain **1** [Favour](Favour) for each success you've rolled.
+- **NO:** you do not get what you want. You gain **1** [Favor](Favor) for each success you've rolled.
 
 **Let It Ride:** If you fail a test, you may not repeat this combination of Skill and Approach again until something fundamentally changes about the situation.
 
@@ -70,7 +70,7 @@ There are some Static Obstacles which work a little differently. When improving 
 >
 > Cyrene throws her **5** dice. Two dice come up **1** and, as she chose Intuition as her Approach, she can roll those dice again. Her result now is **2, 3, 4, 4, 6.** All dice which come up **5+** are successes for her, so she did get **1** success. Had there not been a curfew, she would have gotten into the city. She decides not to Power Through, she came to the city to rest not exhaust herself even more.
 >
-> She gains **1** Favour, as she was **1** success short of achieving her goal and must now try another way to get into the city. She could try to frighten the guards into letting her pass, but with her Vigor rating of **3,** she fears this might go poorly for her and decides against it.
+> She gains **1** Favor, as she was **1** success short of achieving her goal and must now try another way to get into the city. She could try to frighten the guards into letting her pass, but with her Vigor rating of **3,** she fears this might go poorly for her and decides against it.
 
 
 
@@ -91,7 +91,7 @@ For each participant beyond the first, the difficulty for the test is increased 
 
 When a group is opposed in a Contest, the opposing side adds **1** die for each participant beyond the first.
 
-When a group test fails, each character in the group resolves eventual repercussions (including Favour) independently, comparing their successes to the test's obstacle.
+When a group test fails, each character in the group resolves eventual repercussions (including Favor) independently, comparing their successes to the test's obstacle.
 
 
 
@@ -145,11 +145,11 @@ Whenever you aim to navigate the wilds, aim to survive natural forces, or set up
 
 **Special Uses:** Resting in the wilderness (see [Resting](Resting)), Navigating between points of interest
 
-**Vigor:** Shelter building, Firebuiling, ditch digging
+**Vigor:** Shelter building, Fire building, Ditch digging
 
 **Intuition:** Hunting, Foraging, Riding, Weather-watching
 
-**Reason:** Scouting, Pathfinding, Trapping, Astrology, Tracking
+**Reason:** Scouting, Path finding, Trapping, Astrology, Tracking
 
 
 
@@ -159,9 +159,9 @@ Whenever you aim to create new, or improve or destroy existing items and structu
 
 **Special Uses:** Creating Preparations (see [Resting](Resting)), Improving Preparations (see [Resting](Resting))
 
-**Vigor:** Blacksmithing, Farming, Labouring, Masonry, Lumberjacking, Carpentry
+**Vigor:** Blacksmithing, Farming, Laboring, Masonry, Lumber jacking, Carpentry
 
-**Intuition:** Cooking, Sabotage, Animal Husbandry, Painting, Field Dressing, Goldsmithing
+**Intuition:** Cooking, Sabotage, Animal Husbandry, Painting, Field Dressing, Gold smithing
 
 **Reason:** Engineering, Cartography, Surgery
 
@@ -175,6 +175,6 @@ Whenever you aim to call on existing connections, funds or knowledge, or aim to 
 
 **Vigor:** Fame, Wealth, Titles
 
-**Intuition:** Connections, Rumours, Favours
+**Intuition:** Connections, Rumors, Favors
 
-**Reason:** Research, Investment, Administration, Bureaucrazy
+**Reason:** Research, Investment, Administration, Bureaucracy
