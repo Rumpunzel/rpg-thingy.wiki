@@ -2,7 +2,7 @@ Skills represent an area of expertise, something a character may or may not be t
 
 There are **6** Skills in total (see [Skill List](#Skill-List)).
 
-A skill has a corresponding number denoting the character's training. The default is **6.** This number denotes what is the lowest number on a dice that counts as a success when that character rolls that skill.
+A skill has a corresponding number denoting the character's training. The default is **6.** This number denotes what is the lowest number on a die that counts as a success when that character rolls that skill.
 
 A **6** in a Skill means a character is untrained.
 
@@ -20,11 +20,21 @@ A **3+** means a character is a master at their craft.
 
 Whenever you aim to change someone else's mind or impose your will on others or defend against such efforts, roll Influence.
 
-**Vigor:** Oratory, Intimidation, Taunting, Performing, Drinking
+#### Special Uses
 
-**Intuition:** Deceit, Persuasion, Fast-Talking, Haggling, Manipulation
+- Mending mental Conditions while resting
 
-**Reason:** Negotiation, Rhetoric, Instruction, Mediation
+#### Vigor
+
+Oratory, Intimidation, Taunting, Performing, Drinking
+
+#### Intuition
+
+Deceit, Persuasion, Fast-Talking, Haggling, Manipulation
+
+#### Reason
+
+Negotiation, Rhetoric, Instruction, Mediation
 
 ---
 
@@ -32,11 +42,17 @@ Whenever you aim to change someone else's mind or impose your will on others or 
 
 Whenever you aim to harm someone else or defend against being harmed in a physical altercation, roll Fight.
 
-**Vigor:** Axe, Halberd, Brawling, Armour, biting through the pain
+#### Vigor
 
-**Intuition:** Knives, Sword, Dodging, Parrying
+Axe, Halberd, Brawling, Armour, Biting through the pain
 
-**Reason:** Bow, Spear, Shield, Footwork
+#### Intuition
+
+Knives, Sword, Dodging, Parrying
+
+#### Reason
+
+Bow, Spear, Shield, Footwork
 
 ---
 
@@ -44,11 +60,17 @@ Whenever you aim to harm someone else or defend against being harmed in a physic
 
 Whenever you aim to overcome an obstacle in your path, be it distance, hurdles, or difficult terrain, roll Maneuver.
 
-**Vigor:** Sprinting, moving heavy obstacles, endurance running, swimming against the current
+#### Vigor
 
-**Intuition:** Acrobatics, Riding, hiding in crowds
+Sprinting, moving heavy obstacles, endurance running, swimming against the current
 
-**Reason:** Infiltration
+#### Intuition
+
+Acrobatics, Riding, hiding in crowds
+
+#### Reason
+
+Infiltration
 
 ---
 
@@ -56,13 +78,23 @@ Whenever you aim to overcome an obstacle in your path, be it distance, hurdles, 
 
 Whenever you aim to navigate the wilds, aim to survive natural forces, or set up camp in the wild, roll Wilderness.
 
-**Special Uses:** Resting in the wilderness (see [Resting](Resting)), Navigating between points of interest
+#### Special Uses
 
-**Vigor:** Shelter building, Fire building, Ditch digging
+- Navigating between points of interest
+- Resting in the wilderness (see [Resting](Resting))
+- Foraging while resting
 
-**Intuition:** Hunting, Foraging, Riding, Weather-watching
+#### Vigor
 
-**Reason:** Scouting, Path finding, Trapping, Astrology, Tracking
+Building shelter, Fire building, Ditch digging
+
+#### Intuition
+
+Hunting, Foraging, Riding, Weather-watching
+
+#### Reason
+
+Scouting, Path finding, Trapping, Astrology, Tracking
 
 ---
 
@@ -70,13 +102,22 @@ Whenever you aim to navigate the wilds, aim to survive natural forces, or set up
 
 Whenever you aim to create new, or improve or destroy existing items and structures, or generally work with your hands roll Craft.
 
-**Special Uses:** Creating Preparations (see [Resting](Resting)), Improving Preparations (see [Resting](Resting))
+#### Special Uses
 
-**Vigor:** Blacksmithing, Farming, Laboring, Masonry, Lumber jacking, Carpentry
+- Creating and improving Preparations
+- Mending physical Conditions while resting
 
-**Intuition:** Cooking, Sabotage, Animal Husbandry, Painting, Field Dressing, Gold smithing
+#### Vigor
 
-**Reason:** Engineering, Cartography, Surgery
+Blacksmithing, Farming, Laboring, Masonry, Lumber jacking, Carpentry
+
+#### Intuition
+
+Cooking, Sabotage, Animal Husbandry, Painting, Field Dressing, Gold smithing
+
+#### Reason
+
+Engineering, Cartography, Surgery
 
 ---
 
@@ -84,10 +125,25 @@ Whenever you aim to create new, or improve or destroy existing items and structu
 
 Whenever you aim to call on existing connections, funds or knowledge, or aim to create new ones, roll Resources.
 
-**Special Uses:** Resting in settlements (see [Resting](Resting)), Buying and selling Preparations (see [Resting](Resting))
+#### Special Uses
 
-**Vigor:** Fame, Wealth, Titles
+- Resting in settlements
+- Buying and selling Preparations
+- Mending worldly Conditions while resting in a settlement
 
-**Intuition:** Connections, Rumors, Favors
+#### Vigor
 
-**Reason:** Research, Investment, Administration, Bureaucracy
+Fame, Wealth, Titles
+
+#### Intuition
+
+Connections, Rumors, Favors
+
+#### Reason
+
+Investment, Administration, Bureaucracy
+
+##### Special Uses
+
+- Researching while resting.
+
