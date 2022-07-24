@@ -77,7 +77,9 @@ By taking a Trait, a player signals to the group that they are interested in tha
 
 ## Traits as Knowledge & Experience
 
-If you have a Trait, all superficial or incomplete knowledge, rough outlines of facts, and solid knowledge of cornerstones and big events is always available to you, as well as all openly known Traits of places, creatures, or people connected to your area of expertise. You may ask the GM for this at any time, and you are invited to enrich the world with your descriptions of your character's experience any time you see fit.
+If you have a Trait, openly known Traits of places, creatures, or people connected to your area of expertise. You may ask the GM for this at any time, and you are invited to enrich the world with your descriptions of your character's experience any time you see fit.
+
+Even if you don't have a fitting Trait, all superficial or incomplete knowledge, rough outlines big events is always available to you.
 
 You may also spend Favor on a Trait representing your experience or familiarity to create a mechanical advantage for you (mostly in the form of revealing new Traits). The better your rating, the more detailed, obscure information you may create or discover.
 
@@ -93,9 +95,9 @@ Alternatively, you may spend **1** Favor on a Trait to gain a Preparation with r
 
 Depending on the rating of your Trait, different kinds of information are available to you:
 
-- **Rating 1:** Superficial or incomplete knowledge; rough outlines of facts; solid knowledge of cornerstones and big events; all openly known Traits and the highest Approach (if applicable) and if it's higher or lower than your highest Approach of all places, creatures, or people connected to the Trait, as well as its best Skill (if applicable) and if its better or worse than yours
-- **Rating 2:** In-depth knowledge of the most common subject areas; rough outlines of obscure facts; all secret Traits with a rating of **1** and the two highest Approaches (if applicable) and if they're higher or lower than your two highest Approaches of all places, creatures, or people connected to the Trait, as well as its two best Skills (if applicable) and if they're better or worse than yours
-- **Rating 3+:** Expert at the topic; solid knowledge of even obscure facts and occurrences; all secret Traits with a rating less than your Trait's rating and all Approaches (if applicable) and if they're higher or lower than your Approaches of all places, creatures, or people connected to the Trait, as well as its three best Skills (if applicable) and if of all its Skills if they're better or worse than yours
+- **Rating 1:** All openly known Traits and the highest Approach (if applicable) of all places, creatures, or people connected to the Trait, as well as its best Skill (if applicable).
+- **Rating 2:** In-depth knowledge of the most common subject areas; rough outlines of obscure facts; all secret Traits with a rating of **1** and the two highest Approaches (if applicable) of all places, creatures, or people connected to the Trait, as well as its two best Skills (if applicable).
+- **Rating 3+:** Expert at the topic; solid knowledge of even obscure facts and occurrences; all secret Traits with a rating less than your Trait's rating and all Approaches (if applicable) of all places, creatures, or people connected to the Trait, as well as its three best Skills (if applicable) and its Disposition (if applicable).
 
 
 
