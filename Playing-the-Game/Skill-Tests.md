@@ -8,13 +8,15 @@ Describe what action you would like to undertake in the fiction.
 
 Choose a skill according to your goal and described action.
 
-Pick an [Approach](Approaches). If you have already described an action, try and go with the approach most fitting. Otherwise, let your choice of approach guide your roleplay.
+Pick an [Approach.](Approaches) If you have already described an action, try and go with the approach most fitting. Otherwise, let your choice of approach guide your roleplay.
 
 The GM may give you an additional die for great roleplay/clever thinking.
 
-The GM decided if it will be a Static Obstacle or a Contest.
+If there are obstacles or even other people in your path but they don't necessarily have of their own apart fro getting in your way, the GM sets a Static Obstacle for the test.
 
-Roll all the dice for all sides.
+Otherwise, if there is someone in the scene who would stop you while trying to achieve a goal of their own, then it's a contest and you roll against them. Almost always this means they use the same Skill, though they may choose whatever Approach they like. A [Conflict](Conflict) is a series of Contests.
+
+Roll all your dice. If you are in a Contest, your opponent also rolls their dice.
 
 Resolve your chosen Approach's dice modifier.
 
@@ -38,11 +40,12 @@ Determine if you rolled more successes than the obstacle:
 
 ---
 
-### Static Obstacles
+### Setting Static Obstacles
 
 The base obstacle for any test is **1.** Whenever it is unclear what the obstacle for a test will be, assume it to be **1,** so you succeed by rolling at least **1** success.
 
 Of course, things can get more complicated. Circumstances such as Traits on the scene will increase the obstacle.
+
 In general, a Static Obstacle will always be between **1** and **3.** Should a Static Obstacle ever exceed **3,** considering resolving the problem in a Conflict instead.
 
 There are some Static Obstacles which work a little differently. When improving Preparations, for example, the obstacle depends on the Preparations rating and may even exceed **3.** These kinds of tests do not require Conflicts to be resolved, they are simply very rare occurences for a master to display their skill.
@@ -58,15 +61,6 @@ There are some Static Obstacles which work a little differently. When improving 
 > Cyrene throws her **5** dice. Two dice come up **1** and, as she chose Intuition as her Approach, she can roll those dice again. Her result now is **2, 3, 4, 4, 6.** All dice which come up **5+** are successes for her, so she did get **1** success. Had there not been a curfew, she would have gotten into the city. She decides not to Power Through, she came to the city to rest not exhaust herself even more.
 >
 > She gains **1** Favor, as she was **1** success short of achieving her goal and must now try another way to get into the city. She could try to frighten the guards into letting her pass, but with her Vigor rating of **3,** she fears this might go poorly for her and decides against it.
-
----
-
-### Contests
-
-When two or more characters either want the same thing or want to keep each other from their goals, instead of rolling against a Static Obstacle, they roll against each other.
-
-Almost always this means they use the same Skill, though they may choose whatever Approach they like.
-A [Conflict](Conflict) is a series of Contests.
 
 ---
 

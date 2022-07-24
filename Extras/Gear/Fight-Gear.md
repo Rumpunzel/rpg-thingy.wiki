@@ -6,15 +6,23 @@ Preparation for Fight Conflicts come in two variations: weapons to attack and ar
 
 **Sword:** Attack with any Approach, **Defensive,** **Refined,** **Versatile**
 
+
+
 **Pollaxe:** Attack with Vigor, **Deadly,** **Reach,** **Refined**
 
 **Warhammer:** Attack with Vigor, **Deadly**
 
+
+
 **Knives:** Attack with Intuition, **Wicked**
+
+
 
 **Arrows:** Attack with Reason, **Missile,** **Ranged**
 
 **Spear:** Attack with Reason, **Reach**
+
+
 
 **Bow:** Maneuver with Reason, **Clumsy,** **Reach,** **Tactical**
 
@@ -42,17 +50,19 @@ Preparation for Fight Conflicts come in two variations: weapons to attack and ar
 
 ## Armor
 
-**Mail:** Defend with Vigor, **Fortified,** `Cumbersome`
+**Mail:** Defend with Vigor, **Fortified,** `Cumbersome 2`
 
 **Padded:** Defend with Vigor, **Reliable**
 
-**Shield:** Defend with Reason, **Bulwark,** `Cumbersome`
+
+
+**Shield:** Defend with Reason, **Bulwark,** `Cumbersome 2`
 
 ---
 
 ### Armor Abilities
 
-- **Bulwark:** May add armor rating as dice to a defense test at the cost of degrading this armor by **1**
+- **Bulwark:** When using this Preparation to add dice to your defense test, add its full armor rating as dice to your roll (instead of only half)
 
 ---
 
