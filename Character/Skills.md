@@ -12,6 +12,8 @@ A **4+** means a character is an expert.
 
 A **3+** means a character is a master at their craft.
 
+Skills may be enhanced by [Talents.](Talents)
+
 
 
 ## Skill List
