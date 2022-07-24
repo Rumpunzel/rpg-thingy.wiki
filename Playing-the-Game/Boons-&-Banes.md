@@ -4,9 +4,15 @@ When you test a skill to create a Boon or Bane, the number of successes (or exce
 
 By spending **1** Favour, you may also turn excess successes after you have succeeded on a test into a Boon on yourself or, if you succeeded in a Contest, into a Bane on your opponent.
 
-Boons & Banes may be used with any [Skill](Skills) and [Approach](Approaches) so long as it makes sense in the narrative.
+When a Boon or a Bane is created, its creator associates it either with the [Approach,](Approaches) or the [Skill](Skills) they used to create it. If the Bane or Boon is created during a Conflict, its creator may choose attacking or defending instead of an Approach or a Skill.
 
-But they only last for the context they were created in. In most cases that means for the duration of the Conflict or for the duration of the scene.
+- If an Approach was chosen, the Boon or Bane may only be used with the associated Approach but any Skill.
+- If a Skill was chosen, the Boon or Bane may only be used with the associated Skill but any Approach.
+- If attacking was chosen, the Boon or Bane may be used to attack during the Conflict with any Approach and any Skill but not to defend.
+- If defending was chosen, the Boon or Bane may be used to defend during the Conflict with any Approach and any Skill but not to attack.
+- If a Boon or Bane is used with a different action, Approach or Skill than intended, its rating is halfed (rounded down).
+
+Boons & Baens only last for the context they were created in. In most cases that means for the duration of the Conflict or for the duration of the scene.
 
 
 
@@ -24,7 +30,7 @@ Boons with extraordinary high ratings may let you add a number of dice (as shown
 
 
 
-> Cyrene wants to hide and sneak behind enemy lines. The camp is well guarded; someone is expecting her. The GM sets the obstacle to sneak into the camp at **2.** Cyrene tests Maneuver with the Approach of Intuition as she steps from shadow to shadow and rolls a phenomenal **5** successes. Easily enough to succeed. She spends **1** Favour and turns the **3** excess successes into a Boon named `Hidden from Sight` with rating **3** on herself.
+> Cyrene wants to hide and sneak behind enemy lines. The camp is well guarded; someone is expecting her. The GM sets the obstacle to sneak into the camp at **2.** Cyrene tests Maneuver with the Approach of Intuition as she steps from shadow to shadow and rolls a phenomenal **5** successes. Easily enough to succeed. She spends **1** Favour and turns the **3** excess successes into a Boon named `Hidden from Sight` with rating **3** on herself. She chooses to associate it with Intuition instead of Maneuver.
 >
 > In the enemy camp, she finds her target of her assassination mission: the loathsome merchant king Samson. Cyrene and the GM agree that they are more interested in the fallout of this event than the assassination itself, so murdering the merchant discretely and making it out unseen will be a resolved with a  single test with obstacle **3.**
 >
@@ -50,7 +56,7 @@ Banes with extraordinary high ratings may let you add a number of dice (as shown
 
 
 
-> The caravan Maro is escorting is being ambushed. One of the bandits is covered in mean battle scars, so Maro decides to leverage his superior mobility before engaging him directly. He tries to create a Bane with Maneuver and Intuition on the bandit by throwing sand into his eyes, who fails to defend against the attempt. Maro rolls **2** excess successes and creates a Bane named `Sand in my Eyes!` with rating **2** on the bandit.
+> The caravan Maro is escorting is being ambushed. One of the bandits is covered in mean battle scars, so Maro decides to leverage his superior mobility before engaging him directly. He tries to create a Bane with Maneuver and Intuition on the bandit by throwing sand into his eyes, who fails to defend against the attempt. Maro rolls **2** excess successes and creates a Bane named `Sand in my Eyes!` with rating **2** on the bandit. He chooses to associate it with defending.
 >
 > Anyone attacking the bandit or defending against one of his attacks may now add **2** to their roll once, as either way, the Bane vanishes after it has been used.
 
@@ -72,6 +78,6 @@ Enduring Banes/Boons may exist beyond a single Conflict/scene, if it makes narra
 
 
 
-> Cyrene and Maro have sneaked into a sleeping dragon's hoard to recover a long-lost artifact. The GM makes it quite clear that any test they fail while searching for the artifact will draw the attention of the dragon, though, thankfully, the dragon is asleep and has an enduring Bane on it called `Caught in a Deep Slumber` with a rating of **3.**
+> Cyrene and Maro have sneaked into a sleeping dragon's hoard to recover a long-lost artifact. The GM makes it quite clear that any test they fail while searching for the artifact will draw the attention of the dragon, though, thankfully, the dragon is asleep and has an enduring Bane on it called `Caught in a Deep Slumber` with a rating of **3** and associated with Intuition.
 >
 > Maro starts climbing the hoard of gold with a Maneuver test but the dice forsake him, and he rolls no successes. He invokes the `Caught in a Deep Slumber` Bane for free and adds **3** extra dice to his roll, turning it into a success, though the `Caught in a Deep Slumber` Bane degrades to a rating of **2** as a result. The dragon turns in his sleep, one eye almost opens but Maro remains unnoticed. The two of them have some breathing room before the dragon wakes. For now.
