@@ -79,7 +79,7 @@ Some examples for leisure structures are:
 
 > After a tumultuous journey, Maro arrives in the city of Artir, famed for its magnificent bathhouse. He could have made for a different town but he wanted to return to exactly here. After dealing with cutthroats and turncloaks at every corner, taking Conditions left and right, he is exhausted beyond words. When he finally steps into the steamy halls, bliss finally returns to him.
 >
-> Because of the city's respectable supply rating of **4,** Maro achieved enough successes to possibly rid himself of all his Conditions, if he manages to success on all recovery tests. Thankfully, he can add the bathhouse's impressive support rating of **3** (its total quality rating is **7**) to his Intuition recovery rolls and emerges even with a `Well Rested` Boon. Should fate befall him again like this, he is sure to return. And should something threaten the splendid city of Artir, Maro will rush to aid without hesitation, to protect the city and her wonderful bathhouse.
+> Because of the city's respectable supply rating of **4,** Maro achieved enough successes to possibly rid himself of all his Conditions, if he manages to success on all recovery tests. Thankfully, he can add the bathhouse's impressive support rating of **3** (its total quality rating is **7**) to his Intuition recovery rolls and emerges Condition-free, even with a `Well Rested` Boon to boot. Should fate befall him again like this, he is sure to return. And should something threaten the splendid city of Artir, Maro will rush to aid without hesitation, to protect the city and her wonderful bathhouse.
 
 ---
 

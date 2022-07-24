@@ -34,9 +34,11 @@ Improving a Preparation with rating **0** (a Preparation that has fully degraded
 
 #### Recovering
 
-You may mend Conditions afflicting you or someone resting with you. Conditions can only be mended by **1** rating at a time. To mend a Condition with rating of **1,** you must roll **1** success. To mend a Condition from a rating of **3** to rating **2,** you must roll **3** successes etc.
+You may mend Conditions afflicting you or someone resting with you. You can only remove minor Conditions. Major Conditions  can only be mitigated to moderate and moderate Conditions can only be mitigated to minor. You can only mitigate a Condition if you have an empty Condition slot available for the mitigated Condition.
 
-Mending one of your own Conditions improves the difficulty of the  by **1.**
+To mend a minor Condition, you must roll **1** success. To mitigate a moderate Condition to a minor Condition, you must roll **3** successes. To mitigate a major Condition to a moderate Condition, you must roll **5** successes.
+
+Mending one of your own Conditions increases the difficulty of the test by **1.**
 
 ---
 
