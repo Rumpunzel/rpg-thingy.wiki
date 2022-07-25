@@ -95,8 +95,8 @@ Alternatively, you may spend **1** Favor on a Trait to gain a Preparation with r
 
 Depending on the rating of your Trait, different kinds of information are available to you:
 
-- **Rating 1:** All openly known Traits and the highest Approach (if applicable) of all places, creatures, or people connected to the Trait, as well as its best Skill (if applicable).
-- **Rating 2:** In-depth knowledge of the most common subject areas; rough outlines of obscure facts; all secret Traits with a rating of **1** and the two highest Approaches (if applicable) of all places, creatures, or people connected to the Trait, as well as its two best Skills (if applicable).
+- **Rating 1:** All openly known Traits and the highest Approach (if applicable) of all places, creatures, or people connected to the Trait, as well as its best Skill (if applicable) and its Disposition (if applicable).
+- **Rating 2:** In-depth knowledge of the most common subject areas; rough outlines of obscure facts; all secret Traits with a rating of **1** and the two highest Approaches (if applicable) of all places, creatures, or people connected to the Trait, as well as its two best Skills (if applicable) and its Disposition (if applicable).
 - **Rating 3+:** Expert at the topic; solid knowledge of even obscure facts and occurrences; all secret Traits with a rating less than your Trait's rating and all Approaches (if applicable) of all places, creatures, or people connected to the Trait, as well as its three best Skills (if applicable) and its Disposition (if applicable).
 
 
