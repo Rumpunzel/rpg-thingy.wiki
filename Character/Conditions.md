@@ -27,7 +27,7 @@ Should you receive a Condition but do not have any slot to note a Condition of t
 
 You have the following three types of slots for Conditions.
 
-### Minor Conditions (Rating **1**)
+### Minor Conditions (Rating 1)
 
 You have **3** slots available for minor Conditions.
 
@@ -37,7 +37,7 @@ As a static obstacle's rating is almost always at least **1,** these kinds of Co
 
 ---
 
-### Moderate Conditions (Rating **3**)
+### Moderate Conditions (Rating 2)
 
 You have **2** slots available for moderate Conditions.
 
@@ -45,7 +45,7 @@ These are moderate setbacks. Flesh wounds, enduring exhaustion, nightmare-induci
 
 ---
 
-### Major Conditions (Rating **5**)
+### Major Conditions (Rating 3)
 
 You have **1** slot available for a major Condition.
 
