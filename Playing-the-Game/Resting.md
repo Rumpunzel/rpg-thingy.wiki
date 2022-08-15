@@ -40,6 +40,14 @@ To mend a minor Condition, you must roll **1** success. To mitigate a moderate C
 
 Mending one of your own Conditions increases the difficulty of the test by **1.**
 
+#### Predicting the Weather
+
+You may predict the weather by creating or changing a Trait on the game by testing Wilderness with Reason. Choose a rating for the Trait you would like to create (if there is already a weather Trait with equal or greater rating, you must instead change the existing Trait; the difficulty is the current Trait's rating).
+
+If you've rolled more successes than the chosen rating, the game gets the weather Trait of your choosing.
+
+If you've rolled fewer successes or tied but still rolled at least **1** success, increase or reduce the rating of the current weather Trait by equal to half your successes (rounded down with a minimum of **1**). Otherwise, unfortunately, you gain nothing.
+
 ---
 
 ### Wilderness
@@ -82,7 +90,7 @@ If you fail to succeed but still rolled at least **1** success, you gain a Curre
 
 #### Research
 
-You may spend your time among scrolls and tomes to learn more about a specific subject and its Traits. Name the place, creature, or person you would like to know more about and test Resources with Reason. If you already know of an detrimental Trait from the subject you are studying, you may invoke it for this test.
+You may spend your time among scrolls and tomes to learn more about a specific subject and its Traits. Name the place, creature, or person you would like to know more about and test Resources with Reason. If you already know of a detrimental Trait from the subject you are studying, you may invoke it for this test.
 
 For your chosen subject, treat the outcome of your roll as if it were a Trait with rating equal to the successes you rolled for the purposes of discovering Traits (see [Discovering Traits](Traits#discovering-traits)).
 
