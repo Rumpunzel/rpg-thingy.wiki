@@ -39,7 +39,7 @@ These benefits only last for this Conflict.
 
 #### Vigor
 
-- Add your successes to your team's Morale again
+- Add your successes to your team's Morale a second time
 
 #### Intuition
 
@@ -47,7 +47,7 @@ These benefits only last for this Conflict.
 
 #### Reason
 
-- Learn of 
+- Learn of **1** Trait, Condition, Boon, Bane, or Preparation with rating equal to or less than your successes
 
 ---
 

@@ -13,8 +13,6 @@
 
 ### Intuition
 
-**Go with the Flow:** When you create Boons and Banes from excess successes from attacking or defending (not only during Fight Conflicts), increase its rating by **1.**
-
 **Pack Tactics:** When attacking as a group with Fight and Intuition, your allies do not increase the difficulty and not add extra dice for your opponent.
 
 **Uncanny Dodge:** Once per Fight Conflict, you may suffer a Condition with rating **1** instead of resolving a defense test.
@@ -44,6 +42,8 @@
 
 **Slayer:** When attacking with Vigor in a Fight Conflict, inflict **1** additional stress for each **6** you rolled, even if your opponent defended successfully (this does not increase the damage to the opponent's Morale).
 
+**Martial Artist (Defend):** Choose one of your Traits representing your martial training (if you do not have such a Trait, you cannot choose this Talent) and an Approach; you may treat the chosen Trait as a Preparation with quality rating equal to its rating for defending with Fight and the chosen Approach (the Trait does not degrade when used and using it does not cost Favour).
+
 ---
 
 
@@ -53,7 +53,7 @@
 
 **Dervish:** When attacking (not only during Fight Conflicts), roll an additional die for each opponent defending against you (even if you would normally not gain any additional dice).
 
-**Duelist:** When successfully defending in a Fight Conflict, may also inflict Stress equal to the number of excess successes in addition to damaging Morale.
+**Riposte:** When successfully defending in a Fight Conflict, may also inflict Stress equal to the number of excess successes in addition to damaging Morale.
 
 ---
 
@@ -63,4 +63,4 @@
 
 **Marksman:** When attacking with Fight and Reason, you may choose which dice to re-roll instead of re-rolling all at once.
 
-**Martial Artist:** Choose one of your Traits representing your martial training (if you do not have such a Trait, you cannot choose this Talent) and an Approach; you may treat the chosen Trait as a Preparation with quality rating equal to its rating for attacking with Fight and the chosen Approach (the Trait does not degrade when used and using it does not cost Cavour).
+**Martial Artist (Attack):** Choose one of your Traits representing your martial training (if you do not have such a Trait, you cannot choose this Talent) and an Approach; you may treat the chosen Trait as a Preparation with quality rating equal to its rating for attacking with Fight and the chosen Approach (the Trait does not degrade when used and using it does not cost Favour).

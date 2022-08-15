@@ -8,7 +8,7 @@ A Trait has a rating, usually ranging from **1** to **3.**
 
 When you test a skill, you may spend **1** Favor to invoke one of your Traits to re-roll **1** of the dice of your roll. Per test, you may invoke a Trait a number of times up to the rating of the Trait. Per test, you may only invoke a single of your Traits per test. If you have multiple Traits which might fit, you have to choose only one of them.
 
-Traits with extraordinary high ratings (normally this means rating **3**) may let you reroll a number of dice (as shown below) for free without spending Favor.
+Traits with extraordinary high ratings (normally this means rating **3**) may let you re-roll a number of dice (as shown below) for free without spending Favor.
 
 | **Trait Rating** |  1  |  2  |  3  |  4  |  5  |  6  |  7  |  8  |  9  | 10  |
 |:----------------:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -20,7 +20,7 @@ So if you want to use a Trait with rating **3** to help you, you may re-roll **1
 
 > Cyrene has the Trait `Drunkard` with a rating of **1.**
 >
-> During a drinking competition, she invokes it to reroll **1** of her dice, which, in the end, gives her just the edge she needs to emerge victorious.
+> During a drinking competition, she invokes it to re-roll **1** of her dice, which, in the end, gives her just the edge she needs to emerge victorious.
 
 
 
