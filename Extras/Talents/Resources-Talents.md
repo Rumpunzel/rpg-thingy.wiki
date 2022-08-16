@@ -2,7 +2,7 @@
 
 ### Vigor
 
-
+**Indomitable:** Whenever you fail to defend during a Conflict, you may use your opponent's excess successes to create a Boon on yourself as if they had been your own excess successes.
 
 ---
 
