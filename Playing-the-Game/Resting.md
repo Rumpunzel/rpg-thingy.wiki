@@ -42,7 +42,7 @@ Mending one of your own Conditions increases the difficulty of the test by **1.*
 
 #### Predicting the Weather
 
-You may predict the weather by creating or changing a Trait on the game by testing Wilderness with Reason. Choose a rating for the Trait you would like to create (if there is already a weather Trait with equal or greater rating, you must instead change the existing Trait; the difficulty is the current Trait's rating).
+You may predict the weather by creating or changing a Trait on the game by testing Wilderness with Intuition. Choose a rating for the Trait you would like to create (if there is already a weather Trait with equal or greater rating, you must instead change the existing Trait; the difficulty is the current Trait's rating).
 
 If you've rolled more successes than the chosen rating, the game gets the weather Trait of your choosing.
 

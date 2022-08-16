@@ -2,7 +2,7 @@ Sometimes during a scene or [Conflict](Conflict) you want to help yourself or an
 
 When you test a skill to create a Boon or Bane, the number of successes (or excess successes if someone defends against your attempt) determines the Boon's/Bane's rating.
 
-By spending **1** Favour, you may also turn excess successes after you have succeeded on a test into a Boon on yourself or, if you succeeded in a Contest, into a Bane on your opponent.
+You may also turn excess successes after you have succeeded on a test into a Boon on yourself or, if you succeeded in a Contest, into a Bane on your opponent by spending up to **1** Favour for each excess success to create a Boon/Bane with rating equal to the amount of Favour spent this way.
 
 When a Boon or a Bane is created, its creator associates it either with the [Approach,](Approaches) or the [Skill](Skills) they used to create it. If the Bane or Boon is created during a Conflict, its creator may choose attacking or defending instead of an Approach or a Skill.
 
@@ -12,7 +12,7 @@ When a Boon or a Bane is created, its creator associates it either with the [App
 - If defending was chosen, the Boon or Bane may be used to defend during the Conflict with any Approach and any Skill but not to attack.
 - If a Boon or Bane is used with a different action, Approach or Skill than intended, its rating is halfed (rounded down).
 
-Boons & Baens only last for the context they were created in. In most cases that means for the duration of the Conflict or for the duration of the scene.
+Boons & Banes only last for the context they were created in. In most cases that means for the duration of the Conflict or for the duration of the scene.
 
 
 
