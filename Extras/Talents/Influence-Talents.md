@@ -8,7 +8,7 @@
 
 ### Intuition
 
-**Dazzling Elegance:** As long as you do not have Conditions, you get **1** additional die on all your rolls.
+**Dazzling Elegance:** As long as you do not have any Conditions, you get **1** additional die on all your rolls.
 
 **Web of Lies:** When creating a Boon from excess successes from a test wit Insight and Intuition, if you lied or manipulated, you gain a Preparation with rating equal to your additional successes instead of a Boon.
 
