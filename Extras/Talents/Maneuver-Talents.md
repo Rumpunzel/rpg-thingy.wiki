@@ -12,7 +12,7 @@
 
 **Untouchable Grace:** When you would gain physical Condition, you may rename it and gain it as a mental Condition instead.
 
-**Child of the Wind:** When you create Boons and Banes from excess successes from attacking or defending, increase its rating by **1.**
+**Slippery:** Opponents cannot create Banes with Maneuver against you.
 
 ---
 
@@ -21,6 +21,7 @@
 
 **Eagle Eye:** All Approaches but Reason must perfectly defend against your Maneuver with Reason.
 
+**Practiced:** When you create Boons and Banes from excess successes from attacking or defending, increase its rating by **1.**
 
 
 
