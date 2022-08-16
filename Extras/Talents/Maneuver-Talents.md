@@ -12,7 +12,7 @@
 
 **Smooth Sailing:** Whenever you succeed on a test with at least double the required successes, gain **1** Favor.
 
-**Opportunist:** When you create Boons and Banes from excess successes from attacking or defending, increase its rating by **1.**
+**Child of the Wind:** When you create Boons and Banes from excess successes from attacking or defending, increase its rating by **1.**
 
 ---
 
@@ -29,13 +29,17 @@
 
 ### Vigor
 
-**Athlete:** When testing Maneuver with Vigor, you may choose which dice modifier to use for
+**Athlete:** When testing Maneuver with Vigor, you may choose which dice modifier to use for the roll.
+
+**Body of Steel:** Reduce all physical stress you take by **1.**
 
 ---
 
 ### Intuition
 
 **Opportunist:** When invoking an opponent's Trait (not only for Maneuver Tests), gain **1** additional die.
+
+**Reversal of Fortune:** Once per Conflict, may exchange rolls with a willing ally or an opponent rolling at the same time.
 
 ---
 

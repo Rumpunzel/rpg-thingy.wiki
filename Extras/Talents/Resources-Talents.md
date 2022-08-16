@@ -28,7 +28,7 @@
 
 ### Intuition
 
-
+**Cosmopolitan:** Reduce all wordly stress you take by **1.**
 
 ---
 

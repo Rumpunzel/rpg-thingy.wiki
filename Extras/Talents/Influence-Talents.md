@@ -40,3 +40,5 @@
 ### Reason
 
 **Know Thyself:** When an opponent invokes one of your Traits against you and adds dice to their roll, you may also add the same number of dice to your roll.
+
+**Iron Will:** Reduce all mental stress you take by **1.**

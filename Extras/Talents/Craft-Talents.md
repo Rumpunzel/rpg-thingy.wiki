@@ -16,7 +16,7 @@
 
 ### Reason
 
-**Engineer:** When creating of improving a Preparation with a property, you may double the property's effort when determining difficulty.
+**Engineer:** When creating or improving a Preparation with a property, you may double the property's effort when determining difficulty.
 
 **Surgeon:** When mending a Condition with Craft while resting, instead of mending it by **1,** you may mend it by the number of your excess successes.
 
@@ -27,7 +27,7 @@
 
 ### Vigor
 
-**Farmhand:** When resting (even in settlements), may use Craft instead of Wilderness of Resources to forage. Boons you create while foraging gain the Fortified property (it does not degrade if its rating is greater than the amount of successes required to succeed instead of double or more).
+**Farmhand:** You may forage when resting even in settlements, and when you forage in a settlement, you may use Craft instead of Wilderness or Resources to forage. Boons you create while foraging gain the Fortified property (they do not degrade if their rating is greater than the amount of successes required to succeed instead of double or more).
 
 ---
 

@@ -38,8 +38,6 @@
 
 **Berserker:** The `Angry` Condition and other mental Conditions no longer hinder your attacks (not only during Fight Conflicts). At the beginning of a Fight Conflict, if you suffer from the `Angry` Condition, you may gain an enduring `Battle Rage` Boon with rating equal to the Condition's rating.
 
-**Impervious:** Reduce all stress you take (not only during Fight Conflicts) by **1** (this does not reduce the damage to your team's Morale).
-
 **Slayer:** When attacking with Vigor in a Fight Conflict, inflict **1** additional stress for each **6** you rolled, even if your opponent defended successfully (this does not increase the damage to the opponent's Morale).
 
 **Martial Artist (Defend):** Choose one of your Traits representing your martial training (if you do not have such a Trait, you cannot choose this Talent) and an Approach; you may treat the chosen Trait as a Preparation with quality rating equal to its rating for defending with Fight and the chosen Approach (the Trait does not degrade when used and using it does not cost Favour).
