@@ -10,7 +10,7 @@
 
 **Forerunner:** During Contests (not only Maneuver Contests), ties also count as successes for you. During Conflicts (not only Maneuver Conflicts), you inflict **1** damage to your opponent's Morale on ties. These benefits do not work should your opponent also have this Talent.
 
-**Smooth Sailing:** Whenever you succeed on a test with at least double the required successes, gain **1** Favor.
+**Untouchable Grace:** When you would gain physical Condition, you may rename it and gain it as a mental Condition instead.
 
 **Child of the Wind:** When you create Boons and Banes from excess successes from attacking or defending, increase its rating by **1.**
 
