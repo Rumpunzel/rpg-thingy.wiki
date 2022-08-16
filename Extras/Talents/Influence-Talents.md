@@ -4,7 +4,7 @@
 
 **Extrovert:** May use Influence Preparations with their full rating for any Approach.
 
-**Stubborn:** Your opponent's disposition cannot force you to defend perfectly with Vigor.
+**Stubborn:** As long as you have rolled at least one **6,** your opponent's disposition cannot force you to defend perfectly with Vigor.
 
 ---
 
