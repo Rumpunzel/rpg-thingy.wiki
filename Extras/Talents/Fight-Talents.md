@@ -7,17 +7,15 @@
 
 **Reckless:** When creating a Boon with Vigor during a Fight Conflict, you may make it enduring by gaining a `Reckless` Bane with rating equal to the created Boon's rating. The `Reckless` Bane does only hinder you from defending, not from attacking.
 
-**Steadfast:** When defending with Fight against one or more opponents, roll an additional die for each opponent attacking you.
+**Steadfast:** When defending with against multiple opponents, roll an additional die for each opponent attacking you.
 
 ---
 
 ### Intuition
 
-**Pack Tactics:** When attacking as a group with Fight and Intuition, your allies do not increase the difficulty and not add extra dice for your opponent.
+**Riposte:** When successfully defending with Fight and Intuition, may also inflict Stress equal to the number of excess successes in addition to damaging Morale.
 
-**Uncanny Dodge:** Once per Fight Conflict, you may suffer a Condition with rating **1** instead of resolving a defense test.
-
-**Untouchable Grace:** When you would gain a physical Condition, you may rename it and gain it as a mental Condition instead.
+**Uncanny Dodge:** Once per Fight Conflict, you may suffer a minor Condition instead of resolving a defense test.
 
 ---
 
@@ -25,9 +23,9 @@
 
 **Battle Tactician:** When Positioning for a Fight Conflict, you may roll for Positioning twice and gain two different benefits.
 
-**Shield Training:** When adding your shield Preparation's rating as dice to defense rolls, the shield's armor rating only degrades when you fail to defend.
+**Shield Training:** When adding your shield Preparation's rating as dice to defense rolls, the shield's armor rating only degrades if you fail to defend.
 
-**Armor Training:** You may use any armor Preparation with its full quality rating for any Approach when defending with Fight.
+**Armor Training:** You may use armor Preparations with their full quality rating for any Approach when defending with Fight.
 
 
 
@@ -51,7 +49,7 @@
 
 **Dervish:** When attacking (not only during Fight Conflicts), roll an additional die for each opponent defending against you (even if you would normally not gain any additional dice).
 
-**Riposte:** When successfully defending in a Fight Conflict, may also inflict Stress equal to the number of excess successes in addition to damaging Morale.
+**Pack Tactics:** When attacking as a group with Intuition, your allies do not increase the difficulty and not add extra dice for your opponent.
 
 ---
 
