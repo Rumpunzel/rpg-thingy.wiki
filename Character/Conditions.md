@@ -75,14 +75,14 @@ While resting, you can mend physical Conditions with Craft tests, though not all
 
 
 
-|                |  Hinders   |      |   Vigor    |    Intuition     | Reason |
-| -------------- | :--------: | ---- | :--------: | :--------------: | :----: |
-| **Influence**  | Only Major |      |     -      |        -         |   -    |
-| **Fight**      |    All     |      |     -      |        -         |   -    |
-| **Maneuver**   |    All     |      |     -      |        -         |   -    |
-| **Wilderness** |    All     |      |     -      |        -         |   -    |
-| **Craft**      |    All     |      | Only Minor | Minor & Moderate |  All   |
-| **Resources**  |     -      |      |     -      |        -         |   -    |
+|                |  Hinders   |     |   Vigor    |    Intuition     | Reason |
+|----------------|:----------:|-----|:----------:|:----------------:|:------:|
+| **Influence**  | Only Major |     |     -      |        -         |   -    |
+| **Fight**      |    All     |     |     -      |        -         |   -    |
+| **Maneuver**   |    All     |     |     -      |        -         |   -    |
+| **Wilderness** |    All     |     |     -      |        -         |   -    |
+| **Craft**      |    All     |     | Only Minor | Minor & Moderate |  All   |
+| **Resources**  |     -      |     |     -      |        -         |   -    |
 
 ---
 
@@ -102,14 +102,14 @@ While resting, you can mend mental Conditions with Influence tests, though not a
 
 
 
-|                |  Hinders   |      |      Vigor       | Intuition |   Reason   |
-| -------------- | :--------: | ---- | :--------------: | :-------: | :--------: |
-| **Influence**  |    All     |      | Minor & Moderate |    All    | Only Minor |
-| **Fight**      |    All     |      |        -         |     -     |     -      |
-| **Maneuver**   |    All     |      |        -         |     -     |     -      |
-| **Wilderness** | Only Major |      |        -         |     -     |     -      |
-| **Craft**      | Only Major |      |        -         |     -     |     -      |
-| **Resources**  | Only Major |      |        -         |     -     |     -      |
+|                |  Hinders   |     |      Vigor       | Intuition |   Reason   |
+|----------------|:----------:|-----|:----------------:|:---------:|:----------:|
+| **Influence**  |    All     |     | Minor & Moderate |    All    | Only Minor |
+| **Fight**      |    All     |     |        -         |     -     |     -      |
+| **Maneuver**   |    All     |     |        -         |     -     |     -      |
+| **Wilderness** | Only Major |     |        -         |     -     |     -      |
+| **Craft**      | Only Major |     |        -         |     -     |     -      |
+| **Resources**  | Only Major |     |        -         |     -     |     -      |
 
 ---
 
@@ -131,12 +131,12 @@ While resting in a settlement, you can mend worldly Conditions with Resource tes
 
 
 
-|                |  Hinders   |      | Vigor | Intuition  |      Reason      |
-| -------------- | :--------: | ---- | :---: | :--------: | :--------------: |
-| **Influence**  |    All     |      |   -   |     -      |        -         |
-| **Fight**      |     -      |      |   -   |     -      |        -         |
-| **Maneuver**   |     -      |      |   -   |     -      |        -         |
-| **Wilderness** | Only Major |      |   -   |     -      |        -         |
-| **Craft**      |    All     |      |   -   |     -      |        -         |
-| **Resources**  |    All     |      |  All  | Only Minor | Minor & Moderate |
+|                |  Hinders   |     | Vigor | Intuition  |      Reason      |
+|----------------|:----------:|-----|:-----:|:----------:|:----------------:|
+| **Influence**  |    All     |     |   -   |     -      |        -         |
+| **Fight**      |     -      |     |   -   |     -      |        -         |
+| **Maneuver**   |     -      |     |   -   |     -      |        -         |
+| **Wilderness** | Only Major |     |   -   |     -      |        -         |
+| **Craft**      |    All     |     |   -   |     -      |        -         |
+| **Resources**  |    All     |     |  All  | Only Minor | Minor & Moderate |
 
