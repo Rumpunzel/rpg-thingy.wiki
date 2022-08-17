@@ -39,3 +39,4 @@
         - [Wilderness Conflicts](Wilderness-Conflicts)
         - [Craft Conflicts](Craft-Conflicts)
         - [Resources Conflicts](Resources-Conflicts)
+- [Design Notes](Design-Notes)
