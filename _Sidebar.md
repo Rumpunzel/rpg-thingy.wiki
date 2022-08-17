@@ -32,7 +32,7 @@
         - [Wilderness Gear](Wilderness-Gear)
         - [Craft Gear](Craft-Gear)
         - [Resource Gear](Resources-Gear)
-    - [Detailed Conflicts](Deatiled-Conflicts)
+    - [Detailed Conflicts](Detailed-Conflicts)
         - [Influence Conflicts](Influence-Conflicts)
         - [Fight Conflicts](Fight-Conflicts)
         - [Maneuver Conflicts](Maneuver-Conflicts)
