@@ -34,7 +34,7 @@
 
 ### Intuition
 
-**Dreamer:** At the end of a rest, if you have excess actions left, you may gain a Preparation with rating equal to the excess actions representing a prophetic dream you had while resting. Consult with the GM concerning the nature of the dream. The Preparation may be used with any Skill and any Approach but only in the context or with the subject of your dream.
+**Dreamer:** At the end of a rest, if you have excess actions left, you may gain an enduring Boon with rating equal to the excess actions representing a prophetic dream you had while resting. Consult with the GM concerning the nature of the dream. The Boon may be used with any Skill and any Approach but only in the context or with the subject of your dream.
 
 
 ---
