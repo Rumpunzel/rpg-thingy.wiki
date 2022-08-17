@@ -15,6 +15,8 @@
 - own boons & banes
 - defending perfectly
 
+---
+
 ### Intuition
 
 #### Primary
@@ -31,6 +33,8 @@
 - group tests
 - manipulating rolls
 - mental stress
+
+---
 
 ### Reason
 
