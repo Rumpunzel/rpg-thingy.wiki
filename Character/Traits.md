@@ -83,8 +83,6 @@ Even if you don't have a fitting Trait, all superficial or incomplete knowledge,
 
 You may also spend Favor on a Trait representing your experience or familiarity to create a mechanical advantage for you (mostly in the form of revealing new Traits). The better your rating, the more detailed, obscure information you may create or discover.
 
-Alternatively, you may spend **1** Favor on a Trait to gain a Preparation with rating **1** representing something you would always carry with you considering the experience that Trait represents.
-
 
 
 > During their last adventure, Mare and Cyrene have crossed path with the robber king of Gantha and Maro got swept up in his character's past and now this robber king spells quite a bit of trouble. Though, as an `Exiled Sellsword of Gantha`, there is for sure something Maro knows about this robber king that might aid them in their struggle.
