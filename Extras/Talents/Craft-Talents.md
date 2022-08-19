@@ -12,6 +12,8 @@
 
 **Trickster:** Boons you create with Craft and Intuition only vanish (or degrade) if you do not succeed on the test.
 
+**Shaman:** You may mend all mental Conditions with Craft and Reason. In addition, if another character would perish from physical or mental stress, you may test Craft with Intuition once; the difficulty for the test is **5;** if you succeed, they do not perish, otherwise your efforts are in vain.
+
 ---
 
 ### Reason

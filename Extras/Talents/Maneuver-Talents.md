@@ -42,6 +42,8 @@
 
 **Reversal of Fortune:** Once per Conflict, may exchange rolls with a willing ally or an opponent rolling at the same time.
 
+**Support:** During a Conflict, if you choose to position instead of using the relevant skill, and you fail to succeed, your team only loses Morale, if you rolled at least one **1.**
+
 ---
 
 ### Reason
