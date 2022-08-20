@@ -88,7 +88,7 @@ While resting, you can mend physical Conditions with Craft tests, though not all
 
 ### Mental Conditions
 
-This type of Condition encompasses all types of mental trauma, spiritual injury and weariness of the mind. A biting insult to your character is a physical Condition, so is exhaustion from excessive research, and so are fear and confusion.
+This type of Condition encompasses all types of mental trauma, spiritual injury and weariness of the mind. A biting insult to your character is a mental Condition, so is exhaustion from excessive research, and so are fear and confusion.
 
 Mental Conditions always will hinder you on Influence, Maneuver, and Fight tests.
 
