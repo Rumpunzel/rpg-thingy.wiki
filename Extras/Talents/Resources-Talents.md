@@ -2,7 +2,7 @@
 
 ### Vigor
 
-**Indomitable:** Whenever you fail to defend during a Conflict, you may use your opponent's excess successes to create a Boon on yourself as if they had been your own excess successes.
+
 
 ---
 
@@ -16,6 +16,7 @@
 
 **Bookworm:** Add **1** success when researching Traits.
 
+**Ingenuity:** Whenever you fail to defend during a Conflict, you may use your opponent's excess successes to create a Boon on yourself as if they had been your own excess successes.
 
 
 ## Specializations
@@ -28,9 +29,10 @@
 
 ### Intuition
 
-**Cosmopolitan:** Reduce all wordly stress you take by **1.**
+
 
 ---
 
 ### Reason
 
+**Support:** During a Conflict, if you choose to position instead of using the relevant skill, and you fail to succeed, your team only loses Morale, if you rolled at least one **1.**

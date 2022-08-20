@@ -8,7 +8,7 @@
 - own Conditions
 - physical stress
 - weapons & armor
-- acting actively
+- being proactive
 
 #### Secondary
 - attacking
@@ -24,7 +24,7 @@
 - boons & banes
 - opponent's Conditions
 - worldly stress
-- acting reactively
+- being reactive
 
 #### Secondary
 - defending
@@ -43,7 +43,7 @@
 - Preparations
 - mental stress
 - defending perfectly
-- acting preemptively
+- being preemptive
 
 #### Secondary
 - attacking & defending
@@ -57,11 +57,11 @@
 ### Influence
 
 #### Primary
-- 
+- Traits
 
 #### Secondary
 - Preparations
-- mental stress & Conditions
+- mental & wordly stress & Conditions
 
 ---
 
@@ -116,8 +116,8 @@
 ### Resources
 
 #### Primary
+- positioning
 - resting
-- exploit opponent's advantage
 
 #### Secondary
-- wordly stress
+- exploit opponent's advantage

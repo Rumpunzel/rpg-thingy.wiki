@@ -42,7 +42,7 @@
 
 ### Reason
 
-**Ingenuity:** Add **1** additional die when improving Preparations.
+
 
 **Master Artisan:** When you invoke a Trait representing your mastery over the relevant skill, instead of re-rolling any dice, you may increase your training for the relevant skill by one tier (from **6** to **5+**, from **5+** to **4+** etc.). >ou cannot have used any dice modifiers for that roll to use this benefit, and you may not use any dice modifiers afterwards either.
 

@@ -4,15 +4,17 @@
 
 **Bull Charge:** When testing Maneuver with Vigor, everything but Vigor must defend perfectly against you.
 
+
+
 ---
 
 ### Intuition
 
 **Forerunner:** During Contests (not only Maneuver Contests), ties also count as successes for you. During Conflicts (not only Maneuver Conflicts), you inflict **1** damage to your opponent's Morale on ties. These benefits do not work should your opponent also have this Talent.
 
-**Untouchable Grace:** When you would gain physical Condition, you may rename it and gain it as a mental Condition instead.
+**Dazzling Elegance:** As long as you do not have any Conditions, you may add **1** additional die on all your rolls.
 
-**Slippery:** Opponents cannot create Banes with Maneuver against you.
+**Untouchable Grace:** When you would gain physical Condition, you may rename it and gain it as a mental Condition instead.
 
 ---
 
@@ -42,7 +44,9 @@
 
 **Reversal of Fortune:** Once per Conflict, may exchange rolls with a willing ally or an opponent rolling at the same time.
 
-**Support:** During a Conflict, if you choose to position instead of using the relevant skill, and you fail to succeed, your team only loses Morale, if you rolled at least one **1.**
+
+
+
 
 ---
 

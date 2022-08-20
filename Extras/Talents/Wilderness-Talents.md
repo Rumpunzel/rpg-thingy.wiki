@@ -2,6 +2,8 @@
 
 ### Vigor
 
+**Indomitable:** Once per Conflict, if you would gain a Bane, you may gain a Boon with equal rating instead.
+
 **Tough as Nails:** Add **1** additional die when one of your Conditions increases a difficulty for you or when an opponent uses one of your Conditions against you.
 
 ---
